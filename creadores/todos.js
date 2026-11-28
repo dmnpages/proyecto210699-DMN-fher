@@ -562,8 +562,8 @@ Dreamers.talento({
   "seguidores": "52.5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
-  "posicionFoto": "51.5625% 62%",
-  "fotoZoom": 1.24,
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
   "genero": "H",
   "categorias": [
     "Streamer",
@@ -579,8 +579,8 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@jadengarciaaaa/",
-      "clave": true,
-      "seguidores": "42.9K"
+      "seguidores": "42.9K",
+      "clave": true
     },
     {
       "plataforma": "Facebook",
