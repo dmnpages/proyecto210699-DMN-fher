@@ -20,12 +20,12 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/lachelugaming/",
-      "seguidores": "533"
+      "seguidores": "532"
     },
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/lachelugaming",
-      "seguidores": "381"
+      "seguidores": "382"
     },
     {
       "plataforma": "X",

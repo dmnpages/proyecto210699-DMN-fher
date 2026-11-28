@@ -15,7 +15,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/soybryam06c/",
-      "seguidores": "558"
+      "seguidores": "555"
     },
     {
       "plataforma": "Tiktok",

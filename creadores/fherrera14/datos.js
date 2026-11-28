@@ -24,7 +24,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/fherrera_14",
-      "seguidores": "469",
+      "seguidores": "470",
       "clave": true
     },
     {
