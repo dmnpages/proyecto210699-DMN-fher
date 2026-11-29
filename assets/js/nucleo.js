@@ -561,6 +561,48 @@
   // Formulario de creadores (página /unete): se activa o desactiva desde el panel (config/formulario.js).
   // Opción de patrocinadores (formulario /unete, «Trabaja con» de cada perfil): se activa o desactiva en el panel → Resumen.
   D.patrociniosActivos = function () { return !(D.formulario && (D.formulario.patrocinadores === false || D.formulario.patrocinadores === 'false')); };
+  // ---- Envío de formularios ----
+  // 1) D.enviarSolicitud: manda el formulario por internet (FormSubmit) y llega directo al correo de la agencia,
+  //    con la solicitud, la foto y los logos adjuntos. Devuelve una promesa: true si se envió, false si falló.
+  //    La PRIMERA vez que se usa, FormSubmit manda un correo de activación a correoDestino: hay que pulsar «Activate».
+  D.enviarSolicitud = function (destino, asunto, texto, op) {
+    op = op || {};
+    if (!destino || !window.fetch || !window.FormData) return Promise.resolve(false);
+    var fd = new FormData(), total = 0;
+    fd.append('_subject', asunto);
+    fd.append('_captcha', 'false');
+    fd.append('_template', 'basic');
+    if (op.nombre) fd.append('name', op.nombre);
+    if (op.responderA) fd.append('email', op.responderA);   // «Responder» en tu correo le contesta a la persona
+    fd.append('message', texto);
+    (op.archivos || []).forEach(function (a, i) {
+      if (!a || !a.blob) return;
+      total += a.blob.size; fd.append('adjunto' + (i + 1), a.blob, a.nombre);
+    });
+    if (total > 9 * 1024 * 1024) return Promise.resolve(false);   // FormSubmit admite 10 MB en total
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var t = ctrl ? setTimeout(function () { ctrl.abort(); }, 30000) : 0;
+    return fetch('https://formsubmit.co/ajax/' + encodeURIComponent(destino), { method: 'POST', body: fd, headers: { 'Accept': 'application/json' }, signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return r.ok && String(j.success) !== 'false'; }); })
+      .catch(function () { return false; })
+      .then(function (ok) { if (t) clearTimeout(t); return ok; });
+  };
+  // 2) D.abrirCorreo: plan B. Abre el programa de correo UNA sola vez y bloquea el botón unos segundos
+  //    (antes cada clic repetido lanzaba otro mailto: y se abrían varias ventanas, a veces vacías).
+  D.abrirCorreo = function (destino, asunto, cuerpo, boton, segundos) {
+    if (D._correoOcupado) return false;
+    D._correoOcupado = true;
+    var a = document.createElement('a');
+    a.href = 'mailto:' + destino + '?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpo);
+    a.style.display = 'none'; document.body.appendChild(a); a.click(); a.remove();
+    var texto = boton ? boton.textContent : '';
+    if (boton) { boton.disabled = true; boton.setAttribute('aria-busy', 'true'); }
+    setTimeout(function () {
+      D._correoOcupado = false;
+      if (boton) { boton.disabled = false; boton.removeAttribute('aria-busy'); boton.textContent = texto; }
+    }, (segundos || 8) * 1000);
+    return true;
+  };
   D.formularioActivo = function () { return !(D.formulario && (D.formulario.activo === false || D.formulario.activo === 'false')); };
   D.cargarFormulario = function () {   // sin caché larga: el cambio se nota a los pocos segundos
     return new Promise(function (ok) {

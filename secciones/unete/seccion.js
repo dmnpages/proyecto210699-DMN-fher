@@ -438,8 +438,10 @@
       else { var ta = document.createElement('textarea'); ta.value = ultimaSolicitud; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); ok(); } catch (_) {} ta.remove(); }
     });
 
+    var enviando = false;
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
+      if (enviando) return;                // ya se está enviando: ignora clics repetidos
       if (v('web')) return;                // trampa para robots: un humano nunca ve este campo
       var datos = validar();
       if (!datos) return;
@@ -449,20 +451,41 @@
         p.archivo = 'logo-' + slug + '-' + (i + 1) + '-' + (p.nombre.toLowerCase().normalize('NFD').replace(/[^a-z0-9\s]/g, '').trim().replace(/\s+/g, '-') || 'marca') + '.png';
       });
       var texto = armarTexto(datos); ultimaSolicitud = texto;
-      var asunto = o.asunto + ': ' + datos.alias, base = 'mailto:' + c.correoDestino + '?subject=' + encodeURIComponent(asunto) + '&body=';
-      var largo = (base + encodeURIComponent(texto)).length > MAX_CORREO_URL;
-      if (fotoBlob && datos.modo === 'no') descargar(fotoBlob, 'foto-' + slug + '.jpg');
-      datos.patrocinadores.forEach(function (p, i) { setTimeout(function () { descargar(p.blob, p.archivo); }, 400 * (i + 1)); });
-      if (largo) {
-        // Un correo con tanto texto puede cortarse: se descarga la solicitud completa para adjuntarla.
-        descargar(new Blob([texto], { type: 'text/plain;charset=utf-8' }), 'solicitud-' + slug + '.txt');
-        location.href = base + encodeURIComponent('Hola DMN, adjunto mi solicitud de ingreso (archivo solicitud-' + slug + '.txt).\n\n' + datos.alias);
-      } else {
-        location.href = base + encodeURIComponent(texto);
-      }
-      $('res-msg').textContent = largo ? c.mensajeCorreoLargo : c.mensajeCorreo;
-      $('res-unete').hidden = false;
-      try { $('res-unete').scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (_) {}
+      var asunto = o.asunto + ': ' + datos.alias;
+      var btn = form.querySelector('button[type=submit]'), textoBtn = btn.textContent;
+      enviando = true; btn.disabled = true; btn.textContent = c.enviando || 'Enviando…';
+
+      // Se envía solo, con la solicitud, la foto y los logos adjuntos (sin descargar nada).
+      var archivos = [{ blob: new Blob([texto], { type: 'text/plain;charset=utf-8' }), nombre: 'solicitud-' + slug + '.txt' }];
+      if (fotoBlob && datos.modo === 'no') archivos.push({ blob: fotoBlob, nombre: 'foto-' + slug + '.jpg' });
+      datos.patrocinadores.forEach(function (p) { archivos.push({ blob: p.blob, nombre: p.archivo }); });
+
+      D.enviarSolicitud(c.correoDestino, asunto, texto, { nombre: v('nombre') + ' ' + v('apellido'), responderA: v('correo'), archivos: archivos }).then(function (ok) {
+        $('res-unete').hidden = false;
+        if (ok) {
+          // Enviado: el botón queda desactivado para no repetir la solicitud.
+          btn.textContent = c.enviado || '¡Enviado!';
+          $('btn-copiar').hidden = true;
+          $('res-msg').textContent = c.mensajeEnviado || '¡Listo! Recibimos tu solicitud. Te escribiremos al correo que indicaste. ¡Gracias por querer ser parte de DMN!';
+        } else {
+          // Plan B (sin internet o servicio caído): el método de antes, correo + descargas.
+          $('btn-copiar').hidden = false;
+          btn.textContent = textoBtn; btn.disabled = false;
+          setTimeout(function () { enviando = false; }, 8000);
+          var base = 'mailto:' + c.correoDestino + '?subject=' + encodeURIComponent(asunto) + '&body=';
+          var largo = (base + encodeURIComponent(texto)).length > MAX_CORREO_URL;
+          if (fotoBlob && datos.modo === 'no') descargar(fotoBlob, 'foto-' + slug + '.jpg');
+          datos.patrocinadores.forEach(function (p, i) { setTimeout(function () { descargar(p.blob, p.archivo); }, 400 * (i + 1)); });
+          if (largo) {
+            descargar(new Blob([texto], { type: 'text/plain;charset=utf-8' }), 'solicitud-' + slug + '.txt');
+            D.abrirCorreo(c.correoDestino, asunto, 'Hola DMN, adjunto mi solicitud de ingreso (archivo solicitud-' + slug + '.txt).\n\n' + datos.alias, btn);
+          } else {
+            D.abrirCorreo(c.correoDestino, asunto, texto, btn);
+          }
+          $('res-msg').textContent = largo ? c.mensajeCorreoLargo : c.mensajeCorreo;
+        }
+        try { $('res-unete').scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (_) {}
+      });
     });
   });
 })();

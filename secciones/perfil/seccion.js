@@ -129,7 +129,7 @@
           var cuerpoTxt = g('mensaje') + '\n\n— ' + g('nombre') + (g('empresa') ? ' (' + g('empresa') + ')' : '') + '\n' + g('correo');
           return { asunto: rellenar(((D.contenidoOriginal || {}).perfil || c).formAsunto, t), cuerpo: cuerpoTxt };
         }
-        f.addEventListener('submit', function (e) { e.preventDefault(); var d = datos(); if (!d) return; location.href = 'mailto:' + correo + '?subject=' + encodeURIComponent(d.asunto) + '&body=' + encodeURIComponent(d.cuerpo); st.textContent = c.formAviso; });
+        f.addEventListener('submit', function (e) { e.preventDefault(); var d = datos(); if (!d) return; if (D.abrirCorreo(correo, d.asunto, d.cuerpo, f.querySelector('button[type=submit]'))) st.textContent = c.formAviso; });
         cuerpo.querySelector('.dlg-gmail').addEventListener('click', function () { var d = datos(); if (!d) return; window.open('https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(correo) + '&su=' + encodeURIComponent(d.asunto) + '&body=' + encodeURIComponent(d.cuerpo), '_blank', 'noopener'); });
         var v = cuerpo.querySelector('.dlg-volver'); if (v) v.addEventListener('click', vistaOpciones);
         f.elements.nombre.focus();

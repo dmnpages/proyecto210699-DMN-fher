@@ -15,18 +15,29 @@
       '<label class="full" for="mensaje">' + D.esc(e.mensaje) + '<textarea id="mensaje" required></textarea></label>' +
       '<button class="btn" type="submit">' + D.esc(c.boton) + '</button><p id="status" role="status"></p></form></div></div>';
 
-    var form = el.querySelector('#form'), st = el.querySelector('#status');
+    var form = el.querySelector('#form'), st = el.querySelector('#status'), enviando = false;
     function v(id) { return el.querySelector('#' + id).value.trim(); }
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var ok = v('nombre') && /\S+@\S+\.\S+/.test(v('correo')) && v('mensaje');
       if (!ok) { st.textContent = c.mensajeError; return; }
       if (c.correoDestino) {
+        if (enviando) return;
         var eo = ((D.contenidoOriginal || {}).contacto || c).etiquetas;   // el correo llega en español aunque el visitante use otro idioma
         var cuerpo = eo.nombre + ': ' + v('nombre') + '\n' + eo.correo + ': ' + v('correo') + '\n' + eo.telefono + ': ' + v('tel') +
           '\n' + eo.empresa + ': ' + v('empresa') + '\n\n' + v('mensaje');
-        location.href = 'mailto:' + c.correoDestino + '?subject=' + encodeURIComponent('Contacto desde la web: ' + v('nombre')) + '&body=' + encodeURIComponent(cuerpo);
-        st.textContent = c.mensajeCorreo;
+        var asunto = 'Contacto desde la web: ' + v('nombre'), btn = form.querySelector('button[type=submit]'), textoBtn = btn.textContent;
+        enviando = true; btn.disabled = true; st.textContent = c.enviando || 'Enviando…';
+        D.enviarSolicitud(c.correoDestino, asunto, cuerpo, { nombre: v('nombre'), responderA: v('correo') }).then(function (ok) {
+          if (ok) {
+            st.textContent = c.mensajeEnviado || '¡Mensaje enviado! Te responderemos pronto.';
+            form.reset();
+            setTimeout(function () { enviando = false; btn.disabled = false; }, 8000);
+          } else {   // plan B: abrir el correo del visitante con el mensaje listo
+            enviando = false; btn.disabled = false; btn.textContent = textoBtn;
+            if (D.abrirCorreo(c.correoDestino, asunto, cuerpo, btn)) st.textContent = c.mensajeCorreo;
+          }
+        });
       } else {
         st.textContent = c.mensajeDemo;
       }
