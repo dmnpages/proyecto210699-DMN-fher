@@ -13,34 +13,32 @@
       '<label for="tel">' + D.esc(e.telefono) + '<input id="tel" type="tel" autocomplete="tel"></label>' +
       '<label for="empresa">' + D.esc(e.empresa) + '<input id="empresa" autocomplete="organization"></label>' +
       '<label class="full" for="mensaje">' + D.esc(e.mensaje) + '<textarea id="mensaje" required></textarea></label>' +
+      '<div class="trampa" aria-hidden="true"><label>Web <input id="web" tabindex="-1" autocomplete="off"></label></div>' +
       '<button class="btn" type="submit">' + D.esc(c.boton) + '</button><p id="status" role="status"></p></form></div></div>';
 
-    var form = el.querySelector('#form'), st = el.querySelector('#status'), enviando = false;
+    var form = el.querySelector('#form'), st = el.querySelector('#status');
     function v(id) { return el.querySelector('#' + id).value.trim(); }
+    var boton = form.querySelector('button[type="submit"]');
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      var ok = v('nombre') && /\S+@\S+\.\S+/.test(v('correo')) && v('mensaje');
+      if (v('web')) return;                // trampa para robots: un humano nunca ve este campo
+      var ok = v('nombre').length >= 2 && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('correo')) && v('mensaje').length >= 5;
       if (!ok) { st.textContent = c.mensajeError; return; }
-      if (c.correoDestino) {
-        if (enviando) return;
-        var eo = ((D.contenidoOriginal || {}).contacto || c).etiquetas;   // el correo llega en español aunque el visitante use otro idioma
-        var cuerpo = eo.nombre + ': ' + v('nombre') + '\n' + eo.correo + ': ' + v('correo') + '\n' + eo.telefono + ': ' + v('tel') +
-          '\n' + eo.empresa + ': ' + v('empresa') + '\n\n' + v('mensaje');
-        var asunto = 'Contacto desde la web: ' + v('nombre'), btn = form.querySelector('button[type=submit]'), textoBtn = btn.textContent;
-        enviando = true; btn.disabled = true; st.textContent = c.enviando || 'Enviando…';
-        D.enviarSolicitud(c.correoDestino, asunto, cuerpo, { nombre: v('nombre'), responderA: v('correo') }).then(function (ok) {
-          if (ok) {
-            st.textContent = c.mensajeEnviado || '¡Mensaje enviado! Te responderemos pronto.';
-            form.reset();
-            setTimeout(function () { enviando = false; btn.disabled = false; }, 8000);
-          } else {   // plan B: abrir el correo del visitante con el mensaje listo
-            enviando = false; btn.disabled = false; btn.textContent = textoBtn;
-            if (D.abrirCorreo(c.correoDestino, asunto, cuerpo, btn)) st.textContent = c.mensajeCorreo;
-          }
-        });
-      } else {
-        st.textContent = c.mensajeDemo;
-      }
+      if (!c.correoDestino) { st.textContent = c.mensajeDemo; return; }
+      var eo = ((D.contenidoOriginal || {}).contacto || c).etiquetas;   // el correo llega en español aunque el visitante use otro idioma
+      var asunto = 'Contacto desde la web: ' + v('nombre');
+      var cuerpo = eo.nombre + ': ' + v('nombre') + '\n' + eo.correo + ': ' + v('correo') + '\n' + eo.telefono + ': ' + (v('tel') || '—') +
+        '\n' + eo.empresa + ': ' + (v('empresa') || '—') + '\n\n' + eo.mensaje + ':\n' + v('mensaje');
+      boton.disabled = true; st.textContent = c.mensajeEnviando || 'Enviando…';
+      D.enviarCorreo({ para: c.correoDestino, asunto: asunto, texto: cuerpo, nombre: v('nombre'), responderA: v('correo') }).then(function (r) {
+        boton.disabled = false;
+        if (r.ok) { st.textContent = c.mensajeEnviado || 'Mensaje enviado. ¡Gracias por escribirnos!'; form.reset(); return; }
+        if (r.motivo === 'repetido') { st.textContent = c.mensajeEnviado || 'Mensaje enviado. ¡Gracias por escribirnos!'; return; }
+        if (r.motivo === 'enviando') return;
+        // Si el servicio de envío falla, se abre el correo del visitante como respaldo para no perder el mensaje.
+        st.textContent = c.mensajeCorreo;
+        location.href = 'mailto:' + c.correoDestino + '?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpo);
+      });
     });
   });
 })();

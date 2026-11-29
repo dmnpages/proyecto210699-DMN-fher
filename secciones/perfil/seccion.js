@@ -127,9 +127,20 @@
           var g = function (n) { return f.elements[n].value.trim(); };
           if (!g('nombre') || !/^\S+@\S+\.\S+$/.test(g('correo')) || !g('mensaje')) { st.textContent = c.formError; return null; }
           var cuerpoTxt = g('mensaje') + '\n\n— ' + g('nombre') + (g('empresa') ? ' (' + g('empresa') + ')' : '') + '\n' + g('correo');
-          return { asunto: rellenar(((D.contenidoOriginal || {}).perfil || c).formAsunto, t), cuerpo: cuerpoTxt };
+          return { asunto: rellenar(((D.contenidoOriginal || {}).perfil || c).formAsunto, t), cuerpo: cuerpoTxt, nombre: g('nombre'), correoVisitante: g('correo') };
         }
-        f.addEventListener('submit', function (e) { e.preventDefault(); var d = datos(); if (!d) return; if (D.abrirCorreo(correo, d.asunto, d.cuerpo, f.querySelector('button[type=submit]'))) st.textContent = c.formAviso; });
+        var enviar = f.querySelector('button[type="submit"]');
+        f.addEventListener('submit', function (e) {
+          e.preventDefault(); var d = datos(); if (!d) return;
+          // Llega a DMN (con copia al creador) sin depender del programa de correo del visitante; si falla, se abre su correo como respaldo.
+          enviar.disabled = true; st.textContent = c.formEnviando || 'Enviando…';
+          D.enviarCorreo({ para: D.envio.correo, cc: correo, asunto: d.asunto, texto: d.cuerpo, nombre: d.nombre, responderA: d.correoVisitante, minimo: 20 }).then(function (r) {
+            enviar.disabled = false;
+            if (r.ok || r.motivo === 'repetido') { st.textContent = c.formEnviado || 'Mensaje enviado. ¡Gracias!'; f.reset(); return; }
+            if (r.motivo === 'enviando') return;
+            location.href = 'mailto:' + correo + '?subject=' + encodeURIComponent(d.asunto) + '&body=' + encodeURIComponent(d.cuerpo); st.textContent = c.formAviso;
+          });
+        });
         cuerpo.querySelector('.dlg-gmail').addEventListener('click', function () { var d = datos(); if (!d) return; window.open('https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(correo) + '&su=' + encodeURIComponent(d.asunto) + '&body=' + encodeURIComponent(d.cuerpo), '_blank', 'noopener'); });
         var v = cuerpo.querySelector('.dlg-volver'); if (v) v.addEventListener('click', vistaOpciones);
         f.elements.nombre.focus();

@@ -20,6 +20,8 @@ Dreamers.contenido.perfil = {
   "formBotonGmail": "Abrir en Gmail",
   "formAsunto": "Propuesta de colaboración para {nombre}",
   "formError": "Completa tu nombre, un correo válido y el mensaje.",
+  "formEnviando": "Enviando…",
+  "formEnviado": "Mensaje enviado. ¡Gracias por escribir!",
   "formAviso": "Se abrió tu correo con el mensaje listo. Si no se abrió, usa el botón de Gmail.",
   "seguidoresTotal": "seguidores en total",
   "seguidoresRed": "seguidores",

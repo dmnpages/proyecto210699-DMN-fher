@@ -17,6 +17,8 @@ Dreamers.contenido.contacto = {
   "boton": "Enviar",
   "correoDestino": "contacto@dreamersmedianicaragua.com",
   "mensajeDemo": "Formulario listo. Esta es una maqueta: todavía no envía mensajes.",
-  "mensajeCorreo": "Se abrió tu correo con el mensaje listo para enviar.",
+  "mensajeEnviando": "Enviando…",
+  "mensajeEnviado": "Mensaje enviado. ¡Gracias por escribirnos!",
+  "mensajeCorreo": "No pudimos enviarlo directo, así que se abrió tu correo con el mensaje listo para enviar.",
   "mensajeError": "Completa tu nombre, un correo válido y el mensaje."
 };

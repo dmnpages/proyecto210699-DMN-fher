@@ -561,49 +561,53 @@
   // Formulario de creadores (página /unete): se activa o desactiva desde el panel (config/formulario.js).
   // Opción de patrocinadores (formulario /unete, «Trabaja con» de cada perfil): se activa o desactiva en el panel → Resumen.
   D.patrociniosActivos = function () { return !(D.formulario && (D.formulario.patrocinadores === false || D.formulario.patrocinadores === 'false')); };
-  // ---- Envío de formularios ----
-  // 1) D.enviarSolicitud: manda el formulario por internet (FormSubmit) y llega directo al correo de la agencia,
-  //    con la solicitud, la foto y los logos adjuntos. Devuelve una promesa: true si se envió, false si falló.
-  //    La PRIMERA vez que se usa, FormSubmit manda un correo de activación a correoDestino: hay que pulsar «Activate».
-  D.enviarSolicitud = function (destino, asunto, texto, op) {
-    op = op || {};
-    if (!destino || !window.fetch || !window.FormData) return Promise.resolve(false);
-    var fd = new FormData(), total = 0;
-    fd.append('_subject', asunto);
-    fd.append('_captcha', 'false');
-    fd.append('_template', 'basic');
-    if (op.nombre) fd.append('name', op.nombre);
-    if (op.responderA) fd.append('email', op.responderA);   // «Responder» en tu correo le contesta a la persona
-    fd.append('message', texto);
-    (op.archivos || []).forEach(function (a, i) {
-      if (!a || !a.blob) return;
-      total += a.blob.size; fd.append('adjunto' + (i + 1), a.blob, a.nombre);
-    });
-    if (total > 9 * 1024 * 1024) return Promise.resolve(false);   // FormSubmit admite 10 MB en total
-    var ctrl = window.AbortController ? new AbortController() : null;
-    var t = ctrl ? setTimeout(function () { ctrl.abort(); }, 30000) : 0;
-    return fetch('https://formsubmit.co/ajax/' + encodeURIComponent(destino), { method: 'POST', body: fd, headers: { 'Accept': 'application/json' }, signal: ctrl ? ctrl.signal : undefined })
-      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return r.ok && String(j.success) !== 'false'; }); })
-      .catch(function () { return false; })
-      .then(function (ok) { if (t) clearTimeout(t); return ok; });
-  };
-  // 2) D.abrirCorreo: plan B. Abre el programa de correo UNA sola vez y bloquea el botón unos segundos
-  //    (antes cada clic repetido lanzaba otro mailto: y se abrían varias ventanas, a veces vacías).
-  D.abrirCorreo = function (destino, asunto, cuerpo, boton, segundos) {
-    if (D._correoOcupado) return false;
-    D._correoOcupado = true;
-    var a = document.createElement('a');
-    a.href = 'mailto:' + destino + '?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpo);
-    a.style.display = 'none'; document.body.appendChild(a); a.click(); a.remove();
-    var texto = boton ? boton.textContent : '';
-    if (boton) { boton.disabled = true; boton.setAttribute('aria-busy', 'true'); }
-    setTimeout(function () {
-      D._correoOcupado = false;
-      if (boton) { boton.disabled = false; boton.removeAttribute('aria-busy'); boton.textContent = texto; }
-    }, (segundos || 8) * 1000);
-    return true;
-  };
   D.formularioActivo = function () { return !(D.formulario && (D.formulario.activo === false || D.formulario.activo === 'false')); };
+  // ---- Envío de formularios al correo de DMN (sin abrir el programa de correo del visitante).
+  // Antes todos los formularios usaban «mailto:», que depende del correo del visitante: si no tiene programa de correo,
+  // si el cuerpo era muy largo o si olvidaba adjuntar el archivo, llegaban correos vacíos. Ahora el sitio manda el mensaje
+  // directo mediante FormSubmit (gratis, sin registro) y SOLO envía si el contenido está completo.
+  // La primera vez, FormSubmit manda un correo de activación a esa dirección: hay que abrirlo y confirmar.
+  D.envio = D.envio || { correo: 'contacto@dreamersmedianicaragua.com', servicio: 'https://formsubmit.co/ajax/' };
+  var _enviando = false, _ultimo = { clave: '', t: 0 };
+  // opciones: { para, asunto, texto, nombre, responderA, cc, archivos: [{blob, nombre}], minimo }
+  // Devuelve una promesa: { ok: true, conArchivos: bool } o { ok: false, motivo: 'vacio' | 'repetido' | 'enviando' | 'red' | 'servicio' }.
+  D.enviarCorreo = function (o) {
+    var texto = String(o.texto || '').replace(/\r/g, '').trim();
+    // Muro contra correos vacíos: sin texto real (o sin correo de destino) no sale ninguna petición.
+    if (!o.para || texto.replace(/[\s—\-=:]/g, '').length < (o.minimo || 30)) return Promise.resolve({ ok: false, motivo: 'vacio' });
+    if (_enviando) return Promise.resolve({ ok: false, motivo: 'enviando' });
+    var clave = (o.asunto || '') + '|' + texto;
+    if (clave === _ultimo.clave && Date.now() - _ultimo.t < 120000) return Promise.resolve({ ok: false, motivo: 'repetido' });   // doble clic / reenvío
+    _enviando = true;
+    var url = D.envio.servicio + encodeURIComponent(o.para);
+    function pedir(conArchivos) {
+      var ctl = window.AbortController ? new AbortController() : null, tm = setTimeout(function () { if (ctl) ctl.abort(); }, 30000), init;
+      if (conArchivos) {
+        var fd = new FormData();
+        fd.append('name', o.nombre || ''); if (o.responderA) fd.append('email', o.responderA);
+        fd.append('_subject', o.asunto || 'Mensaje desde la web'); fd.append('_captcha', 'false'); fd.append('_template', 'box'); fd.append('_honey', '');
+        if (o.cc) fd.append('_cc', o.cc);
+        fd.append('mensaje', texto);
+        o.archivos.forEach(function (a) { fd.append('attachment', a.blob, a.nombre); });
+        init = { method: 'POST', headers: { Accept: 'application/json' }, body: fd };
+      } else {
+        var j = { name: o.nombre || '', _subject: o.asunto || 'Mensaje desde la web', _captcha: 'false', _template: 'box', _honey: '', mensaje: texto };
+        if (o.responderA) j.email = o.responderA;
+        if (o.cc) j._cc = o.cc;
+        init = { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(j) };
+      }
+      if (ctl) init.signal = ctl.signal;
+      return fetch(url, init).then(function (r) { clearTimeout(tm); return r.json().catch(function () { return {}; }).then(function (j) { return r.ok && (j.success === true || j.success === 'true'); }); },
+        function () { clearTimeout(tm); throw new Error('red'); });
+    }
+    var archivos = (o.archivos || []).filter(function (a) { return a && a.blob; });
+    var p = archivos.length ? pedir(true).then(function (ok) { return ok ? { ok: true, conArchivos: true } : pedir(false).then(function (ok2) { return ok2 ? { ok: true, conArchivos: false } : { ok: false, motivo: 'servicio' }; }); },
+      function () { return pedir(false).then(function (ok2) { return ok2 ? { ok: true, conArchivos: false } : { ok: false, motivo: 'servicio' }; }); })
+      : pedir(false).then(function (ok) { return ok ? { ok: true, conArchivos: false } : { ok: false, motivo: 'servicio' }; });
+    return p.catch(function () { return { ok: false, motivo: 'red' }; }).then(function (r) {
+      _enviando = false; if (r.ok) _ultimo = { clave: clave, t: Date.now() }; return r;
+    });
+  };
   D.cargarFormulario = function () {   // sin caché larga: el cambio se nota a los pocos segundos
     return new Promise(function (ok) {
       var s = document.createElement('script'); s.src = D.raiz + 'config/formulario.js?t=' + Math.floor(Date.now() / 30000);
