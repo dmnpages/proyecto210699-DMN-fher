@@ -7,6 +7,9 @@ Dreamers.talento({
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
+  "fotoPerfil": "foto-perfil.webp",
+  "posicionFotoPerfil": "50% 50%",
+  "fotoPerfilZoom": 1,
   "genero": "M",
   "categorias": [
     "Streamer",
