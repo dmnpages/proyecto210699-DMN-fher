@@ -49,7 +49,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "273K",
+    "valor": "273.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -123,7 +123,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/lachelugaming/",
-      "seguidores": "532"
+      "seguidores": "530"
     },
     {
       "plataforma": "Twitch",
@@ -173,7 +173,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/kimera_sm/",
-      "seguidores": "350"
+      "seguidores": "351"
     },
     {
       "plataforma": "Tiktok",
@@ -184,7 +184,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@kimerasm/",
-      "seguidores": "586"
+      "seguidores": "585"
     },
     {
       "plataforma": "Twitch",
@@ -205,7 +205,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "150.2K",
+    "valor": "150.8K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -271,7 +271,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/sr.mitu/",
-      "seguidores": "202"
+      "seguidores": "203"
     },
     {
       "plataforma": "Tiktok",
@@ -350,7 +350,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "140.1K",
+    "valor": "140.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -359,7 +359,7 @@ Dreamers._actual="thepeggo";
 Dreamers.talento({
   "nombre": "Thepeggo",
   "ciudad": "",
-  "seguidores": "45.4K",
+  "seguidores": "45.5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -380,7 +380,7 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@thepeggonic/",
       "clave": true,
-      "seguidores": "42.3K"
+      "seguidores": "42.4K"
     },
     {
       "plataforma": "Facebook",
@@ -409,7 +409,7 @@ Dreamers._actual="flamera";
 Dreamers.talento({
   "nombre": "Flamera",
   "ciudad": "",
-  "seguidores": "35.5K",
+  "seguidores": "35.6K",
   "descripcion": "Creadora de contenido, streamer y cosplayer nicaragüense, apasionada por los videojuegos, el anime y la cultura geek. Le encanta compartir sus hobbies y conectar con la comunidad geek del país.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50.3125%",
@@ -434,12 +434,12 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/profile.php?id=61576859537067",
-      "seguidores": "3.6K"
+      "seguidores": "3.7K"
     },
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@flameraa",
-      "seguidores": "810"
+      "seguidores": "811"
     }
   ],
   "formatos": [
@@ -455,7 +455,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "740.2K",
+    "valor": "741.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -478,7 +478,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/soybryam06c/",
-      "seguidores": "555"
+      "seguidores": "556"
     },
     {
       "plataforma": "Tiktok",
@@ -550,7 +550,7 @@ Dreamers.talento({
     "Cosméticos"
   ],
   "dato": {
-    "valor": "438K",
+    "valor": "438.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -604,7 +604,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "594.8K",
+    "valor": "597K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -613,7 +613,7 @@ Dreamers._actual="jares";
 Dreamers.talento({
   "nombre": "Jares Mayerling",
   "ciudad": "Matagalpa",
-  "seguidores": "4.4K",
+  "seguidores": "4.5K",
   "descripcion": "Creadora de contenido enfocada en el mundo del anime, cosplay y gaming.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -633,7 +633,7 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@jares_mayerling/",
       "clave": true,
-      "seguidores": "3.2K"
+      "seguidores": "3.3K"
     }
   ],
   "formatos": [
@@ -699,7 +699,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "584K",
+    "valor": "585K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -721,7 +721,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/daneska_solorzano/",
-      "seguidores": "722"
+      "seguidores": "734"
     },
     {
       "plataforma": "Tiktok",
@@ -743,7 +743,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "30.7K",
+    "valor": "30.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -813,13 +813,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/fresita_agridulce_/",
-      "seguidores": "603"
+      "seguidores": "602"
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@samy.fresita/",
       "clave": true,
-      "seguidores": "556"
+      "seguidores": "557"
     }
   ],
   "formatos": [
@@ -1036,7 +1036,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "26.7K",
+    "valor": "26.8K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1089,7 +1089,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "36.9K",
+    "valor": "37.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1143,7 +1143,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "408.4K",
+    "valor": "408.5K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1187,7 +1187,7 @@ Dreamers.talento({
     "Musicales"
   ],
   "dato": {
-    "valor": "358.3K",
+    "valor": "359.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1248,7 +1248,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "21.3K",
+    "valor": "21.4K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1258,7 +1258,7 @@ Dreamers.talento({
   "nombre": " Fer Ciech",
   "ciudad": "Carazo",
   "correo": "ferciech06@gmail.com",
-  "seguidores": "11.4K",
+  "seguidores": "11.5K",
   "descripcion": "Cosplayer nacional con 10 años de experiencia. Comparte sus procesos, técnicas y materiales en redes sociales. Busca unirse al equipo para aportar contenido de valor, compartir sus conocimientos y motivar a otros, ayudando a crecer y fortalecer la comunidad en el país.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -1277,7 +1277,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/ferciech/",
-      "seguidores": "3.8K"
+      "seguidores": "3.9K"
     },
     {
       "plataforma": "Facebook",
@@ -1294,7 +1294,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "349.6K",
+    "valor": "350.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1304,7 +1304,7 @@ Dreamers.talento({
   "nombre": "Startter Gamers",
   "ciudad": "",
   "correo": "starttergames@gmail.com",
-  "seguidores": "4.3K",
+  "seguidores": "5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -1318,7 +1318,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/starttergamers/",
-      "seguidores": "461"
+      "seguidores": "462"
     },
     {
       "plataforma": "Twitch",
@@ -1328,13 +1328,18 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@starttergamers/",
-      "clave": true,
-      "seguidores": "3K"
+      "seguidores": "3K",
+      "clave": true
     },
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/StartterGamers",
-      "seguidores": "477"
+      "seguidores": "479"
+    },
+    {
+      "plataforma": "Youtube",
+      "enlace": "https://www.youtube.com/@starttergamers",
+      "seguidores": "703"
     }
   ],
   "formatos": [
@@ -1359,7 +1364,7 @@ Dreamers.talento({
   "nombre": "Skeint MC",
   "ciudad": "Matagalpa",
   "correo": "iskeintplayer@gmail.com",
-  "seguidores": "785",
+  "seguidores": "790",
   "descripcion": "Creador de contenido con el objetivo de crecer y aprender en comunidad. Desea aportar sus habilidades, colaborar y compartir ideas para crear contenido de alta calidad y alcanzar nuevas metas junto a un equipo de trabajo.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50.390625% 50%",
@@ -1372,7 +1377,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@skeint_mc",
-      "seguidores": "122"
+      "seguidores": "125"
     },
     {
       "plataforma": "Twitch",
@@ -1388,12 +1393,12 @@ Dreamers.talento({
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/skeint_mc",
       "clave": true,
-      "seguidores": "419"
+      "seguidores": "420"
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@skeint_mc",
-      "seguidores": "171"
+      "seguidores": "172"
     }
   ],
   "formatos": [
@@ -1435,7 +1440,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/tanooki_ni",
-      "seguidores": "29"
+      "seguidores": "30"
     },
     {
       "plataforma": "Facebook",
@@ -1445,7 +1450,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@tanooki_ni",
-      "seguidores": "106"
+      "seguidores": "105"
     }
   ],
   "formatos": [
@@ -1459,7 +1464,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "6.2K",
+    "valor": "6.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1487,7 +1492,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/doggiman7/",
-      "seguidores": "589"
+      "seguidores": "590"
     }
   ],
   "formatos": [
@@ -1497,7 +1502,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "47.3K",
+    "valor": "47.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1520,7 +1525,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/tate_kc_/",
-      "seguidores": "993"
+      "seguidores": "992"
     },
     {
       "plataforma": "Tiktok",
@@ -1546,7 +1551,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "94.1K",
+    "valor": "94.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1711,7 +1716,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "961.7K",
+    "valor": "961.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1750,7 +1755,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "19.9K",
+    "valor": "20.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1825,7 +1830,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@rvkaru",
-      "seguidores": "651"
+      "seguidores": "650"
     },
     {
       "plataforma": "Tiktok",
@@ -1849,7 +1854,7 @@ Dreamers.talento({
     "Entretenimiento"
   ],
   "dato": {
-    "valor": "10.3K",
+    "valor": "57K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1873,7 +1878,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@shisudool",
-      "seguidores": "166"
+      "seguidores": "173"
     },
     {
       "plataforma": "Instagram",
@@ -1996,7 +2001,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/_lesliezr_",
-      "seguidores": "267"
+      "seguidores": "266"
     },
     {
       "plataforma": "Tiktok",
@@ -2037,7 +2042,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/syngmau_/",
-      "seguidores": "326"
+      "seguidores": "327"
     },
     {
       "plataforma": "Tiktok",
@@ -2055,7 +2060,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "784.2K",
+    "valor": "784.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -2088,7 +2093,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/thecolemann777/",
-      "seguidores": "301"
+      "seguidores": "302"
     }
   ],
   "formatos": [
@@ -2108,7 +2113,7 @@ Dreamers.talento({
   "nombre": "Aritz cosplay",
   "ciudad": "Managua",
   "correo": "roroniko544@gmail.com",
-  "seguidores": "547",
+  "seguidores": "549",
   "descripcion": "Creadora de contenido y cosplayer enfocada en la cultura pop en Nicaragua, destacando por su constancia, participación en eventos y dominio en costura, maquillaje y fabricación de props. Con una audiencia propia ya consolidada, busca colaborar con otros creadores del medio, ampliar su presencia en convenciones y seguir elevando la calidad de su contenido para conectar con más personas.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -2128,12 +2133,12 @@ Dreamers.talento({
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/aritz_cosplay",
       "clave": true,
-      "seguidores": "269"
+      "seguidores": "270"
     },
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/profile.php?id=61577870500142#",
-      "seguidores": "161"
+      "seguidores": "162"
     }
   ],
   "formatos": [
@@ -2191,7 +2196,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "74.9K",
+    "valor": "75K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -2243,7 +2248,7 @@ Dreamers.talento({
   "nombre": "Marmota Geek",
   "ciudad": "Managua",
   "correo": "jalex.paramo@gmail.com",
-  "seguidores": "15.1K",
+  "seguidores": "15.2K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -2272,12 +2277,12 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/marmotageek/",
-      "seguidores": "785"
+      "seguidores": "788"
     },
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/MarmotaGeek/",
-      "seguidores": "2.2K"
+      "seguidores": "2.3K"
     }
   ],
   "formatos": [
@@ -2389,7 +2394,7 @@ Dreamers.talento({
   "nombre": "Ashlys21",
   "ciudad": "Managua",
   "correo": "araicaashlys@gmail.com",
-  "seguidores": "241",
+  "seguidores": "243",
   "descripcion": "Diseñadora gráfica y productora audiovisual que combina estética y narrativa para crear piezas de impacto, explorando además el cosplay y la caracterización para contar historias.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -2410,7 +2415,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@ashlys21",
-      "seguidores": "149",
+      "seguidores": "151",
       "clave": true
     }
   ],
@@ -2426,7 +2431,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "6K",
+    "valor": "6.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [
@@ -2442,7 +2447,7 @@ Dreamers.talento({
   "nombre": "Pollino",
   "ciudad": "Ocotal",
   "correo": "ciprianochavarria@gmail.com",
-  "seguidores": "204.9K",
+  "seguidores": "205K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -2456,7 +2461,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@pollinot",
-      "seguidores": "51.9K"
+      "seguidores": "52K"
     },
     {
       "plataforma": "Youtube",
@@ -2481,7 +2486,7 @@ Dreamers.talento({
     "Tecnología"
   ],
   "dato": {
-    "valor": "904.3K",
+    "valor": "905.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -2526,7 +2531,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "6K",
+    "valor": "6.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -2536,7 +2541,7 @@ Dreamers.talento({
   "nombre": "Darrell GG",
   "ciudad": "Managua",
   "correo": "gutierrezdarrell528@gmail.com",
-  "seguidores": "665",
+  "seguidores": "666",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -2550,7 +2555,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/darrellgarcia182",
-      "seguidores": "204"
+      "seguidores": "205"
     },
     {
       "plataforma": "Tiktok",
@@ -2619,44 +2624,42 @@ Dreamers.talento({
   },
   "frames": []
 });
-Dreamers._actual="chinoshi";
+Dreamers._actual="la-cabra-geek";
 Dreamers.talento({
-  "nombre": "Chinoshi",
-  "ciudad": "Managua",
-  "correo": "ligadevillano4ever.dabi@gmail.com",
-  "seguidores": "1.8K",
+  "nombre": "La Cabra Geek ",
+  "ciudad": "Matagalpa",
+  "correo": "bryanmolinares73@gmail.com",
+  "seguidores": "4.2K",
   "descripcion": "",
   "foto": "foto-admin.webp",
-  "posicionFoto": "48.4375% 37.74999237060547%",
-  "fotoZoom": 1.33,
-  "genero": "M",
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
+  "genero": "H",
+  "nacimiento": "10-03",
   "categorias": [
-    "Cosplayer",
-    "Cosmaker"
+    "Streamer"
   ],
   "redes": [
     {
-      "plataforma": "Tiktok",
-      "enlace": "https://www.tiktok.com/@_chinoshicosplay_",
-      "clave": true,
-      "seguidores": "1.2K"
+      "plataforma": "Facebook",
+      "enlace": "https://www.facebook.com/share/1DSom95u19/",
+      "seguidores": "2.3K"
     },
     {
       "plataforma": "Instagram",
-      "enlace": "https://www.instagram.com/chinoshi_art",
-      "seguidores": "603"
+      "enlace": "https://www.instagram.com/la_cabra_geek?bqrl=MTkxbXd2ZHE5YmE4cA%3D%3D",
+      "seguidores": "1.2K"
+    },
+    {
+      "plataforma": "Tiktok",
+      "enlace": "https://www.tiktok.com/@la_cabra_geek?_r=1&_t=ZS-9BiAmFC32sa",
+      "seguidores": "742"
     }
   ],
-  "formatos": [
-    "Videos cortos",
-    "Cosplay"
-  ],
-  "ideal": [
-    "Anime y cultura pop",
-    "Eventos"
-  ],
+  "formatos": [],
+  "ideal": [],
   "dato": {
-    "valor": "21K",
+    "valor": "9.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -2669,6 +2672,7 @@ Dreamers.talento({
   "seguidores": "2.8K",
   "descripcion": "Creador de contenido autodidacta y multifacético cuyo motor principal es la iniciativa práctica. Se define por su capacidad de construir soluciones desde cero, impulsado por el propósito genuino de aportar estructura, dar visibilidad y fortalecer el crecimiento de la comunidad de creadores de su entorno.",
   "foto": "foto-admin.webp",
+  "fundador": true,
   "posicionFoto": "50% 50%",
   "fotoZoom": 1.3,
   "genero": "H",
@@ -2688,13 +2692,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/fherrera_14",
-      "seguidores": "470",
+      "seguidores": "471",
       "clave": true
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@fherrera_14",
-      "seguidores": "342"
+      "seguidores": "344"
     },
     {
       "plataforma": "Twitch",
@@ -2737,6 +2741,7 @@ Dreamers.talento({
   "seguidores": "2.2K",
   "descripcion": "Diseñadora creativa y apasionada por el diseño gráfico y el marketing digital, con experiencia en creación de contenido visual, publicidad y gestión de redes sociales. Se destaca por su originalidad, atención al detalle y capacidad para transformar ideas en propuestas atractivas e innovadoras.",
   "foto": "foto-admin.webp",
+  "fundador": true,
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "M",
@@ -2749,13 +2754,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/nathy.jca",
-      "seguidores": "360",
+      "seguidores": "364",
       "clave": true
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@ladelpar",
-      "seguidores": "74"
+      "seguidores": "75"
     },
     {
       "plataforma": "Facebook",
@@ -2770,7 +2775,49 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "918",
+    "valor": "922",
+    "texto": "Likes totales en TikTok"
+  },
+  "frames": []
+});
+Dreamers._actual="chinoshi";
+Dreamers.talento({
+  "nombre": "Chinoshi",
+  "ciudad": "Managua",
+  "correo": "ligadevillano4ever.dabi@gmail.com",
+  "seguidores": "1.8K",
+  "descripcion": "",
+  "foto": "foto-admin.webp",
+  "posicionFoto": "48.4375% 37.74999237060547%",
+  "fotoZoom": 1.33,
+  "genero": "M",
+  "categorias": [
+    "Cosplayer",
+    "Cosmaker"
+  ],
+  "redes": [
+    {
+      "plataforma": "Tiktok",
+      "enlace": "https://www.tiktok.com/@_chinoshicosplay_",
+      "clave": true,
+      "seguidores": "1.2K"
+    },
+    {
+      "plataforma": "Instagram",
+      "enlace": "https://www.instagram.com/chinoshi_art",
+      "seguidores": "603"
+    }
+  ],
+  "formatos": [
+    "Videos cortos",
+    "Cosplay"
+  ],
+  "ideal": [
+    "Anime y cultura pop",
+    "Eventos"
+  ],
+  "dato": {
+    "valor": "21K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

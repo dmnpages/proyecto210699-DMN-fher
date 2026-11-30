@@ -37,7 +37,7 @@ Dreamers.talento({
     "Cosméticos"
   ],
   "dato": {
-    "valor": "438K",
+    "valor": "438.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

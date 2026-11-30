@@ -5,6 +5,7 @@ Dreamers.talento({
   "seguidores": "2.8K",
   "descripcion": "Creador de contenido autodidacta y multifacético cuyo motor principal es la iniciativa práctica. Se define por su capacidad de construir soluciones desde cero, impulsado por el propósito genuino de aportar estructura, dar visibilidad y fortalecer el crecimiento de la comunidad de creadores de su entorno.",
   "foto": "foto-admin.webp",
+  "fundador": true,
   "posicionFoto": "50% 50%",
   "fotoZoom": 1.3,
   "genero": "H",
@@ -24,13 +25,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/fherrera_14",
-      "seguidores": "470",
+      "seguidores": "471",
       "clave": true
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@fherrera_14",
-      "seguidores": "342"
+      "seguidores": "344"
     },
     {
       "plataforma": "Twitch",

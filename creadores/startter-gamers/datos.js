@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Startter Gamers",
   "ciudad": "",
   "correo": "starttergames@gmail.com",
-  "seguidores": "4.3K",
+  "seguidores": "5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -16,7 +16,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/starttergamers/",
-      "seguidores": "461"
+      "seguidores": "462"
     },
     {
       "plataforma": "Twitch",
@@ -26,13 +26,18 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@starttergamers/",
-      "clave": true,
-      "seguidores": "3K"
+      "seguidores": "3K",
+      "clave": true
     },
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/StartterGamers",
-      "seguidores": "477"
+      "seguidores": "479"
+    },
+    {
+      "plataforma": "Youtube",
+      "enlace": "https://www.youtube.com/@starttergamers",
+      "seguidores": "703"
     }
   ],
   "formatos": [

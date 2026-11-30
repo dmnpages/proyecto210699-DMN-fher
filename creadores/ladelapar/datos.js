@@ -5,6 +5,7 @@ Dreamers.talento({
   "seguidores": "2.2K",
   "descripcion": "Diseñadora creativa y apasionada por el diseño gráfico y el marketing digital, con experiencia en creación de contenido visual, publicidad y gestión de redes sociales. Se destaca por su originalidad, atención al detalle y capacidad para transformar ideas en propuestas atractivas e innovadoras.",
   "foto": "foto-admin.webp",
+  "fundador": true,
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "M",
@@ -17,13 +18,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/nathy.jca",
-      "seguidores": "360",
+      "seguidores": "364",
       "clave": true
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@ladelpar",
-      "seguidores": "74"
+      "seguidores": "75"
     },
     {
       "plataforma": "Facebook",
@@ -38,7 +39,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "918",
+    "valor": "922",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

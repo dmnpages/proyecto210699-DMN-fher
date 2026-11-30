@@ -172,7 +172,7 @@
       var contacto = D.irA('contacto/');
       el.innerHTML =
         '<section class="tp"><div class="in"><div class="crumb"><a href="' + D.irA('creadores/') + '">' + D.esc(c.migas) + '</a> / ' + D.esc(t.nombre) + '</div>' +
-        '<div class="tgrid"><div class="photo' + D.claseCumple(t) + D.claseAmbiente(t) + '">' + D.img(D.rutaFoto(t), t.nombre, t, true) + D.confeti(t) + D.ambienteCard(t) + '</div><div>' + D.insigniaCumple(t) +
+        '<div class="tgrid"><div class="photo' + D.claseCumple(t) + D.claseAmbiente(t) + '">' + D.img(D.rutaFoto(D.fotoPagina(t)), t.nombre, D.fotoPagina(t), true) + D.confeti(t) + D.ambienteCard(t) + '</div><div>' + D.insigniaCumple(t) +
         '<span class="tag">' + D.categoriasDe(t).map(function (x) { return D.esc(x); }).join(' / ') + '</span><h1>' + D.esc(t.nombre) + '</h1><p class="lead">' + D.esc(t.descripcion) + '</p>' +
         '<div class="kv"><div><b>' + D.esc(D.totalSeguidores(t)) + '+</b><span>' + D.esc(c.seguidoresTotal) + '</span></div>' + dato +
         (String(t.ciudad || '').trim() ? '<div><b>' + D.esc(t.ciudad) + '</b><span>' + D.esc(c.baseEn) + '</span></div>' : '') + '</div>' +

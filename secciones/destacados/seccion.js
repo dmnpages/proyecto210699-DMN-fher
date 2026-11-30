@@ -10,7 +10,8 @@
     var c = D.contenido.destacados, e = c.etiquetas || {}, est = c.estadisticas || {};
     var o = (D.contenidoOriginal || {}).destacados || c;   // las carpetas se leen del original (sin traducir)
     var cr = D.crecimiento || {};
-    function porCarpeta(x) { return x ? D.talentos.filter(function (t) { return t.carpeta === x; })[0] : null; }
+    // Los fundadores/dueños (marcados en el editor, no se muestra al público) nunca salen aquí.
+    function porCarpeta(x) { return x ? D.talentos.filter(function (t) { return t.carpeta === x && t.fundador !== true; })[0] : null; }
     function cifra(n) { return D.formatoSeguidores(Math.round(n)); }
     function dato(txt, n) { return String(txt || '').replace('{n}', cifra(n)); }
     var orden = [], mapa = {};
@@ -25,7 +26,7 @@
       (estadistica || []).forEach(function (x) { if (x && m.est.indexOf(x) < 0) m.est.push(x); });
     }
     // Quien está de cumpleaños sale primero (su tarjeta ya lleva la etiqueta «¡Está de cumpleaños!»).
-    D.talentos.filter(D.esCumple).forEach(function (t) { poner(t, null); });
+    D.talentos.filter(function (t) { return t.fundador !== true && D.esCumple(t); }).forEach(function (t) { poner(t, null); });
 
     var forzado = { semana: o.semana, promesa: o.promesa, visitado: o.visitado };
     var tSemana = porCarpeta(forzado.semana || cr.semana);

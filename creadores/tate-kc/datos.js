@@ -15,7 +15,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/tate_kc_/",
-      "seguidores": "993"
+      "seguidores": "992"
     },
     {
       "plataforma": "Tiktok",
@@ -41,7 +41,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "94.1K",
+    "valor": "94.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

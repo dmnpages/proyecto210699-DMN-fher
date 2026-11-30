@@ -183,6 +183,12 @@
     if (/^(data:|https?:)/.test(foto)) return foto;
     return D.raiz + 'creadores/' + t.carpeta + '/' + foto;
   };
+  // Foto de la PÁGINA del creador. Si tiene una propia (fotoPerfil) se usa esa con su encuadre;
+  // si no, se usa la misma de la tarjeta (con el encuadre de la tarjeta) hasta que se cambie.
+  D.fotoPagina = function (t) {
+    if (!t || !String(t.fotoPerfil || '').trim()) return t;
+    return { carpeta: t.carpeta, foto: t.fotoPerfil, posicionFoto: t.posicionFotoPerfil, fotoZoom: t.fotoPerfilZoom };
+  };
   D.img = function (src, alt, talento, urgente) {
     if (src && !/^([a-z][a-z0-9+.-]*:|\/)/i.test(src)) src = D.raiz + src;
     var posicion = talento && talento.posicionFoto ? D.esc(talento.posicionFoto) : '50% 50%';

@@ -54,7 +54,8 @@ Dreamers.listaTalentos = [
   "oleslie",
   "darrell-gg",
   "nuevo-creador",
-  "chinoshi",
+  "la-cabra-geek",
   "fherrera14",
-  "ladelapar"
+  "ladelapar",
+  "chinoshi"
 ];
