@@ -16,7 +16,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/starttergamers/",
-      "seguidores": "462"
+      "seguidores": "461"
     },
     {
       "plataforma": "Twitch",
@@ -32,7 +32,7 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/StartterGamers",
-      "seguidores": "479"
+      "seguidores": "477"
     },
     {
       "plataforma": "Youtube",

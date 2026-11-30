@@ -15,7 +15,8 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@miacano0",
-      "seguidores": "2.4K"
+      "seguidores": "2.4K",
+      "clave": true
     },
     {
       "plataforma": "Instagram",

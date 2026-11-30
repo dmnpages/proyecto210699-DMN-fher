@@ -16,7 +16,8 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/share/1DSom95u19/",
-      "seguidores": "2.3K"
+      "seguidores": "2.3K",
+      "clave": true
     },
     {
       "plataforma": "Instagram",
@@ -30,7 +31,9 @@ Dreamers.talento({
     }
   ],
   "formatos": [],
-  "ideal": [],
+  "ideal": [
+    "Gaming"
+  ],
   "dato": {
     "valor": "9.9K",
     "texto": "Likes totales en TikTok"

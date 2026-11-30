@@ -21,7 +21,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/tanooki_ni",
-      "seguidores": "30"
+      "seguidores": "29"
     },
     {
       "plataforma": "Facebook",
@@ -31,7 +31,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@tanooki_ni",
-      "seguidores": "105"
+      "seguidores": "106"
     }
   ],
   "formatos": [
@@ -45,7 +45,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "6.3K",
+    "valor": "6.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
