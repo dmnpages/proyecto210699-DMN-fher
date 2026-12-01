@@ -49,7 +49,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "273K",
+    "valor": "273.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -82,7 +82,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/yanfluu",
-      "seguidores": "61"
+      "seguidores": "63"
     }
   ],
   "formatos": [
@@ -138,7 +138,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@lachelugaming",
-      "seguidores": "120"
+      "seguidores": "121"
     }
   ],
   "formatos": [
@@ -2706,18 +2706,18 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/fherrera_14",
-      "seguidores": "470",
+      "seguidores": "471",
       "clave": true
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@fherrera_14",
-      "seguidores": "342"
+      "seguidores": "353"
     },
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/fherrera14",
-      "seguidores": "124"
+      "seguidores": "125"
     },
     {
       "plataforma": "Facebook",
@@ -2742,7 +2742,7 @@ Dreamers.talento({
     }
   ],
   "dato": {
-    "valor": "4.4K",
+    "valor": "4.5K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

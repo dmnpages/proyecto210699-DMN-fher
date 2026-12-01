@@ -1,5 +1,5 @@
 Dreamers.autoContenido("fherrera14", {
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-01",
   "elegidos": [
     "https://www.youtube.com/watch?v=sdCMiS-8AQ8",
     "https://www.instagram.com/reel/Da8zJGWSQL3/",
@@ -21,12 +21,12 @@ Dreamers.autoContenido("fherrera14", {
     "https://www.youtube.com/watch?v=sdCMiS-8AQ8": 12,
     "https://www.youtube.com/watch?v=hzMsytXttOw": 1329,
     "https://www.youtube.com/watch?v=WRzPjRaB5Ms": 1908,
-    "https://www.youtube.com/watch?v=SCDY4UMgKm0": 29,
-    "https://www.youtube.com/watch?v=7TvUMYuP7uU": 51,
-    "https://www.youtube.com/watch?v=WWJKMAbIEpA": 52,
+    "https://www.youtube.com/watch?v=SCDY4UMgKm0": 30,
+    "https://www.youtube.com/watch?v=7TvUMYuP7uU": 52,
+    "https://www.youtube.com/watch?v=WWJKMAbIEpA": 53,
     "https://www.youtube.com/watch?v=-dFAgxlp-0Y": 1435,
-    "https://www.youtube.com/watch?v=ROUeooRPrVk": 16988,
-    "https://www.youtube.com/watch?v=s9d8RKIIuAA": 2825
+    "https://www.youtube.com/watch?v=ROUeooRPrVk": 17011,
+    "https://www.youtube.com/watch?v=s9d8RKIIuAA": 2828
   },
   "titulos": {
     "https://www.youtube.com/watch?v=sdCMiS-8AQ8": "Fan Made | My Heart – Different Heaven & EH!DE | Official Video",
@@ -86,21 +86,21 @@ Dreamers.autoContenido("fherrera14", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=SCDY4UMgKm0",
       "titulo": "Evento de cocina en Minecraft con creadores de Latinoamérica",
-      "vistas": 29,
+      "vistas": 30,
       "fecha": 1778052391
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=7TvUMYuP7uU",
       "titulo": "Remember My Name (Sad Emotional Rap) | Effeich",
-      "vistas": 51,
+      "vistas": 52,
       "fecha": 1768794626
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=WWJKMAbIEpA",
       "titulo": "FH | Effeich - BackSpace",
-      "vistas": 52,
+      "vistas": 53,
       "fecha": 1765527201
     },
     {
@@ -114,14 +114,14 @@ Dreamers.autoContenido("fherrera14", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ROUeooRPrVk",
       "titulo": "Ben 10 Opening completo | FanMade",
-      "vistas": 16988,
+      "vistas": 17011,
       "fecha": 1746200841
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=s9d8RKIIuAA",
       "titulo": "SENDOKAI CHAMPIONS Opening Completo | FanMade",
-      "vistas": 2825,
+      "vistas": 2828,
       "fecha": 1745223253
     },
     {
@@ -137,6 +137,13 @@ Dreamers.autoContenido("fherrera14", {
       "titulo": "",
       "vistas": null,
       "fecha": 1712683202
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/1722982072764353/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     },
     {
       "red": "twitch",

@@ -1,21 +1,21 @@
 Dreamers.autoContenido("yan", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-11-30",
   "elegidos": [
     "https://www.tiktok.com/@yanfluu/video/7707762349758827784",
+    "https://www.instagram.com/reel/DgQ3vYPsYQN/",
     "https://www.tiktok.com/@yanfluu/video/7712608756734971144",
     "https://www.tiktok.com/@yanfluu/video/7712601203577752839",
-    "https://www.tiktok.com/@yanfluu/video/7712193566969253138",
-    "https://www.tiktok.com/@yanfluu/video/7711972640050711826"
+    "https://www.tiktok.com/@yanfluu/video/7712193566969253138"
   ],
   "reserva": [
+    "https://www.tiktok.com/@yanfluu/video/7711972640050711826",
     "https://www.tiktok.com/@yanfluu/video/7711930966725430546",
     "https://www.instagram.com/reel/DgJJOlzMoPM/",
     "https://www.tiktok.com/@yanfluu/video/7711881898296904968",
     "https://www.tiktok.com/@yanfluu/video/7711579174737104146",
     "https://www.tiktok.com/@yanfluu/video/7710772990341827847",
     "https://www.instagram.com/reel/DgA9NN4M0d2/",
-    "https://www.tiktok.com/@yanfluu/video/7710436948002737416",
-    "https://www.tiktok.com/@yanfluu/video/7710095846087462152"
+    "https://www.tiktok.com/@yanfluu/video/7710436948002737416"
   ],
   "fijados": [
     "https://www.tiktok.com/@yanfluu/video/7707762349758827784"
@@ -37,8 +37,7 @@ Dreamers.autoContenido("yan", {
     "https://www.tiktok.com/@yanfluu/video/7706720494329793799": 4488,
     "https://www.tiktok.com/@yanfluu/video/7706343615915855122": 6531,
     "https://www.tiktok.com/@yanfluu/video/7706314076816772370": 2418,
-    "https://www.tiktok.com/@yanfluu/video/7706013938244209926": 188500,
-    "https://www.tiktok.com/@yanfluu/video/7681465865312750856": 9428
+    "https://www.tiktok.com/@yanfluu/video/7706013938244209926": 188500
   },
   "candidatas": [
     {
@@ -47,6 +46,13 @@ Dreamers.autoContenido("yan", {
       "titulo": "",
       "vistas": 9123,
       "fecha": 1794603269
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgQ3vYPsYQN/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795822453
     },
     {
       "red": "tiktok",
@@ -313,13 +319,6 @@ Dreamers.autoContenido("yan", {
       "titulo": "",
       "vistas": null,
       "fecha": 1789436554
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@yanfluu/video/7681465865312750856",
-      "titulo": "",
-      "vistas": 9428,
-      "fecha": 1788480641
     }
   ]
 });

@@ -35,7 +35,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@lachelugaming",
-      "seguidores": "120"
+      "seguidores": "121"
     }
   ],
   "formatos": [

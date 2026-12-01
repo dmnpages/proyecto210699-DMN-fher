@@ -1,28 +1,28 @@
 Dreamers.autoContenido("indira", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-11-30",
   "elegidos": [
+    "https://www.instagram.com/reel/DgTEl9mxh3_/",
     "https://www.instagram.com/reel/DgIuNbyRq2V/",
     "https://www.instagram.com/reel/DgGm73rs3rF/",
     "https://www.youtube.com/watch?v=EJcj2ohZepA",
-    "https://www.tiktok.com/@indirapellas/video/7711434472738098484",
-    "https://www.instagram.com/p/DgEewSVNVwc/"
+    "https://www.tiktok.com/@indirapellas/video/7711434472738098484"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DgEewSVNVwc/",
     "https://www.tiktok.com/@indirapellas/video/7710406504062504199",
     "https://www.instagram.com/reel/Df-u79YxdXh/",
     "https://www.instagram.com/p/Df7ztaymVWV/",
     "https://www.tiktok.com/@indirapellas/video/7709650455147646209",
     "https://www.instagram.com/reel/Df5YVnFx0ym/",
     "https://www.tiktok.com/@indirapellas/video/7709605639256919314",
-    "https://www.instagram.com/p/Df3q6wZFeI_/",
-    "https://www.tiktok.com/@indirapellas/video/7709333403945946375"
+    "https://www.instagram.com/p/Df3q6wZFeI_/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=EJcj2ohZepA": 1222,
-    "https://www.youtube.com/watch?v=Sym7Sy1VU00": 1168,
-    "https://www.youtube.com/watch?v=-ec4MP_wzb0": 1565,
-    "https://www.youtube.com/watch?v=395pWO4XdFE": 2461,
-    "https://www.youtube.com/watch?v=V4IuJP03vOc": 1921
+    "https://www.youtube.com/watch?v=EJcj2ohZepA": 1223,
+    "https://www.youtube.com/watch?v=Sym7Sy1VU00": 1172,
+    "https://www.youtube.com/watch?v=-ec4MP_wzb0": 1566,
+    "https://www.youtube.com/watch?v=395pWO4XdFE": 2462,
+    "https://www.youtube.com/watch?v=V4IuJP03vOc": 1922
   },
   "titulos": {
     "https://www.youtube.com/watch?v=EJcj2ohZepA": "😀 #blackclover #blackcloveredit #astablackclover #anime #fyp #crunchyroll #otaku",
@@ -32,6 +32,13 @@ Dreamers.autoContenido("indira", {
     "https://www.youtube.com/watch?v=V4IuJP03vOc": "De suerte me lo miré en emisión en 2017 #blackcloveredit #blackclover #friki #anime #crunc"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgTEl9mxh3_/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795896301
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgIuNbyRq2V/",
@@ -50,7 +57,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=EJcj2ohZepA",
       "titulo": "😀 #blackclover #blackcloveredit #astablackclover #anime #fyp #crunchyroll #otaku",
-      "vistas": 1222,
+      "vistas": 1223,
       "fecha": 1795458530
     },
     {
@@ -127,7 +134,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Sym7Sy1VU00",
       "titulo": "¿Que piensas tu? #nicaragua #otaku #convenciones #friki #tsunami #anime #fyp #managua",
-      "vistas": 1168,
+      "vistas": 1172,
       "fecha": 1794948319
     },
     {
@@ -148,7 +155,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=-ec4MP_wzb0",
       "titulo": "¿Para vos cual es la mejor pareja?#nicaragua #anime #convenciones #otaku #friki #managua #",
-      "vistas": 1565,
+      "vistas": 1566,
       "fecha": 1794878764
     },
     {
@@ -274,7 +281,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=395pWO4XdFE",
       "titulo": "🙄 #blackclover #blackcloveredit #friki #otaku #anime #yuno #crunchyroll",
-      "vistas": 2461,
+      "vistas": 2462,
       "fecha": 1794354384
     },
     {
@@ -295,7 +302,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=V4IuJP03vOc",
       "titulo": "De suerte me lo miré en emisión en 2017 #blackcloveredit #blackclover #friki #anime #crunc",
-      "vistas": 1921,
+      "vistas": 1922,
       "fecha": 1794284495
     },
     {
@@ -304,13 +311,6 @@ Dreamers.autoContenido("indira", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794265767
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@indirapellas/video/7705597002020605202",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794099109
     }
   ]
 });
