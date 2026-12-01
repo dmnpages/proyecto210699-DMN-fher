@@ -7,6 +7,7 @@ Dreamers.talento({
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "M",
+  "nacimiento": "12-01",
   "categorias": [
     "Streamer"
   ],
@@ -24,8 +25,8 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/Oleslie/",
-      "clave": true,
-      "seguidores": "3.3K"
+      "seguidores": "3.3K",
+      "clave": true
     }
   ],
   "formatos": [
