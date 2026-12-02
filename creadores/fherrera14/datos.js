@@ -31,12 +31,12 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@fherrera_14",
-      "seguidores": "353"
+      "seguidores": "355"
     },
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/fherrera14",
-      "seguidores": "125"
+      "seguidores": "126"
     },
     {
       "plataforma": "Facebook",
