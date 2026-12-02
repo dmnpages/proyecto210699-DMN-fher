@@ -5,7 +5,10 @@ Dreamers.talento({
   "seguidores": "2.1K",
   "descripcion": "Creador de contenido enfocado en compartir sus pasiones y conectar con nuevas personas a través de sus transmisiones en vivo. Busca ampliar su participación en eventos de cultura geek, aportando activamente para consolidar a la comunidad de streamers y creadores nicaragüenses y darles mayor visibilidad a nivel internacional.",
   "foto": "foto-admin.webp",
-  "seo": "",
+  "seo": {
+    "posicion": "63.5% 50.0%",
+    "zoom": 1
+  },
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "fotoPerfil": "foto-perfil.webp",
@@ -43,7 +46,8 @@ Dreamers.talento({
     "Streams"
   ],
   "ideal": [
-    "Gaming"
+    "Gaming",
+    "Anime y cultura pop"
   ],
   "dato": {
     "valor": "9.8K",

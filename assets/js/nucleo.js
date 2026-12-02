@@ -580,6 +580,40 @@
   var _enviando = false, _ultimo = { clave: '', t: 0 };
   // opciones: { para, asunto, texto, nombre, responderA, cc, archivos: [{blob, nombre}], minimo }
   // Devuelve una promesa: { ok: true, conArchivos: bool } o { ok: false, motivo: 'vacio' | 'repetido' | 'enviando' | 'red' | 'servicio' }.
+  // Envía cada archivo como formulario multipart nativo dentro de un iframe invisible (sin salir de la página).
+  // Devuelve una promesa con true si TODOS los archivos se enviaron; false si alguno no pudo (archivo grande, navegador viejo, sin red).
+  D.enviarArchivos = function (o) {
+    var LIMITE = 9 * 1024 * 1024;       // FormSubmit acepta hasta 10 MB por envío
+    function uno(a, i, n) {
+      return new Promise(function (listo) {
+        var fin = false, fr, f, tm;
+        function cerrar(ok) { if (fin) return; fin = true; clearTimeout(tm); setTimeout(function () { try { fr.remove(); f.remove(); } catch (e) {} }, 1500); listo(ok); }
+        try {
+          if (!a.blob || a.blob.size > LIMITE || typeof DataTransfer === 'undefined' || typeof File === 'undefined') return listo(false);
+          var nom = 'dmn-archivo-' + Date.now() + '-' + i;
+          fr = document.createElement('iframe'); fr.name = nom; fr.title = ''; fr.setAttribute('aria-hidden', 'true'); fr.tabIndex = -1; fr.style.cssText = 'display:none;width:0;height:0;border:0';
+          f = document.createElement('form'); f.method = 'POST'; f.enctype = 'multipart/form-data'; f.target = nom; f.style.display = 'none';
+          f.action = 'https://formsubmit.co/' + encodeURIComponent(o.para);
+          function h(k, v) { var x = document.createElement('input'); x.type = 'hidden'; x.name = k; x.value = v; f.appendChild(x); }
+          h('name', o.nombre || ''); if (o.responderA) h('email', o.responderA);
+          h('_subject', 'FOTO/LOGO ' + (i + 1) + ' de ' + n + ' — ' + (o.asunto || 'Solicitud')); h('_captcha', 'false'); h('_template', 'box'); h('_honey', '');
+          h('mensaje', 'Archivo adjunto (' + (i + 1) + ' de ' + n + '): ' + a.nombre + '\nPertenece a la solicitud «' + (o.asunto || '') + '» (los datos llegaron en otro correo).');
+          var inp = document.createElement('input'); inp.type = 'file'; inp.name = 'attachment';
+          var dt = new DataTransfer(); dt.items.add(new File([a.blob], a.nombre, { type: a.blob.type || 'application/octet-stream' })); inp.files = dt.files;
+          f.appendChild(inp);
+          fr.addEventListener('load', function () {      // el iframe vacío también dispara «load» al crearse: solo cuenta la respuesta real (otra página, de otro origen)
+            try { if (fr.contentWindow.location.href === 'about:blank') return; } catch (e) { /* otro origen = ya respondió FormSubmit */ }
+            cerrar(true);
+          });
+          document.body.appendChild(fr); document.body.appendChild(f);
+          tm = setTimeout(function () { cerrar(false); }, 45000);
+          f.submit();
+        } catch (e) { cerrar(false); }
+      });
+    }
+    var lista = o.archivos || [], todos = true;
+    return lista.reduce(function (cadena, a, i) { return cadena.then(function () { return uno(a, i, lista.length).then(function (ok) { if (!ok) todos = false; }); }); }, Promise.resolve()).then(function () { return todos; });
+  };
   D.enviarCorreo = function (o) {
     var texto = String(o.texto || '').replace(/\r/g, '').trim();
     // Muro contra correos vacíos: sin texto real (o sin correo de destino) no sale ninguna petición.
@@ -610,9 +644,13 @@
         function () { clearTimeout(tm); throw new Error('red'); });
     }
     var archivos = (o.archivos || []).filter(function (a) { return a && a.blob; });
-    var p = archivos.length ? pedir(true).then(function (ok) { return ok ? { ok: true, conArchivos: true } : pedir(false).then(function (ok2) { return ok2 ? { ok: true, conArchivos: false } : { ok: false, motivo: 'servicio' }; }); },
-      function () { return pedir(false).then(function (ok2) { return ok2 ? { ok: true, conArchivos: false } : { ok: false, motivo: 'servicio' }; }); })
-      : pedir(false).then(function (ok) { return ok ? { ok: true, conArchivos: false } : { ok: false, motivo: 'servicio' }; });
+    // El texto SIEMPRE sale primero por AJAX (así se sabe si llegó). Las fotos/logos van aparte, en un formulario multipart normal
+    // (es el único método que FormSubmit documenta para adjuntos; por AJAX no los entrega): un correo «FOTO/LOGO» por archivo.
+    var p = pedir(false).then(function (ok) {
+      if (!ok) return { ok: false, motivo: 'servicio' };
+      if (!archivos.length) return { ok: true, conArchivos: false };
+      return D.enviarArchivos({ para: o.para, asunto: o.asunto, nombre: o.nombre, responderA: o.responderA, archivos: archivos }).then(function (todos) { return { ok: true, conArchivos: todos }; });
+    });
     return p.catch(function () { return { ok: false, motivo: 'red' }; }).then(function (r) {
       _enviando = false; if (r.ok) _ultimo = { clave: clave, t: Date.now() }; return r;
     });

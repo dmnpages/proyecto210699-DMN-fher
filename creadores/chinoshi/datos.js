@@ -37,5 +37,9 @@ Dreamers.talento({
     "texto": "Likes totales en TikTok"
   },
   "frames": [],
-  "genero": "M"
+  "genero": "M",
+  "seo": {
+    "posicion": "52.5% 37.7%",
+    "zoom": 1.33
+  }
 });

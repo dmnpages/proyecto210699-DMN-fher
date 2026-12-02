@@ -20,7 +20,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/doggiman7/",
-      "seguidores": "589"
+      "seguidores": "593"
     }
   ],
   "formatos": [
@@ -30,8 +30,12 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "47.3K",
+    "valor": "47.8K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": []
+  "frames": [],
+  "seo": {
+    "posicion": "91.5% 50.2%",
+    "zoom": 1
+  }
 });

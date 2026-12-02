@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Andrew Brand",
   "ciudad": "Managua",
   "correo": "andrewyaoi14@gmail.com",
-  "seguidores": "4.3K",
+  "seguidores": "14.9K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "58.12498092651367% 64.0000228881836%",
@@ -15,7 +15,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@andrewbrand1243",
-      "seguidores": "1K"
+      "seguidores": "11.6K"
     },
     {
       "plataforma": "Tiktok",

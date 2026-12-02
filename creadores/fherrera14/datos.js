@@ -64,5 +64,9 @@ Dreamers.talento({
     "valor": "4.5K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": []
+  "frames": [],
+  "seo": {
+    "posicion": "57.0% 48.7%",
+    "zoom": 1.32
+  }
 });

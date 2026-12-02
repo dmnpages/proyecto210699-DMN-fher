@@ -22,7 +22,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/gene.j.m/",
-      "seguidores": "304"
+      "seguidores": "305"
     }
   ],
   "formatos": [
@@ -37,5 +37,9 @@ Dreamers.talento({
     "valor": "297.2K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": []
+  "frames": [],
+  "seo": {
+    "posicion": "58.5% 50.0%",
+    "zoom": 1
+  }
 });

@@ -16,7 +16,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@shisudool",
-      "seguidores": "166"
+      "seguidores": "177"
     },
     {
       "plataforma": "Instagram",
@@ -38,7 +38,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "5.3K",
+    "valor": "5.4K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

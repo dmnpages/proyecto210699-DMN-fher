@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Elvis TheDrumShow",
   "ciudad": "Masaya",
   "correo": "elvislegoshi94@icloud.com",
-  "seguidores": "83.9K",
+  "seguidores": "84.9K",
   "descripcion": "Creador de contenido enfocado en la música, especialmente en la batería, combinando su pasión por los instrumentos con el anime y los videojuegos. Busca motivar a otros a aprender música, compartir sus intereses y seguir creciendo junto a su comunidad.",
   "foto": "foto-admin.webp",
   "posicionFoto": "56.000003814697266% 44.000003814697266%",
@@ -16,7 +16,7 @@ Dreamers.talento({
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/elvis_thedrumshow",
       "clave": true,
-      "seguidores": "55K"
+      "seguidores": "56K"
     },
     {
       "plataforma": "Tiktok",
@@ -36,8 +36,12 @@ Dreamers.talento({
     "Musicales"
   ],
   "dato": {
-    "valor": "358.3K",
+    "valor": "360.5K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": []
+  "frames": [],
+  "seo": {
+    "posicion": "65.5% 44.0%",
+    "zoom": 1.25
+  }
 });

@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Ladelapar (COO)",
   "ciudad": "Managua",
   "correo": "nahtnjca@gmail.com",
-  "seguidores": "2.2K",
+  "seguidores": "2.3K",
   "descripcion": "Diseñadora creativa y apasionada por el diseño gráfico y el marketing digital, con experiencia en creación de contenido visual, publicidad y gestión de redes sociales. Se destaca por su originalidad, atención al detalle y capacidad para transformar ideas en propuestas atractivas e innovadoras.",
   "foto": "foto-admin.webp",
   "fundador": true,
@@ -18,13 +18,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/nathy.jca",
-      "seguidores": "360",
+      "seguidores": "369",
       "clave": true
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@ladelpar",
-      "seguidores": "74"
+      "seguidores": "83"
     },
     {
       "plataforma": "Facebook",
@@ -39,7 +39,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "918",
+    "valor": "973",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

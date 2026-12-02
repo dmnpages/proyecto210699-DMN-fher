@@ -412,14 +412,14 @@
       datos.videos.forEach(function (u, i) { L.push((i + 1) + '. ' + u); });
       if (PAT) { L.push(''); L.push(eo.patrocinio.toUpperCase()); }
       if (PAT && !datos.patrocinadores.length) L.push('No tiene patrocinadores por ahora.');
-      datos.patrocinadores.forEach(function (p, i) { L.push((i + 1) + '. ' + p.nombre + (p.enlace ? ' — ' + p.enlace : '') + ' — logo: (adjuntar ' + p.archivo + ')'); });
+      datos.patrocinadores.forEach(function (p, i) { L.push((i + 1) + '. ' + p.nombre + (p.enlace ? ' — ' + p.enlace : '') + ' — logo: ' + p.archivo + ' (llega en un correo aparte: «FOTO/LOGO»)'); });
       if (datos.modo === 'no') {
         var iComo = +$('como').value, tComo = o.comoNosConociste[iComo];
         L.push(''); L.push('== ' + eo.bloqueIngreso.toUpperCase() + ' ==');
         L.push(eo.comoNosConociste + ' ' + tComo + (v('comoOtra') ? ': ' + v('comoOtra') : ''));
         if (v('quien')) L.push(eo.quienRecomendo.replace(/\s*\(opcional\)/i, '') + ': ' + v('quien'));
         L.push(''); L.push(eo.motivacion); L.push(v('motivacion'));
-        L.push(''); L.push(eo.foto.replace(/\s*\(opcional\)/i, '') + ': ' + (fotoBlob ? '(adjuntar el archivo descargado)' : 'no subió foto'));
+        L.push(''); L.push(eo.foto.replace(/\s*\(opcional\)/i, '') + ': ' + (fotoBlob ? '(llega en un correo aparte: «FOTO/LOGO»)' : 'no subió foto'));
       }
       L.push(''); L.push('Confirmó que la información es real y aceptó el uso de sus datos para evaluar la solicitud.');
       return L.join('\n');

@@ -34,7 +34,8 @@ Dreamers.talento({
     "Videos cortos",
     "Tecnología",
     "Geek News",
-    "Videos largos"
+    "Videos largos",
+    "Streams"
   ],
   "ideal": [
     "Gaming",

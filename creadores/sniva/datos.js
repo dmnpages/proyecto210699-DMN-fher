@@ -20,7 +20,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@sniva2509/",
-      "seguidores": "318"
+      "seguidores": "321"
     },
     {
       "plataforma": "Facebook",
@@ -36,7 +36,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/leafs_gamers/",
-      "seguidores": "611"
+      "seguidores": "613"
     }
   ],
   "formatos": [
@@ -53,7 +53,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "21.3K",
+    "valor": "21.7K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

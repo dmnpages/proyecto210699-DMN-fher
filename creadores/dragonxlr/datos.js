@@ -26,7 +26,7 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/profile.php?id=61575543988867",
-      "seguidores": "20"
+      "seguidores": "21"
     },
     {
       "plataforma": "Twitch",
@@ -54,8 +54,12 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "40.7K",
+    "valor": "40.8K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": []
+  "frames": [],
+  "seo": {
+    "posicion": "100.0% 50.0%",
+    "zoom": 1
+  }
 });

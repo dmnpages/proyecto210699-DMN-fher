@@ -45,8 +45,12 @@ Dreamers.talento({
     "Entretenimiento"
   ],
   "dato": {
-    "valor": "10.3K",
+    "valor": "57K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": []
+  "frames": [],
+  "seo": {
+    "posicion": "74.0% 47.5%",
+    "zoom": 1
+  }
 });

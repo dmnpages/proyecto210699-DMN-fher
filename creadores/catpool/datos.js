@@ -38,7 +38,8 @@ Dreamers.talento({
   ],
   "ideal": [
     "Gaming",
-    "Eventos"
+    "Eventos",
+    "Anime y cultura pop"
   ],
   "dato": {
     "valor": "2.3K",
