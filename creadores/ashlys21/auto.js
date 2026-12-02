@@ -1,5 +1,5 @@
 Dreamers.autoContenido("ashlys21", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
     "https://www.instagram.com/reel/DgDzlRzS-dp/",
     "https://www.instagram.com/p/DgA0zthm2Me/",
@@ -14,7 +14,8 @@ Dreamers.autoContenido("ashlys21", {
     "https://www.instagram.com/reel/DfxmfNdSqgc/",
     "https://www.instagram.com/p/Dfv3Cvejuce/",
     "https://www.instagram.com/reel/Dfoc3ndyy5a/",
-    "https://www.instagram.com/reel/DfWSl7fSsvc/"
+    "https://www.instagram.com/reel/DfWSl7fSsvc/",
+    "https://www.instagram.com/reel/DfUwWTNSpaN/"
   ],
   "candidatas": [
     {
@@ -100,6 +101,69 @@ Dreamers.autoContenido("ashlys21", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793856820
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DfUwWTNSpaN/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1793805312
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DfUv_0sSHmc/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1793805128
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DfI7XXMOpZa/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1793408435
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Desx55FOFHd/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1792463950
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Desx4kZO5yy/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1792463940
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Desx3HoujLi/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1792463928
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DeFkIDXSg0f/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1791148104
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DeDlGyWuzhO/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1791081509
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DOrbkPIjmYE/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1758058946
     }
   ]
 });

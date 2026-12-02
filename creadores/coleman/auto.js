@@ -1,5 +1,5 @@
 Dreamers.autoContenido("coleman", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
     "https://www.instagram.com/reel/DgJ_zynMbKd/",
     "https://www.youtube.com/watch?v=_ATm1GrzJ7M",
@@ -18,7 +18,7 @@ Dreamers.autoContenido("coleman", {
     "https://www.tiktok.com/@colemann_11/video/7485556558223527223"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=_ATm1GrzJ7M": 1142
+    "https://www.youtube.com/watch?v=_ATm1GrzJ7M": 1180
   },
   "titulos": {
     "https://www.youtube.com/watch?v=_ATm1GrzJ7M": "Se alejan cositas 🗣🔥🙏🏻 #asus #laptopgaming #fyp #setup #juegos",
@@ -36,7 +36,7 @@ Dreamers.autoContenido("coleman", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_ATm1GrzJ7M",
       "titulo": "Se alejan cositas 🗣🔥🙏🏻 #asus #laptopgaming #fyp #setup #juegos",
-      "vistas": 1142,
+      "vistas": 1180,
       "fecha": 1795588609
     },
     {

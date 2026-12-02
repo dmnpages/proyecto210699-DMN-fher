@@ -1,39 +1,60 @@
 Dreamers.autoContenido("kimera", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
+    "https://www.instagram.com/p/DgakI2InX9g/",
+    "https://www.instagram.com/reel/DgQdq2YvDnZ/",
+    "https://www.youtube.com/watch?v=ivLugKZK8Dk",
     "https://www.instagram.com/reel/DgLpJFFvZ_j/",
-    "https://www.tiktok.com/@kimerasm/video/7711879654684069127",
-    "https://www.tiktok.com/@kimerasm/video/7711513714188504338",
-    "https://www.tiktok.com/@kimerasm/video/7711477824737103111",
-    "https://www.youtube.com/watch?v=-JGiNhICdXI"
+    "https://www.tiktok.com/@kimerasm/video/7711879654684069127"
   ],
   "reserva": [
+    "https://www.tiktok.com/@kimerasm/video/7711513714188504338",
+    "https://www.tiktok.com/@kimerasm/video/7711477824737103111",
+    "https://www.youtube.com/watch?v=-JGiNhICdXI",
     "https://www.tiktok.com/@kimerasm/video/7711234739323112711",
     "https://www.tiktok.com/@kimerasm/video/7711159207248153864",
     "https://www.tiktok.com/@kimerasm/video/7711099770529484050",
     "https://www.tiktok.com/@kimerasm/video/7710875210232171794",
-    "https://www.tiktok.com/@kimerasm/video/7710752860929101074",
-    "https://www.instagram.com/reel/DgA6eaivGDX/",
-    "https://www.tiktok.com/@kimerasm/video/7710390401986858247",
-    "https://www.tiktok.com/@kimerasm/video/7710337486123453704"
+    "https://www.tiktok.com/@kimerasm/video/7710752860929101074"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=-JGiNhICdXI": 43,
-    "https://www.youtube.com/watch?v=lBpkpvIf0kE": 1481,
+    "https://www.youtube.com/watch?v=ivLugKZK8Dk": 15,
+    "https://www.youtube.com/watch?v=-JGiNhICdXI": 45,
+    "https://www.youtube.com/watch?v=lBpkpvIf0kE": 1483,
     "https://www.youtube.com/watch?v=LPF0wzaw4_A": 1516,
-    "https://www.youtube.com/watch?v=lr5B8XBi8Os": 2323,
-    "https://www.youtube.com/watch?v=zqMz9sSyEWs": 1953,
-    "https://www.youtube.com/watch?v=b1jO239sJA0": 143
+    "https://www.youtube.com/watch?v=lr5B8XBi8Os": 2324,
+    "https://www.youtube.com/watch?v=zqMz9sSyEWs": 1953
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=ivLugKZK8Dk": "NO COMPRES ESTÁ TARJETA GRÁFICA #pcgaming #pcgamer #gaming #nvidia #tarjetagráfica",
     "https://www.youtube.com/watch?v=-JGiNhICdXI": "NO COMPRES la PS4 #playstation #playstation4 #ps4 #gaming",
     "https://www.youtube.com/watch?v=lBpkpvIf0kE": "Steam deck ¿vale la pena? #steamdeck #steam #pcgaming #gaming",
     "https://www.youtube.com/watch?v=LPF0wzaw4_A": "¿Cuál es el mejor juego? #gta #zelda #gaming #nintendo #playstation",
     "https://www.youtube.com/watch?v=lr5B8XBi8Os": "El GRAN PROBLEMA de switch 2 #nintendo #nintendoswitch2 #switch2 #gaming",
-    "https://www.youtube.com/watch?v=zqMz9sSyEWs": "Xbox series SERÁN MÁS POTENTES #xbox #xboxseriesx #xboxseriess #gaming",
-    "https://www.youtube.com/watch?v=b1jO239sJA0": "Resident evil 4 remake switch 2 #nintendo #nintendoswitch #residentevil4remake #gaming"
+    "https://www.youtube.com/watch?v=zqMz9sSyEWs": "Xbox series SERÁN MÁS POTENTES #xbox #xboxseriesx #xboxseriess #gaming"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgakI2InX9g/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796147720
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgQdq2YvDnZ/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795808785
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=ivLugKZK8Dk",
+      "titulo": "NO COMPRES ESTÁ TARJETA GRÁFICA #pcgaming #pcgamer #gaming #nvidia #tarjetagráfica",
+      "vistas": 15,
+      "fecha": 1795806823
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgLpJFFvZ_j/",
@@ -66,7 +87,7 @@ Dreamers.autoContenido("kimera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=-JGiNhICdXI",
       "titulo": "NO COMPRES la PS4 #playstation #playstation4 #ps4 #gaming",
-      "vistas": 43,
+      "vistas": 45,
       "fecha": 1795463303
     },
     {
@@ -241,7 +262,7 @@ Dreamers.autoContenido("kimera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=lBpkpvIf0kE",
       "titulo": "Steam deck ¿vale la pena? #steamdeck #steam #pcgaming #gaming",
-      "vistas": 1481,
+      "vistas": 1483,
       "fecha": 1793464155
     },
     {
@@ -262,7 +283,7 @@ Dreamers.autoContenido("kimera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=lr5B8XBi8Os",
       "titulo": "El GRAN PROBLEMA de switch 2 #nintendo #nintendoswitch2 #switch2 #gaming",
-      "vistas": 2323,
+      "vistas": 2324,
       "fecha": 1792961217
     },
     {
@@ -292,27 +313,6 @@ Dreamers.autoContenido("kimera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1792789932
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/De2J-QNvbuW/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792778559
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=b1jO239sJA0",
-      "titulo": "Resident evil 4 remake switch 2 #nintendo #nintendoswitch #residentevil4remake #gaming",
-      "vistas": 143,
-      "fecha": 1792265992
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DeimqZ4OuSy/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792122512
     }
   ]
 });

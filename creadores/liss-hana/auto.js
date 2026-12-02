@@ -1,23 +1,51 @@
 Dreamers.autoContenido("liss-hana", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
-    "https://www.instagram.com/p/DgNjGgrEVKZ/",
+    "https://www.instagram.com/p/DgYh47onK69/",
+    "https://www.instagram.com/p/DgVKmoJjpKm/",
+    "https://www.instagram.com/reel/DgStfQfv_Uu/",
+    "https://www.instagram.com/p/DgRfWfLu6e8/",
+    "https://www.instagram.com/p/DgNjGgrEVKZ/"
+  ],
+  "reserva": [
     "https://www.instagram.com/reel/DgAe_48uJv1/",
     "https://www.instagram.com/reel/Df0QOGAPZqk/",
     "https://www.tiktok.com/@lisshana/video/7708873474026081556",
-    "https://www.instagram.com/p/Df0KHpMj6Vc/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/p/Df0KHpMj6Vc/",
     "https://www.instagram.com/reel/DfzjEKuhzCs/",
     "https://www.tiktok.com/@lisshana/video/7708769669888642325",
     "https://www.instagram.com/reel/Dfyt6tDBkj5/",
-    "https://www.instagram.com/p/DfySbe3jXfM/",
-    "https://www.instagram.com/reel/DfyPhmoNVXv/",
-    "https://www.tiktok.com/@lisshana/video/7708582956922719508",
-    "https://www.instagram.com/reel/Dfv_BlJNKk_/",
-    "https://www.tiktok.com/@lisshana/video/7708257278268411156"
+    "https://www.instagram.com/p/DfySbe3jXfM/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgYh47onK69/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796079433
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgVKmoJjpKm/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795966561
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgStfQfv_Uu/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795884187
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgRfWfLu6e8/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795843221
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DgNjGgrEVKZ/",
@@ -269,34 +297,6 @@ Dreamers.autoContenido("liss-hana", {
       "titulo": "",
       "vistas": null,
       "fecha": 1782912710
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DYJWh-QNwK-/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1778390292
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@lisshana/video/7377147567756348678",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1717626016
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@lisshana/video/7320211409424387333",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1704369534
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@lisshana/video/7223204757484129541",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1681783412
     }
   ]
 });

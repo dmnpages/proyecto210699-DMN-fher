@@ -1,21 +1,21 @@
 Dreamers.autoContenido("netsu", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
+    "https://www.instagram.com/reel/DgbgbtON3c-/",
+    "https://www.instagram.com/p/DgZHkW0ggPz/",
+    "https://www.instagram.com/reel/DgWmxKQhsO2/",
+    "https://www.instagram.com/reel/DgV865gBOjf/",
+    "https://www.instagram.com/reel/DgQp24jB59S/"
+  ],
+  "reserva": [
+    "https://www.instagram.com/reel/DgQO29oSQ_d/",
     "https://www.instagram.com/reel/DgOxM0mNBcw/",
     "https://www.instagram.com/p/DgOBpXdOKOL/",
     "https://www.instagram.com/p/DgHHD1KlYDW/",
     "https://www.instagram.com/reel/DgHEZioNa2L/",
-    "https://www.instagram.com/reel/DgEVKswNyc0/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/reel/DgEVKswNyc0/",
     "https://www.instagram.com/p/DgDtJyboMnG/",
-    "https://www.instagram.com/p/DgDnF_rIMS1/",
-    "https://www.instagram.com/p/DgBJT8Dmbx1/",
-    "https://www.instagram.com/reel/Df7ySCysXPd/",
-    "https://www.instagram.com/reel/Df6UUCbtTc3/",
-    "https://www.instagram.com/reel/Df5LhkXyZcx/",
-    "https://www.instagram.com/reel/Df3k98WBIdm/",
-    "https://www.instagram.com/p/Df2yP5JlI6C/"
+    "https://www.instagram.com/p/DgDnF_rIMS1/"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=hGxf1zdAPm4": 567,
@@ -24,15 +24,12 @@ Dreamers.autoContenido("netsu", {
     "https://www.youtube.com/watch?v=uVPjF2L2CTw": 39,
     "https://www.youtube.com/watch?v=nLOG6_0MSPo": 673,
     "https://www.youtube.com/watch?v=zbteM1uksXY": 402,
-    "https://www.youtube.com/watch?v=AOO2AetCylQ": 355,
+    "https://www.youtube.com/watch?v=AOO2AetCylQ": 357,
     "https://www.youtube.com/watch?v=EWqkieI9iO0": 81,
     "https://www.youtube.com/watch?v=ioF0wyJFKRs": 645,
     "https://www.youtube.com/watch?v=Ax2TDeClglc": 2096,
     "https://www.youtube.com/watch?v=8njMxuaSZIk": 357,
-    "https://www.youtube.com/watch?v=XvhP84g09qM": 53,
-    "https://www.youtube.com/watch?v=TXInjShAPic": 1560,
-    "https://www.youtube.com/watch?v=mXQg8TL1nsA": 65,
-    "https://www.youtube.com/watch?v=0HR_W5ppJTM": 2693
+    "https://www.youtube.com/watch?v=XvhP84g09qM": 53
   },
   "titulos": {
     "https://www.youtube.com/watch?v=hGxf1zdAPm4": "Lanzamientos mas importantes de Nintendo Switch en 2025. #nintedoswitch #2025 #juegos",
@@ -46,13 +43,51 @@ Dreamers.autoContenido("netsu", {
     "https://www.youtube.com/watch?v=ioF0wyJFKRs": "Lanzamientos de VIDEOJUEGOS más RELEVANTES en Mayo 2023. #shorts #gaming #zelda #nintendo",
     "https://www.youtube.com/watch?v=Ax2TDeClglc": "UNBOXING: Nintendo Switch OLED - The Legend of Zelda: Tears of the Kingdom. #unboxing #zel",
     "https://www.youtube.com/watch?v=8njMxuaSZIk": "El GOTY 2023 ya tiene dueño y es para Zelda. #nintendo #zeldabreathofthewild #zeldatotk #s",
-    "https://www.youtube.com/watch?v=XvhP84g09qM": "NUEVAS HABILIDADES en Zelda Tears of the Kingdom. #nintendo #nintendoswitch #zelda #zeldat",
-    "https://www.youtube.com/watch?v=TXInjShAPic": "¿Te sabías este dato curioso sobre el Mario Day? #shorts   #mar10day #mar10  #nintendo #ma",
-    "https://www.youtube.com/watch?v=mXQg8TL1nsA": "NOTICIAS | ¿DRAGON BALL Z BUDOKAI TENKAICHI 4? Trailer | Netsu",
-    "https://www.youtube.com/watch?v=0HR_W5ppJTM": "Mira a todos tus streamers favoritos al mismo tiempo. #squidcraft2  #auronplay #komanche #",
-    "https://www.tiktok.com/@netsugames/video/6821725383412548614": "@netsugames 20.8k seguidores, 805 siguiendo, 582.4k me gusta: no te pierdas los geniales v"
+    "https://www.youtube.com/watch?v=XvhP84g09qM": "NUEVAS HABILIDADES en Zelda Tears of the Kingdom. #nintendo #nintendoswitch #zelda #zeldat"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgbgbtON3c-/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796179332
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgZHkW0ggPz/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796099187
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgWmxKQhsO2/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796014882
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgV865gBOjf/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795992941
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgQp24jB59S/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795815175
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgQO29oSQ_d/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795801020
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgOxM0mNBcw/",
@@ -253,7 +288,7 @@ Dreamers.autoContenido("netsu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=AOO2AetCylQ",
       "titulo": "GameCube Menu Intro. ¿Qué juegos se te recordaste al ver esta nostalgia? #nintendo #gamecu",
-      "vistas": 355,
+      "vistas": 357,
       "fecha": 1689551885
     },
     {
@@ -290,48 +325,6 @@ Dreamers.autoContenido("netsu", {
       "titulo": "NUEVAS HABILIDADES en Zelda Tears of the Kingdom. #nintendo #nintendoswitch #zelda #zeldat",
       "vistas": 53,
       "fecha": 1680065682
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=TXInjShAPic",
-      "titulo": "¿Te sabías este dato curioso sobre el Mario Day? #shorts   #mar10day #mar10  #nintendo #ma",
-      "vistas": 1560,
-      "fecha": 1678461126
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=mXQg8TL1nsA",
-      "titulo": "NOTICIAS | ¿DRAGON BALL Z BUDOKAI TENKAICHI 4? Trailer | Netsu",
-      "vistas": 65,
-      "fecha": 1678065575
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=0HR_W5ppJTM",
-      "titulo": "Mira a todos tus streamers favoritos al mismo tiempo. #squidcraft2  #auronplay #komanche #",
-      "vistas": 2693,
-      "fecha": 1677857244
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@netsugames/video/6821725383412548614",
-      "titulo": "@netsugames 20.8k seguidores, 805 siguiendo, 582.4k me gusta: no te pierdas los geniales v",
-      "vistas": null,
-      "fecha": 1588306711
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/reel/1134834719312899/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=oMbx9ysYaCc",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
     }
   ]
 });

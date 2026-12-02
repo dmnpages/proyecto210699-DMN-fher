@@ -1,37 +1,37 @@
 Dreamers.autoContenido("tanooki", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
+    "https://www.instagram.com/reel/DgTkNedg7yU/",
     "https://www.instagram.com/reel/Df-atMtP327/",
     "https://www.tiktok.com/@tanooki_ni/video/7710325015048228127",
     "https://www.tiktok.com/@tanooki_ni/video/7710264144636710174",
-    "https://www.tiktok.com/@tanooki_ni/video/7709609838568918303",
-    "https://www.instagram.com/reel/Df5Qw-hRac3/"
+    "https://www.tiktok.com/@tanooki_ni/video/7709609838568918303"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Df5Qw-hRac3/",
     "https://www.tiktok.com/@tanooki_ni/video/7707740036195683615",
     "https://www.tiktok.com/@tanooki_ni/video/7706229653840678174",
     "https://www.instagram.com/reel/DfeJvZ8vIq_/",
     "https://www.youtube.com/watch?v=z9vqpZsKdNY",
     "https://www.tiktok.com/@tanooki_ni/video/7705530633711308063",
     "https://www.tiktok.com/@tanooki_ni/video/7704080696045866270",
-    "https://www.tiktok.com/@tanooki_ni/video/7703683091264539934",
-    "https://www.tiktok.com/@tanooki_ni/video/7703250923711253791"
+    "https://www.tiktok.com/@tanooki_ni/video/7703683091264539934"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=z9vqpZsKdNY": 1302,
-    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1148,
+    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1168,
     "https://www.youtube.com/watch?v=n5VQxdiDjX8": 521,
     "https://www.youtube.com/watch?v=RPNDBNK4Nl4": 863,
     "https://www.youtube.com/watch?v=JazISX-sYQ0": 1587,
     "https://www.youtube.com/watch?v=7FoJHOFtl0s": 926,
     "https://www.youtube.com/watch?v=h2pn9WSojgc": 1532,
     "https://www.youtube.com/watch?v=Oz1IYMxYEG8": 1043,
-    "https://www.youtube.com/watch?v=_iwAZvPtB6o": 67,
+    "https://www.youtube.com/watch?v=_iwAZvPtB6o": 69,
     "https://www.youtube.com/watch?v=tKbVFrxhLFg": 488,
     "https://www.youtube.com/watch?v=F45HCzL6TNs": 1382,
     "https://www.youtube.com/watch?v=rAbR_is8_YA": 1384,
     "https://www.youtube.com/watch?v=94LxZWVC43A": 1656,
-    "https://www.youtube.com/watch?v=TGC3M78z8uU": 39,
+    "https://www.youtube.com/watch?v=TGC3M78z8uU": 40,
     "https://www.youtube.com/watch?v=w-omg5JO6Uk": 779
   },
   "titulos": {
@@ -52,6 +52,13 @@ Dreamers.autoContenido("tanooki", {
     "https://www.youtube.com/watch?v=w-omg5JO6Uk": "Cual shader me recomiendan? para Java o Bedrock👀 #minecraft #minecraftshorts #minecraftsha"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgTkNedg7yU/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795912877
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Df-atMtP327/",
@@ -203,7 +210,7 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Oh0fRk6mfQk",
       "titulo": "Creen que Just Animations es mejor que Actions & Stuff? Cuentenme en los comentarios👀 #min",
-      "vistas": 1148,
+      "vistas": 1168,
       "fecha": 1791349887
     },
     {
@@ -252,7 +259,7 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_iwAZvPtB6o",
       "titulo": "Mi primer día en un Server Privado de Minecraft👀| 🏡 Union Latina EP. 1",
-      "vistas": 67,
+      "vistas": 69,
       "fecha": 1783551977
     },
     {
@@ -287,7 +294,7 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=TGC3M78z8uU",
       "titulo": "Iguanas en minecraft! Mod Naturalist 2.0 #minecraft #minecraftmod #minecraftbedrockediton ",
-      "vistas": 39,
+      "vistas": 40,
       "fecha": 1781930717
     },
     {
@@ -321,13 +328,6 @@ Dreamers.autoContenido("tanooki", {
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=d90SM6u4Dk8",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/reel/1134834719312899/",
       "titulo": "",
       "vistas": null,
       "fecha": null

@@ -1,23 +1,44 @@
 Dreamers.autoContenido("begwitch", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
+    "https://www.instagram.com/reel/DgbJG1jMDOp/",
+    "https://www.instagram.com/reel/DgZBmMyMHVI/",
+    "https://www.instagram.com/reel/DgYiYybMl7Z/",
     "https://www.instagram.com/reel/DgJixdNBOdZ/",
-    "https://www.tiktok.com/@begwitch/video/7711932372530269461",
-    "https://www.instagram.com/reel/DgJd0U-MJo7/",
-    "https://www.tiktok.com/@begwitch/video/7711447824373665045",
-    "https://www.instagram.com/reel/DgGGE37v4UD/"
+    "https://www.tiktok.com/@begwitch/video/7711932372530269461"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgJd0U-MJo7/",
+    "https://www.tiktok.com/@begwitch/video/7711447824373665045",
+    "https://www.instagram.com/reel/DgGGE37v4UD/",
     "https://www.instagram.com/reel/DgErg7RxwvU/",
     "https://www.tiktok.com/@begwitch/video/7710410569735539988",
     "https://www.instagram.com/reel/Df-6UTps09k/",
     "https://www.instagram.com/reel/Df8SYlwsNpF/",
-    "https://www.tiktok.com/@begwitch/video/7710030312373390612",
-    "https://www.tiktok.com/@begwitch/video/7709690386582703380",
-    "https://www.instagram.com/reel/Df56MsUsU0-/",
-    "https://www.instagram.com/reel/Df3_JTfPnOA/"
+    "https://www.tiktok.com/@begwitch/video/7710030312373390612"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgbJG1jMDOp/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796167103
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgZBmMyMHVI/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796096056
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgYiYybMl7Z/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796079694
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgJixdNBOdZ/",
@@ -276,27 +297,6 @@ Dreamers.autoContenido("begwitch", {
       "titulo": "",
       "vistas": null,
       "fecha": 1779489394
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DH7KrBtMffK/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1743554574
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/CsUzTV1sDcq/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1684285194
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@begwitch/video/7233947485385821446",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1684284649
     }
   ]
 });

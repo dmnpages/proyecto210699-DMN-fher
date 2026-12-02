@@ -1,23 +1,30 @@
 Dreamers.autoContenido("tate-kc", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
+    "https://www.instagram.com/reel/DgQo0orOqmZ/",
     "https://www.instagram.com/reel/DgLagJ8hdnu/",
     "https://www.tiktok.com/@tate_kc/video/7712200276718914836",
     "https://www.instagram.com/reel/DgJSmijxW7j/",
-    "https://www.tiktok.com/@tate_kc/video/7711762516107365652",
-    "https://www.instagram.com/reel/DgHYgumxyPP/"
+    "https://www.tiktok.com/@tate_kc/video/7711762516107365652"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgHYgumxyPP/",
     "https://www.instagram.com/reel/DgHSymMRhR8/",
     "https://www.instagram.com/reel/DgBtpeaxnSu/",
     "https://www.instagram.com/reel/DgBonQKxvju/",
     "https://www.instagram.com/reel/Df-7t3DxWeF/",
     "https://www.instagram.com/reel/Df-7E5mRAOY/",
     "https://www.tiktok.com/@tate_kc/video/7710409943375039745",
-    "https://www.instagram.com/reel/Df8TzI6x7PK/",
-    "https://www.instagram.com/reel/Df1JYIOxwYX/"
+    "https://www.instagram.com/reel/Df8TzI6x7PK/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgQo0orOqmZ/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795814632
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgLagJ8hdnu/",
@@ -290,13 +297,6 @@ Dreamers.autoContenido("tate-kc", {
       "titulo": "",
       "vistas": null,
       "fecha": 1678502436
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@tate_kc/video/7146420632849272069",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1663905715
     }
   ]
 });

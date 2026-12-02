@@ -1,23 +1,37 @@
 Dreamers.autoContenido("itssomau", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
+    "https://www.instagram.com/reel/DgaQl6CAYMV/",
+    "https://www.instagram.com/reel/DgV6u62A0FB/",
     "https://www.instagram.com/reel/DgMVnDRS7qD/",
     "https://www.tiktok.com/@springtrap1584/video/7712169569137282312",
-    "https://www.tiktok.com/@springtrap1584/video/7711599690118139154",
-    "https://www.instagram.com/reel/DgEfaxbALf6/",
-    "https://www.tiktok.com/@springtrap1584/video/7711173811680398599"
+    "https://www.tiktok.com/@springtrap1584/video/7711599690118139154"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgEfaxbALf6/",
+    "https://www.tiktok.com/@springtrap1584/video/7711173811680398599",
     "https://www.tiktok.com/@springtrap1584/video/7710800925891628306",
     "https://www.tiktok.com/@springtrap1584/video/7710403912448183559",
     "https://www.instagram.com/reel/Df947skA7kt/",
     "https://www.tiktok.com/@springtrap1584/video/7710104693250231559",
     "https://www.tiktok.com/@springtrap1584/video/7710091494551489800",
-    "https://www.instagram.com/p/Df8NdKNmw1_/",
-    "https://www.instagram.com/reel/Df5wooFAjP8/",
-    "https://www.tiktok.com/@springtrap1584/video/7709664378244566280"
+    "https://www.instagram.com/p/Df8NdKNmw1_/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgaQl6CAYMV/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796137473
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgV6u62A0FB/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795991795
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgMVnDRS7qD/",
@@ -283,20 +297,6 @@ Dreamers.autoContenido("itssomau", {
       "titulo": "",
       "vistas": null,
       "fecha": 1791083838
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@springtrap1584/video/7633282729265614098",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1777262131
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@springtrap1584/video/7543669784592796934",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1756397491
     }
   ]
 });

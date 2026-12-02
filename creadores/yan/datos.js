@@ -25,7 +25,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/yanfluu",
-      "seguidores": "63"
+      "seguidores": "73"
     }
   ],
   "formatos": [

@@ -7,7 +7,6 @@ Dreamers.talento({
   "foto": "foto-admin.webp",
   "posicionFoto": "48.4375% 37.74999237060547%",
   "fotoZoom": 1.33,
-  "genero": "M",
   "categorias": [
     "Cosplayer",
     "Cosmaker"
@@ -37,5 +36,6 @@ Dreamers.talento({
     "valor": "21K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": []
+  "frames": [],
+  "genero": "M"
 });

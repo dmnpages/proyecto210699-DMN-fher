@@ -1,5 +1,5 @@
 Dreamers.autoContenido("oleslie", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
     "https://www.tiktok.com/@olesliegames/video/7707295653097016584",
     "https://www.instagram.com/p/DfLVgpLkeIUgDZuIIoSAcDhlqeDuWSYHQFs0Gw0/",

@@ -7,7 +7,6 @@ Dreamers.talento({
   "posicionFoto": "58.0000114440918% 51.866676330566406%",
   "fotoZoom": 1.18,
   "genero": "M",
-  "lugar": 1,
   "nacimiento": "01-06",
   "ambiente": true,
   "categorias": [
@@ -34,7 +33,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@indirapellas/",
-      "seguidores": "401"
+      "seguidores": "403"
     }
   ],
   "formatos": [
@@ -48,7 +47,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "273.6K",
+    "valor": "273.8K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

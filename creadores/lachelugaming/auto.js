@@ -1,5 +1,5 @@
 Dreamers.autoContenido("lachelugaming", {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "elegidos": [
     "https://www.youtube.com/watch?v=oHE_XkyXtEQ",
     "https://www.instagram.com/reel/Dfs7IXGhDr-/",
@@ -20,16 +20,16 @@ Dreamers.autoContenido("lachelugaming", {
   "vistas": {
     "https://www.youtube.com/watch?v=oHE_XkyXtEQ": 1286,
     "https://www.youtube.com/watch?v=rJc9XXxCUYA": 3455,
-    "https://www.youtube.com/watch?v=NIAZFeqcvQs": 1873,
-    "https://x.com/LaCheluGaming/status/2117388978856792294": 247,
+    "https://www.youtube.com/watch?v=NIAZFeqcvQs": 1875,
+    "https://x.com/LaCheluGaming/status/2117388978856792294": 248,
     "https://www.youtube.com/watch?v=5Y3X3xkaW58": 2320,
-    "https://x.com/LaCheluGaming/status/2100949017068699836": 146,
+    "https://x.com/LaCheluGaming/status/2100949017068699836": 147,
     "https://www.youtube.com/watch?v=er4k2aHaV-k": 1463,
     "https://www.youtube.com/watch?v=rKk_1J_VE1g": 1265,
     "https://www.youtube.com/watch?v=xcLUZnydScI": 1413,
     "https://www.youtube.com/watch?v=TVwVrBxb5-U": 1204,
-    "https://x.com/LaCheluGaming/status/2094150461662142881": 251,
-    "https://x.com/LaCheluGaming/status/2093444698430194118": 148,
+    "https://x.com/LaCheluGaming/status/2094150461662142881": 252,
+    "https://x.com/LaCheluGaming/status/2093444698430194118": 149,
     "https://www.youtube.com/watch?v=lxmMD3Irka0": 1136,
     "https://x.com/LaCheluGaming/status/2092365391997673614": 130,
     "https://x.com/LaCheluGaming/status/2091911682251424233": 32,
@@ -92,7 +92,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=NIAZFeqcvQs",
       "titulo": "No soporté la voz de Navi 😂",
-      "vistas": 1873,
+      "vistas": 1875,
       "fecha": 1794009928
     },
     {
@@ -106,7 +106,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2117388978856792294",
       "titulo": "",
-      "vistas": 247,
+      "vistas": 248,
       "fecha": 1793659846
     },
     {
@@ -127,7 +127,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2100949017068699836",
       "titulo": "",
-      "vistas": 146,
+      "vistas": 147,
       "fecha": 1789740254
     },
     {
@@ -190,14 +190,14 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2094150461662142881",
       "titulo": "",
-      "vistas": 251,
+      "vistas": 252,
       "fecha": 1788119352
     },
     {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2093444698430194118",
       "titulo": "",
-      "vistas": 148,
+      "vistas": 149,
       "fecha": 1787951085
     },
     {

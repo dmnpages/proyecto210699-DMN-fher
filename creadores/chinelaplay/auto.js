@@ -1,31 +1,58 @@
 Dreamers.autoContenido("chinelaplay", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
+    "https://www.instagram.com/reel/Dga8f8jhkSS/",
+    "https://www.instagram.com/reel/DgX5HK3xCyX/",
+    "https://www.instagram.com/p/DgWW9GUjUeS/",
+    "https://www.instagram.com/reel/DgV3SgSBVjp/",
+    "https://www.instagram.com/reel/DgVynKWpqRG/"
+  ],
+  "reserva": [
     "https://www.instagram.com/reel/DgN2o0Uzq81/",
     "https://www.tiktok.com/@chinelaplay/video/7712212291177041172",
     "https://www.instagram.com/reel/DgLYZVqR80o/",
     "https://www.instagram.com/p/DgJGXoZpWNk/",
-    "https://www.tiktok.com/@chinelaplay/video/7711482023738674453"
-  ],
-  "reserva": [
+    "https://www.tiktok.com/@chinelaplay/video/7711482023738674453",
     "https://www.instagram.com/reel/Df-Osi_hA7n/",
     "https://www.instagram.com/reel/DfqP7T9BR_o/",
-    "https://www.tiktok.com/@chinelaplay/video/7707038620472872213",
-    "https://www.tiktok.com/@chinelaplay/video/7705476780894719253",
-    "https://www.instagram.com/reel/Dfanvn_Pj-e/",
-    "https://www.tiktok.com/@chinelaplay/video/7705138773855587590",
-    "https://www.tiktok.com/@chinelaplay/video/7702312468302859540",
-    "https://www.instagram.com/reel/DfGUQxOh44B/"
+    "https://www.tiktok.com/@chinelaplay/video/7707038620472872213"
   ],
-  "vistas": {
-    "https://www.youtube.com/watch?v=7XxYzO5HIGQ": 1781,
-    "https://www.youtube.com/watch?v=wJJO6DcN6Mg": 149
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=7XxYzO5HIGQ": "Unboxing figura de resina de Vegeta SSJ 4 #coleccionismo #dragonballz #resinart #anime #br",
-    "https://www.youtube.com/watch?v=wJJO6DcN6Mg": "Llegó septiembre y viene cargado  de noticias."
-  },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dga8f8jhkSS/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796160493
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgX5HK3xCyX/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796058053
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgWW9GUjUeS/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796006591
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgV3SgSBVjp/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795989989
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgVynKWpqRG/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795987537
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgN2o0Uzq81/",
@@ -270,41 +297,6 @@ Dreamers.autoContenido("chinelaplay", {
       "titulo": "",
       "vistas": null,
       "fecha": 1789452012
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=7XxYzO5HIGQ",
-      "titulo": "Unboxing figura de resina de Vegeta SSJ 4 #coleccionismo #dragonballz #resinart #anime #br",
-      "vistas": 1781,
-      "fecha": 1789136716
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@chinelaplay/video/7684282004107562261",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1789136325
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DdJKWkyR9cV/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1789121325
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=wJJO6DcN6Mg",
-      "titulo": "Llegó septiembre y viene cargado  de noticias.",
-      "vistas": 149,
-      "fecha": 1788407230
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@chinelaplay/video/7681146804091555093",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1788406354
     }
   ]
 });

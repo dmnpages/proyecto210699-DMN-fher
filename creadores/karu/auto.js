@@ -1,5 +1,5 @@
 Dreamers.autoContenido("karu", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
     "https://www.tiktok.com/@rvkaru/video/7706700370709449997",
     "https://www.tiktok.com/@rvkaru/video/7706280040689863950",
@@ -20,19 +20,19 @@ Dreamers.autoContenido("karu", {
   "vistas": {
     "https://www.youtube.com/watch?v=82HbrVDE56Y": 19,
     "https://www.youtube.com/watch?v=Eofo_oQA27I": 25,
-    "https://www.youtube.com/watch?v=cw2HIyJkWzY": 781,
+    "https://www.youtube.com/watch?v=cw2HIyJkWzY": 782,
     "https://www.youtube.com/watch?v=RTaNtGjzTik": 520,
-    "https://www.youtube.com/watch?v=hx0LAbrfdHA": 300,
+    "https://www.youtube.com/watch?v=hx0LAbrfdHA": 301,
     "https://www.youtube.com/watch?v=BCE13ObOFyM": 181,
-    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 303,
+    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 317,
     "https://www.youtube.com/watch?v=0auwJvemmZQ": 794,
     "https://www.youtube.com/watch?v=DA_xUxRt9Ls": 1284,
     "https://www.youtube.com/watch?v=tZhu66CLu8E": 1106,
     "https://www.youtube.com/watch?v=CZ5nMA7XJrI": 1505,
     "https://www.youtube.com/watch?v=ri5qpaWmbZM": 1257,
     "https://www.youtube.com/watch?v=u2moXxJb1qE": 1232,
-    "https://www.youtube.com/watch?v=VAzAxJL9rJQ": 22,
-    "https://www.youtube.com/watch?v=RKwvqq5JYdQ": 983,
+    "https://www.youtube.com/watch?v=VAzAxJL9rJQ": 23,
+    "https://www.youtube.com/watch?v=RKwvqq5JYdQ": 984,
     "https://www.facebook.com/reel/2244343023024224/": 10
   },
   "titulos": {
@@ -220,7 +220,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=cw2HIyJkWzY",
       "titulo": "Cocinando para mis mascotas #fyp #parati #cooking #pets #fypp",
-      "vistas": 781,
+      "vistas": 782,
       "fecha": 1778741540
     },
     {
@@ -234,7 +234,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=hx0LAbrfdHA",
       "titulo": "El port de Twilight Princess es increíble",
-      "vistas": 300,
+      "vistas": 301,
       "fecha": 1778427234
     },
     {
@@ -248,7 +248,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Ntv_KVJCN3E",
       "titulo": "Tutorial de como descargar el port de Twilight Princess!",
-      "vistas": 303,
+      "vistas": 317,
       "fecha": 1778421721
     },
     {
@@ -297,14 +297,14 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=VAzAxJL9rJQ",
       "titulo": "Resident evil 9 Goddd",
-      "vistas": 22,
+      "vistas": 23,
       "fecha": 1777282212
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=RKwvqq5JYdQ",
       "titulo": "Super Mario Bros en Live",
-      "vistas": 983,
+      "vistas": 984,
       "fecha": 1777282142
     },
     {

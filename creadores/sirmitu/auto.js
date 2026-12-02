@@ -1,5 +1,5 @@
 Dreamers.autoContenido("sirmitu", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
     "https://www.instagram.com/p/DdcoZDEh6DP/",
     "https://www.instagram.com/p/DcxFpOGhxAP/",
@@ -8,14 +8,14 @@ Dreamers.autoContenido("sirmitu", {
     "https://www.tiktok.com/@sir.mitu/video/7611373185551961351"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DgWHvNvDfzF/",
     "https://www.instagram.com/reel/Dd7ltQ5Ma6p/",
     "https://www.instagram.com/reel/DdcoZDEh6DP/",
     "https://www.instagram.com/reel/Dc4iab1hcUO/",
     "https://www.instagram.com/reel/DcxFpOGhxAP/",
     "https://www.instagram.com/p/DbEub3mNiWV/",
     "https://www.instagram.com/reel/DYBaRzzP-dq/",
-    "https://www.instagram.com/reel/DRi4PFfkWMY/",
-    "https://www.instagram.com/p/DRKvtHbicjE/"
+    "https://www.instagram.com/reel/DRi4PFfkWMY/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DdcoZDEh6DP/",
@@ -25,7 +25,7 @@ Dreamers.autoContenido("sirmitu", {
     "https://www.tiktok.com/@sir.mitu/video/7611373185551961351"
   ],
   "titulos": {
-    "https://www.tiktok.com/@sir.mitu/video/7008250491931509765": "@sir.mitu 37.9k seguidores, 263 siguiendo, 1.2m me gusta: no te pierdas los geniales vídeo"
+    "https://www.tiktok.com/@sir.mitu/video/7008250491931509765": "@sir.mitu 38.4k seguidores, 264 siguiendo, 1.2m me gusta: no te pierdas los geniales vídeo"
   },
   "candidatas": [
     {
@@ -62,6 +62,13 @@ Dreamers.autoContenido("sirmitu", {
       "titulo": "",
       "vistas": null,
       "fecha": 1772160917
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgWHvNvDfzF/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795998613
     },
     {
       "red": "instagram",
@@ -199,7 +206,7 @@ Dreamers.autoContenido("sirmitu", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@sir.mitu/video/7008250491931509765",
-      "titulo": "@sir.mitu 37.9k seguidores, 263 siguiendo, 1.2m me gusta: no te pierdas los geniales vídeo",
+      "titulo": "@sir.mitu 38.4k seguidores, 264 siguiendo, 1.2m me gusta: no te pierdas los geniales vídeo",
       "vistas": null,
       "fecha": 1631735472
     }

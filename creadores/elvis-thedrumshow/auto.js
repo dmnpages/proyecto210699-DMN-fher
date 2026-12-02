@@ -1,23 +1,44 @@
 Dreamers.autoContenido("elvis-thedrumshow", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
+    "https://www.instagram.com/reel/Dga30xmMn8e/",
+    "https://www.instagram.com/reel/Dga1typxDRo/",
+    "https://www.instagram.com/reel/DgTM0nqMdvc/",
     "https://www.instagram.com/reel/DgLx2oTsVRs/",
-    "https://www.tiktok.com/@elvisthedrumshow/video/7712184592534424850",
-    "https://www.instagram.com/reel/DgJBXD2M0kh/",
-    "https://www.instagram.com/p/DgBgUK_EXAL/",
-    "https://www.tiktok.com/@elvisthedrumshow/video/7710724320217140498"
+    "https://www.tiktok.com/@elvisthedrumshow/video/7712184592534424850"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgJBXD2M0kh/",
+    "https://www.instagram.com/p/DgBgUK_EXAL/",
+    "https://www.tiktok.com/@elvisthedrumshow/video/7710724320217140498",
     "https://www.instagram.com/reel/DgBCLgKM3Rb/",
     "https://www.tiktok.com/@elvisthedrumshow/video/7710486896325053704",
     "https://www.tiktok.com/@elvisthedrumshow/video/7710435130803784961",
     "https://www.tiktok.com/@elvisthedrumshow/video/7710403787097181448",
-    "https://www.instagram.com/reel/Df-2KhRsrjF/",
-    "https://www.instagram.com/reel/Df-zrL8sT0A/",
-    "https://www.instagram.com/p/Df-UB8QsVEf/",
-    "https://www.instagram.com/reel/Df79KaVMl73/"
+    "https://www.instagram.com/reel/Df-2KhRsrjF/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dga30xmMn8e/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796158042
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dga1typxDRo/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796156936
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgTM0nqMdvc/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795900615
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgLx2oTsVRs/",
@@ -276,27 +297,6 @@ Dreamers.autoContenido("elvis-thedrumshow", {
       "titulo": "",
       "vistas": null,
       "fecha": 1788300562
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DcUlqp4MF8E/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1787357261
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dbwuv6FMr75/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786154063
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@elvisthedrumshow/video/7379381735156387077",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1718146199
     }
   ]
 });

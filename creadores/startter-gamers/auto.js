@@ -1,28 +1,32 @@
 Dreamers.autoContenido("startter-gamers", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
     "https://www.twitch.tv/starttergamers",
     "https://www.facebook.com/reel/2324700334988065/",
-    "https://www.instagram.com/reel/DgLomFRNmyE/",
-    "https://www.tiktok.com/@starttergamers/video/7712242005434305812",
-    "https://www.instagram.com/reel/DgDiVzny191/"
+    "https://www.instagram.com/reel/DgaARNfhtAk/",
+    "https://www.instagram.com/reel/DgXbpBdhBkg/",
+    "https://www.instagram.com/p/DgV6fqalJpl/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgQfOiKuz8K/",
+    "https://www.instagram.com/reel/DgLomFRNmyE/",
+    "https://www.tiktok.com/@starttergamers/video/7712242005434305812",
+    "https://www.instagram.com/reel/DgDiVzny191/",
     "https://www.tiktok.com/@starttergamers/video/7711069995714891029",
     "https://www.instagram.com/reel/Df8IN-hhxh8/",
     "https://www.tiktok.com/@starttergamers/video/7710004781615533333",
-    "https://www.tiktok.com/@starttergamers/video/7709232325824875797",
-    "https://www.instagram.com/reel/Df2pPPHB8lS/",
-    "https://www.instagram.com/p/Df1GTNTpY5A/",
-    "https://www.instagram.com/reel/Df1B49_tyED/",
-    "https://www.tiktok.com/@starttergamers/video/7708984870780865813"
+    "https://www.tiktok.com/@starttergamers/video/7709232325824875797"
   ],
   "fijados": [
     "https://www.twitch.tv/starttergamers",
     "https://www.facebook.com/reel/2324700334988065/"
   ],
   "vistas": {
-    "https://www.facebook.com/reel/2324700334988065/": 5
+    "https://www.facebook.com/reel/2324700334988065/": 5,
+    "https://www.youtube.com/watch?v=xKgQdyQxWC8": 1610
+  },
+  "titulos": {
+    "https://www.youtube.com/watch?v=xKgQdyQxWC8": "El Remake ya esta listo, visualmente es hermoso, #starttergamers #nintendo #zelda"
   },
   "candidatas": [
     {
@@ -38,6 +42,34 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": 5,
       "fecha": null
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgaARNfhtAk/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796128915
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgXbpBdhBkg/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796042602
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgV6fqalJpl/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795991670
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgQfOiKuz8K/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795809601
     },
     {
       "red": "instagram",
@@ -257,6 +289,13 @@ Dreamers.autoContenido("startter-gamers", {
       "fecha": 1794171277
     },
     {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=xKgQdyQxWC8",
+      "titulo": "El Remake ya esta listo, visualmente es hermoso, #starttergamers #nintendo #zelda",
+      "vistas": 1610,
+      "fecha": 1793810157
+    },
+    {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@starttergamers/video/7704350645096123668",
       "titulo": "",
@@ -269,41 +308,6 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793708907
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7703618292413369620",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793638405
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7702993477713349908",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793492929
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7702682677912112385",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793420565
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7701174856372604181",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793069498
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7624562048181013781",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1775231689
     }
   ]
 });

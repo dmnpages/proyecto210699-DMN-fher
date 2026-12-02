@@ -1,21 +1,21 @@
 Dreamers.autoContenido("flamera", {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-02",
   "elegidos": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
     "https://www.tiktok.com/@_flamera_/video/7682579946350316820",
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401",
-    "https://www.youtube.com/watch?v=as9H2wO0Mog",
-    "https://www.instagram.com/reel/DgLMbvupIo4/"
+    "https://www.instagram.com/reel/DgblRkQJqY3/",
+    "https://www.instagram.com/reel/DgY-UWlJEZb/"
   ],
   "reserva": [
-    "https://www.tiktok.com/@_flamera_/video/7712177843261754625",
-    "https://www.tiktok.com/@_flamera_/video/7711815817372945670",
-    "https://www.instagram.com/reel/DgG3v6aJ2VS/",
-    "https://www.tiktok.com/@_flamera_/video/7711555231078714642",
-    "https://www.instagram.com/reel/DgDeKe0p6vE/",
-    "https://www.tiktok.com/@_flamera_/video/7711065888430017793",
-    "https://www.tiktok.com/@_flamera_/video/7710805053048737025",
-    "https://www.instagram.com/reel/DgBo8CVJAxg/"
+    "https://www.instagram.com/reel/DgWZ_ZNp8pF/",
+    "https://www.instagram.com/reel/DgVh4kRpdUx/",
+    "https://www.instagram.com/reel/DgTo7aOJMJ2/",
+    "https://www.instagram.com/reel/DgROK1sJGHl/",
+    "https://www.instagram.com/reel/DgQspOOp5ne/",
+    "https://www.instagram.com/reel/DgOas8EJXmd/",
+    "https://www.youtube.com/watch?v=as9H2wO0Mog",
+    "https://www.instagram.com/reel/DgLMbvupIo4/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
@@ -23,14 +23,13 @@ Dreamers.autoContenido("flamera", {
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=as9H2wO0Mog": 1215,
-    "https://www.youtube.com/watch?v=QDUHyiPKqqQ": 1089,
-    "https://www.youtube.com/watch?v=PtIV-nPYAgE": 1226,
-    "https://www.youtube.com/watch?v=UbiCzXAvXOs": 3019,
-    "https://www.youtube.com/watch?v=XvgqBCjKZmc": 4033,
+    "https://www.youtube.com/watch?v=as9H2wO0Mog": 1222,
+    "https://www.youtube.com/watch?v=QDUHyiPKqqQ": 1093,
+    "https://www.youtube.com/watch?v=PtIV-nPYAgE": 1230,
+    "https://www.youtube.com/watch?v=UbiCzXAvXOs": 3021,
+    "https://www.youtube.com/watch?v=XvgqBCjKZmc": 4046,
     "https://www.youtube.com/watch?v=1AVpsT-zdA0": 3512,
-    "https://www.youtube.com/watch?v=eYSQwUHdJN0": 3226,
-    "https://www.youtube.com/watch?v=OrSHeDqE1lw": 1199
+    "https://www.youtube.com/watch?v=eYSQwUHdJN0": 3233
   },
   "titulos": {
     "https://www.youtube.com/watch?v=as9H2wO0Mog": "gustos finos #animes #vinlandsaga #codegeass  #monster #anime",
@@ -39,8 +38,7 @@ Dreamers.autoContenido("flamera", {
     "https://www.youtube.com/watch?v=UbiCzXAvXOs": "¿ cual es la mejor batalla del anime ??  #batallaanime #anime #peleasanime",
     "https://www.youtube.com/watch?v=XvgqBCjKZmc": "cadena mejor cosplay Tsunamifest 2026 #cosplay #cosplayer #tsunamifest",
     "https://www.youtube.com/watch?v=1AVpsT-zdA0": "aguanta zelda esa caca non se saca sola  #botw #zelda",
-    "https://www.youtube.com/watch?v=eYSQwUHdJN0": "¿ Cual es el mejor zelda ? 👀  #zelda #ocarinaoftime #majorasmask",
-    "https://www.youtube.com/watch?v=OrSHeDqE1lw": "Kai'Sa Guardiana Estelar 💖  #kaisa #leagueoflegends"
+    "https://www.youtube.com/watch?v=eYSQwUHdJN0": "¿ Cual es el mejor zelda ? 👀  #zelda #ocarinaoftime #majorasmask"
   },
   "candidatas": [
     {
@@ -65,10 +63,66 @@ Dreamers.autoContenido("flamera", {
       "fecha": 1794019082
     },
     {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgblRkQJqY3/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796181871
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgY-UWlJEZb/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796094337
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgWZ_ZNp8pF/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796008182
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgVh4kRpdUx/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795978766
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgTo7aOJMJ2/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795915351
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgROK1sJGHl/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795834213
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgQspOOp5ne/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795816636
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgOas8EJXmd/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795740120
+    },
+    {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=as9H2wO0Mog",
       "titulo": "gustos finos #animes #vinlandsaga #codegeass  #monster #anime",
-      "vistas": 1215,
+      "vistas": 1222,
       "fecha": 1795711179
     },
     {
@@ -145,7 +199,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=QDUHyiPKqqQ",
       "titulo": "farmeando aura #darklink #ocarinaoftime #farmearaura",
-      "vistas": 1089,
+      "vistas": 1093,
       "fecha": 1795290468
     },
     {
@@ -159,14 +213,14 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=PtIV-nPYAgE",
       "titulo": "Pro Controller zelda 40 aniversario  #zelda40thanniversary #procontroller #nintendoswitch2",
-      "vistas": 1226,
+      "vistas": 1230,
       "fecha": 1795228188
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=UbiCzXAvXOs",
       "titulo": "¿ cual es la mejor batalla del anime ??  #batallaanime #anime #peleasanime",
-      "vistas": 3019,
+      "vistas": 3021,
       "fecha": 1795228172
     },
     {
@@ -229,7 +283,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=XvgqBCjKZmc",
       "titulo": "cadena mejor cosplay Tsunamifest 2026 #cosplay #cosplayer #tsunamifest",
-      "vistas": 4033,
+      "vistas": 4046,
       "fecha": 1794968856
     },
     {
@@ -264,64 +318,8 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=eYSQwUHdJN0",
       "titulo": "¿ Cual es el mejor zelda ? 👀  #zelda #ocarinaoftime #majorasmask",
-      "vistas": 3226,
+      "vistas": 3233,
       "fecha": 1794883247
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=OrSHeDqE1lw",
-      "titulo": "Kai'Sa Guardiana Estelar 💖  #kaisa #leagueoflegends",
-      "vistas": 1199,
-      "fecha": 1794882734
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@_flamera_/video/7708957585092726017",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794881556
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df0y1YlJPhy/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794880357
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/Df0Rr12FlZO/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794862977
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dfy1suVOFRM/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794814750
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@_flamera_/video/7708623658889088308",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794803808
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfySkywJp8g/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794796335
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@_flamera_/video/7708590206366092550",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794796019
     }
   ]
 });
