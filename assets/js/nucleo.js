@@ -56,12 +56,12 @@
   // "3.4K" -> 3400, "1.2M" -> 1200000, "12,500" -> 12500, "36 mil" -> 36000. Devuelve null si no es un número.
   D.numSeguidores = function (txt) {
     var s = String(txt == null ? '' : txt).trim().toLowerCase().replace(/\s+/g, '');
-    var m = s.match(/^([\d.,]+)(k|m|mil|millon|millones)?\+?$/);
+    var m = s.match(/^([\d.,]+)(k|m|mil|millon|millón|millones|million)?\+?$/);
     if (!m) return null;
     var num = m[1], suf = m[2], v;
-    if (suf) v = parseFloat(num.replace(',', '.'));
-    else if (/^\d{1,3}([.,]\d{3})+$/.test(num)) v = parseFloat(num.replace(/[.,]/g, ''));
-    else v = parseFloat(num.replace(',', '.'));
+    if (!suf && /^\d{1,3}([.,]\d{3})+$/.test(num)) v = parseFloat(num.replace(/[.,]/g, ''));
+    else if (/^\d+([.,]\d+)?$/.test(num)) v = parseFloat(num.replace(',', '.'));
+    else return null;   // «1.2.3» u otra mezcla rara: no se adivina
     if (isNaN(v)) return null;
     if (suf === 'k' || suf === 'mil') v *= 1e3;
     else if (suf) v *= 1e6;

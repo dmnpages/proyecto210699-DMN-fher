@@ -30,6 +30,7 @@ Dreamers.i18n.ja = {
  "Cambiar a modo claro": "ライトモードに切り替え",
  "Cambiar a modo oscuro": "ダークモードに切り替え",
  "Carazo": "カラソ",
+ "Caribe Norte": "北カリブ海",
  "Casi nunca": "ほとんどない",
  "Categoría de contenido": "コンテンツカテゴリ",
  "Cerrar": "近い",

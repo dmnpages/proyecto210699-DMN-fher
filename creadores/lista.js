@@ -59,5 +59,6 @@ Dreamers.listaTalentos = [
   "ladelapar",
   "chriswolf",
   "chinoshi",
-  "el-profe"
+  "el-profe",
+  "akrotarly"
 ];

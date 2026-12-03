@@ -30,6 +30,7 @@ Dreamers.i18n.zh = {
  "Cambiar a modo claro": "切换到浅色模式",
  "Cambiar a modo oscuro": "切换到深色模式",
  "Carazo": "卡拉索",
+ "Caribe Norte": "北加勒比海",
  "Casi nunca": "几乎从来没有",
  "Categoría de contenido": "内容类别",
  "Cerrar": "关闭",

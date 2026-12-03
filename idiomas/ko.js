@@ -30,6 +30,7 @@ Dreamers.i18n.ko = {
  "Cambiar a modo claro": "라이트 모드로 전환",
  "Cambiar a modo oscuro": "다크 모드로 전환",
  "Carazo": "카라조",
+ "Caribe Norte": "북부 카리브해",
  "Casi nunca": "거의",
  "Categoría de contenido": "콘텐츠 카테고리",
  "Cerrar": "닫다",

@@ -1,6 +1,6 @@
 Dreamers.talento({
   "nombre": "Colemann11",
-  "ciudad": "",
+  "ciudad": "Caribe Norte",
   "seguidores": "3.1K",
   "descripcion": "",
   "foto": "foto-admin.webp",

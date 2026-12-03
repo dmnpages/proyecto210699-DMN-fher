@@ -6,3 +6,8 @@
 *.zip
 *.zip
 /admin/sesiones-chrome
+
+*.exe
+/build
+/dist
+*.spec

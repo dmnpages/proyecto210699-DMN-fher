@@ -1162,7 +1162,7 @@ Dreamers.talento({
     "Musicales"
   ],
   "dato": {
-    "valor": "360.5K",
+    "valor": "361.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],
@@ -2079,7 +2079,7 @@ Dreamers.talento({
 Dreamers._actual="coleman";
 Dreamers.talento({
   "nombre": "Colemann11",
-  "ciudad": "",
+  "ciudad": "Caribe Norte",
   "seguidores": "3.1K",
   "descripcion": "",
   "foto": "foto-admin.webp",
@@ -3013,4 +3013,43 @@ Dreamers.talento({
     "texto": "Likes totales en TikTok"
   },
   "frames": []
+});
+Dreamers._actual="akrotarly";
+Dreamers.talento({
+  "frames": [],
+  "nombre": "Akrotarly",
+  "categorias": [
+    "Streamer",
+    "Cosplayer"
+  ],
+  "ciudad": "Managua",
+  "seguidores": "10.5K",
+  "descripcion": "",
+  "foto": "foto-admin.webp",
+  "redes": [
+    {
+      "plataforma": "Instagram",
+      "enlace": "https://www.instagram.com/akrotarly",
+      "seguidores": "1.1K"
+    },
+    {
+      "plataforma": "Tiktok",
+      "enlace": "https://www.tiktok.com/@akrotarly_live",
+      "seguidores": "9.4K"
+    }
+  ],
+  "dato": {
+    "valor": "16.8K",
+    "texto": "Likes totales en TikTok"
+  },
+  "formatos": [],
+  "ideal": [],
+  "correo": "priscilasarainavarrete@gmail.com",
+  "nacimiento": "11-01",
+  "genero": "M",
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
+  "fotoPerfil": "foto-perfil.webp",
+  "posicionFotoPerfil": "50% 50%",
+  "fotoPerfilZoom": 1
 });

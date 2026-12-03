@@ -1,23 +1,30 @@
 Dreamers.autoContenido("elvis-thedrumshow", {
   "actualizado": "2026-12-02",
   "elegidos": [
+    "https://www.instagram.com/reel/DgdZBmasE3u/",
     "https://www.instagram.com/reel/Dga30xmMn8e/",
     "https://www.instagram.com/reel/Dga1typxDRo/",
     "https://www.instagram.com/reel/DgTM0nqMdvc/",
-    "https://www.instagram.com/reel/DgLx2oTsVRs/",
-    "https://www.tiktok.com/@elvisthedrumshow/video/7712184592534424850"
+    "https://www.instagram.com/reel/DgLx2oTsVRs/"
   ],
   "reserva": [
+    "https://www.tiktok.com/@elvisthedrumshow/video/7712184592534424850",
     "https://www.instagram.com/reel/DgJBXD2M0kh/",
     "https://www.instagram.com/p/DgBgUK_EXAL/",
     "https://www.tiktok.com/@elvisthedrumshow/video/7710724320217140498",
     "https://www.instagram.com/reel/DgBCLgKM3Rb/",
     "https://www.tiktok.com/@elvisthedrumshow/video/7710486896325053704",
     "https://www.tiktok.com/@elvisthedrumshow/video/7710435130803784961",
-    "https://www.tiktok.com/@elvisthedrumshow/video/7710403787097181448",
-    "https://www.instagram.com/reel/Df-2KhRsrjF/"
+    "https://www.tiktok.com/@elvisthedrumshow/video/7710403787097181448"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgdZBmasE3u/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796242557
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dga30xmMn8e/",
@@ -290,13 +297,6 @@ Dreamers.autoContenido("elvis-thedrumshow", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793850819
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dcws3woszXX/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1788300562
     }
   ]
 });

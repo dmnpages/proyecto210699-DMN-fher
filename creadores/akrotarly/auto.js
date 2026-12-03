@@ -1,0 +1,105 @@
+Dreamers.autoContenido("akrotarly", {
+  "actualizado": "2026-12-02",
+  "elegidos": [
+    "https://www.instagram.com/p/DfGYr-hjj80/",
+    "https://www.instagram.com/p/De53L_TjqsD/",
+    "https://www.instagram.com/p/De0G_XTmoum/",
+    "https://www.instagram.com/p/Dex0em5jjLt/",
+    "https://www.instagram.com/p/DevBPR5mqik/"
+  ],
+  "reserva": [
+    "https://www.instagram.com/p/DeuRkl_muZK/",
+    "https://www.instagram.com/p/DeK1asEGh8C/",
+    "https://www.instagram.com/p/DeDNjzNmufb/",
+    "https://www.instagram.com/p/Dd-qNlpDqql/",
+    "https://www.instagram.com/p/Dd5wGo3nDMf/",
+    "https://www.instagram.com/p/DchVWqFGiN7/",
+    "https://www.instagram.com/p/DcNH946DiQz/"
+  ],
+  "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DfGYr-hjj80/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1793323144
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/De53L_TjqsD/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1792902928
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/De0G_XTmoum/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1792709886
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dex0em5jjLt/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1792633072
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DevBPR5mqik/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1792539099
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DeuRkl_muZK/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1792514108
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DeK1asEGh8C/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1791324941
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DeDNjzNmufb/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1791069163
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dd-qNlpDqql/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1790916414
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dd5wGo3nDMf/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1790751730
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DchVWqFGiN7/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1787784916
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DcNH946DiQz/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1787106808
+    }
+  ]
+});

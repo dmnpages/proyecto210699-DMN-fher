@@ -30,6 +30,7 @@ Dreamers.i18n.en = {
  "Cambiar a modo claro": "Switch to light mode",
  "Cambiar a modo oscuro": "Switch to dark mode",
  "Carazo": "Carazo",
+ "Caribe Norte": "Northern Caribbean",
  "Casi nunca": "Hardly ever",
  "Categoría de contenido": "Content category",
  "Cerrar": "Close",
