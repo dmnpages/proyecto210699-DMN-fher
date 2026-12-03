@@ -1,5 +1,5 @@
 Dreamers.talento({
-  "nombre": "Coleman",
+  "nombre": "Colemann11",
   "ciudad": "",
   "seguidores": "3.1K",
   "descripcion": "",

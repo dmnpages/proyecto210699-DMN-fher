@@ -16,7 +16,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@andrewbrand1243",
-      "seguidores": "1k"
+      "seguidores": "1K"
     },
     {
       "plataforma": "Tiktok",
@@ -40,7 +40,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "74.9K",
+    "valor": "75.4K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

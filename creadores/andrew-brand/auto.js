@@ -18,7 +18,7 @@ Dreamers.autoContenido("andrew-brand", {
     "https://www.tiktok.com/@marka_nerd2.0/video/7709221719570976018"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=i82NxV-Wts4": 1722,
+    "https://www.youtube.com/watch?v=i82NxV-Wts4": 1723,
     "https://www.youtube.com/watch?v=C03wnfnLqyk": 4
   },
   "titulos": {
@@ -30,7 +30,7 @@ Dreamers.autoContenido("andrew-brand", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=i82NxV-Wts4",
       "titulo": "#fypシ #anime #maomao",
-      "vistas": 1722,
+      "vistas": 1723,
       "fecha": 1795779818
     },
     {
