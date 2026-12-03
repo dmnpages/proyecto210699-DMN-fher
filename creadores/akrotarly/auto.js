@@ -2,19 +2,27 @@ Dreamers.autoContenido("akrotarly", {
   "actualizado": "2026-12-02",
   "elegidos": [
     "https://www.instagram.com/p/DfGYr-hjj80/",
+    "https://vt.tiktok.com/ZSsQxp3Xr/",
+    "https://vt.tiktok.com/ZSsQxCcw4/",
+    "https://vt.tiktok.com/ZSsQxmJtD/",
+    "https://vt.tiktok.com/ZSsQQdxc4/"
+  ],
+  "reserva": [
     "https://www.instagram.com/p/De53L_TjqsD/",
     "https://www.instagram.com/p/De0G_XTmoum/",
     "https://www.instagram.com/p/Dex0em5jjLt/",
-    "https://www.instagram.com/p/DevBPR5mqik/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/p/DevBPR5mqik/",
     "https://www.instagram.com/p/DeuRkl_muZK/",
     "https://www.instagram.com/p/DeK1asEGh8C/",
     "https://www.instagram.com/p/DeDNjzNmufb/",
-    "https://www.instagram.com/p/Dd-qNlpDqql/",
-    "https://www.instagram.com/p/Dd5wGo3nDMf/",
-    "https://www.instagram.com/p/DchVWqFGiN7/",
-    "https://www.instagram.com/p/DcNH946DiQz/"
+    "https://www.instagram.com/p/Dd-qNlpDqql/"
+  ],
+  "fijados": [
+    "https://www.instagram.com/p/DfGYr-hjj80/",
+    "https://vt.tiktok.com/ZSsQxp3Xr/",
+    "https://vt.tiktok.com/ZSsQxCcw4/",
+    "https://vt.tiktok.com/ZSsQxmJtD/",
+    "https://vt.tiktok.com/ZSsQQdxc4/"
   ],
   "candidatas": [
     {
