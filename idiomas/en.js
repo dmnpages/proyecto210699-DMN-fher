@@ -1,5 +1,6 @@
 Dreamers.i18n = Dreamers.i18n || {};
 Dreamers.i18n.en = {
+ "En vivo": "LIVE",
  "+{n} likes esta semana": "+{n} likes this week",
  "+{n} seguidores esta semana": "+{n} followers this week",
  "1 o 2 veces por semana": "1 or 2 times a week",

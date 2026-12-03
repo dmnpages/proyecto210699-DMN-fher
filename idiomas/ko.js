@@ -1,5 +1,6 @@
 Dreamers.i18n = Dreamers.i18n || {};
 Dreamers.i18n.ko = {
+ "En vivo": "라이브 중",
  "+{n} likes esta semana": "+{n} 이번 주 좋아요",
  "+{n} seguidores esta semana": "이번 주 +{n} 팔로어",
  "1 o 2 veces por semana": "일주일에 1~2회",

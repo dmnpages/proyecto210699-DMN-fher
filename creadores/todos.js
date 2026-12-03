@@ -98,7 +98,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "274.1K",
+    "valor": "274.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],
@@ -158,7 +158,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "153K",
+    "valor": "153.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -407,7 +407,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "140.4K",
+    "valor": "140.5K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -496,7 +496,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@flameraa",
-      "seguidores": "811"
+      "seguidores": "812"
     }
   ],
   "formatos": [
@@ -512,7 +512,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "745K",
+    "valor": "745.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -569,7 +569,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "598.6K",
+    "valor": "598.7K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -665,7 +665,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "595.4K",
+    "valor": "596.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1118,7 +1118,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "27.1K",
+    "valor": "27.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1162,7 +1162,7 @@ Dreamers.talento({
     "Musicales"
   ],
   "dato": {
-    "valor": "361.2K",
+    "valor": "361.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],
@@ -1266,7 +1266,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "352.4K",
+    "valor": "352.5K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1636,7 +1636,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "95.4K",
+    "valor": "95.5K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1716,7 +1716,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "221.7K",
+    "valor": "221.8K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1866,7 +1866,7 @@ Dreamers.talento({
   "nombre": "Begwitch",
   "ciudad": "León",
   "correo": "begoiid@gmail.com",
-  "seguidores": "11.8K",
+  "seguidores": "11.9K",
   "descripcion": "Cosplayer enfocada en conectar con personas que comparten su pasión. Su meta es encontrar un espacio para aportar su creatividad, mostrar sus procesos y crear contenido fresco que dé mayor visibilidad a la comunidad cosplayer del país.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -1891,7 +1891,7 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/begwitchcosplay",
-      "seguidores": "4.3K"
+      "seguidores": "4.4K"
     }
   ],
   "formatos": [
@@ -1902,7 +1902,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "104.7K",
+    "valor": "104.8K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -2505,7 +2505,7 @@ Dreamers.talento({
     "Tecnología"
   ],
   "dato": {
-    "valor": "909.5K",
+    "valor": "909.7K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -2515,7 +2515,7 @@ Dreamers.talento({
   "nombre": "Ashlys21",
   "ciudad": "Managua",
   "correo": "araicaashlys@gmail.com",
-  "seguidores": "249",
+  "seguidores": "253",
   "descripcion": "Diseñadora gráfica y productora audiovisual que combina estética y narrativa para crear piezas de impacto, explorando además el cosplay y la caracterización para contar historias.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -2535,7 +2535,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@ashlys21",
-      "seguidores": "157",
+      "seguidores": "161",
       "clave": true
     }
   ],
@@ -2693,7 +2693,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@la_cabra_geek?_r=1&_t=ZS-9BiAmFC32sa",
-      "seguidores": "745"
+      "seguidores": "744"
     }
   ],
   "formatos": [],
@@ -2782,7 +2782,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@fherrera_14",
-      "seguidores": "354"
+      "seguidores": "355"
     },
     {
       "plataforma": "Twitch",
@@ -3050,4 +3050,71 @@ Dreamers.talento({
   "fotoPerfil": "foto-perfil.webp",
   "posicionFotoPerfil": "50% 50%",
   "fotoPerfilZoom": 1
+});
+Dreamers._actual="jefrollex";
+Dreamers.talento({
+  "nombre": "Jefrollex",
+  "ciudad": "Managua",
+  "correo": "jefryborge97@gmail.com",
+  "seguidores": "23.1K",
+  "descripcion": "",
+  "foto": "foto-admin.webp",
+  "seo": "",
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
+  "genero": "H",
+  "nacimiento": "07-27",
+  "categorias": [
+    "Streamer",
+    "Geek"
+  ],
+  "redes": [
+    {
+      "plataforma": "Facebook",
+      "enlace": "https://www.facebook.com/Jefrollex",
+      "seguidores": "12K"
+    },
+    {
+      "plataforma": "X",
+      "enlace": "https://x.com/Jefrollexx",
+      "seguidores": "32"
+    },
+    {
+      "plataforma": "Instagram",
+      "enlace": "https://www.instagram.com/jefrollex/",
+      "seguidores": "1.2K"
+    },
+    {
+      "plataforma": "Threads",
+      "enlace": "https://www.threads.com/@jefrollex",
+      "seguidores": "198"
+    },
+    {
+      "plataforma": "Tiktok",
+      "enlace": "https://www.tiktok.com/@jefrollexx",
+      "seguidores": "5.5K"
+    },
+    {
+      "plataforma": "Youtube",
+      "enlace": "https://www.youtube.com/@Jefrollex",
+      "seguidores": "3.8k"
+    },
+    {
+      "plataforma": "Twitch",
+      "enlace": "https://www.twitch.tv/jefrollexx",
+      "seguidores": "283"
+    },
+    {
+      "plataforma": "Kick",
+      "enlace": "https://kick.com/jefrollex",
+      "seguidores": "38"
+    }
+  ],
+  "formatos": [],
+  "ideal": [],
+  "dato": {
+    "valor": "73.7K",
+    "texto": "Likes totales en TikTok"
+  },
+  "frames": []
 });

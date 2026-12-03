@@ -1,5 +1,6 @@
 Dreamers.i18n = Dreamers.i18n || {};
 Dreamers.i18n.zh = {
+ "En vivo": "直播中",
  "+{n} likes esta semana": "本周 +{n} 点赞",
  "+{n} seguidores esta semana": "本周 +{n} 关注者",
  "1 o 2 veces por semana": "每周 1 或 2 次",
