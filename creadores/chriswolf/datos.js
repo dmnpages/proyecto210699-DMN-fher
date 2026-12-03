@@ -23,7 +23,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/chriswolf45_/",
-      "seguidores": "357"
+      "seguidores": "358"
     },
     {
       "plataforma": "Tiktok",
@@ -50,7 +50,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "9.8K",
+    "valor": "9.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

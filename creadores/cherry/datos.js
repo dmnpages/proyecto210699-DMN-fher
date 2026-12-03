@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "TheCherryPieX",
   "ciudad": "Managua",
-  "seguidores": "3.6K",
+  "seguidores": "3.7K",
   "descripcion": "Creadora de contenido digital desde los 18 años, con una sólida trayectoria en la industria y una clara visión de liderazgo. Comprometida con la excelencia y la innovación, aspiro a consolidarme como una de las referentes más influyentes a nivel global.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -15,7 +15,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/thecherrypiex/",
-      "seguidores": "1.4K"
+      "seguidores": "1.5K"
     },
     {
       "plataforma": "Tiktok",

@@ -16,7 +16,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/catpool_gaming/",
-      "seguidores": "23"
+      "seguidores": "24"
     },
     {
       "plataforma": "Tiktok",

@@ -31,7 +31,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@tanooki_ni",
-      "seguidores": "106"
+      "seguidores": "105"
     }
   ],
   "formatos": [

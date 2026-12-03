@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Tate KC",
   "ciudad": "Matagalpa",
   "correo": "tcastellonchavarria@icloud.com",
-  "seguidores": "12.4K",
+  "seguidores": "12.5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "46.50001907348633% 58.5%",
@@ -15,13 +15,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/tate_kc_/",
-      "seguidores": "993"
+      "seguidores": "991"
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@tate_kc",
       "clave": true,
-      "seguidores": "4.3K"
+      "seguidores": "4.4K"
     },
     {
       "plataforma": "Facebook",
@@ -41,7 +41,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "95.3K",
+    "valor": "95.4K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
