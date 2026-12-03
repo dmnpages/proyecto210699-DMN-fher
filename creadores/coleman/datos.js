@@ -4,6 +4,10 @@ Dreamers.talento({
   "seguidores": "3.1K",
   "descripcion": "",
   "foto": "foto-admin.webp",
+  "seo": {
+    "posicion": "62.5% 50.0%",
+    "zoom": 1
+  },
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "H",
@@ -14,8 +18,8 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@colemann_11",
-      "clave": true,
-      "seguidores": "2.7K"
+      "seguidores": "2.7K",
+      "clave": true
     },
     {
       "plataforma": "Youtube",
@@ -38,9 +42,5 @@ Dreamers.talento({
     "valor": "256.4K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": [],
-  "seo": {
-    "posicion": "62.5% 50.0%",
-    "zoom": 1
-  }
+  "frames": []
 });
