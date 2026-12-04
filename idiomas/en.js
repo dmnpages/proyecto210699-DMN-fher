@@ -1,6 +1,5 @@
 Dreamers.i18n = Dreamers.i18n || {};
 Dreamers.i18n.en = {
- "En vivo": "LIVE",
  "+{n} likes esta semana": "+{n} likes this week",
  "+{n} seguidores esta semana": "+{n} followers this week",
  "1 o 2 veces por semana": "1 or 2 times a week",
@@ -31,7 +30,6 @@ Dreamers.i18n.en = {
  "Cambiar a modo claro": "Switch to light mode",
  "Cambiar a modo oscuro": "Switch to dark mode",
  "Carazo": "Carazo",
- "Caribe Norte": "Northern Caribbean",
  "Casi nunca": "Hardly ever",
  "Categoría de contenido": "Content category",
  "Cerrar": "Close",

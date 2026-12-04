@@ -1,5 +1,5 @@
 Dreamers.autoContenido("mery-rivas", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/p/DfsleLoM7wI/",
     "https://www.instagram.com/p/DfYnDDBvFnv/",

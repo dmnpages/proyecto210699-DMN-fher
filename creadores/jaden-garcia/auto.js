@@ -1,5 +1,5 @@
 Dreamers.autoContenido("jaden-garcia", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/p/DgXyQM_kfCX/",
     "https://www.instagram.com/reel/DgVRrOkxwjS/",
@@ -20,13 +20,13 @@ Dreamers.autoContenido("jaden-garcia", {
   "vistas": {
     "https://www.youtube.com/watch?v=IryHia3wK9w": 1236,
     "https://www.youtube.com/watch?v=VMlqsQxQNQU": 1212,
-    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1308,
+    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1314,
     "https://www.youtube.com/watch?v=H4uQDfjepuM": 447,
     "https://www.youtube.com/watch?v=hO8fiDP-kxk": 426,
     "https://www.youtube.com/watch?v=PjKdf1wHyE0": 728,
-    "https://www.youtube.com/watch?v=INjKLWVNL1Y": 3794,
+    "https://www.youtube.com/watch?v=INjKLWVNL1Y": 3799,
     "https://www.youtube.com/watch?v=ThwzyLjqxfQ": 657,
-    "https://www.youtube.com/watch?v=olF99A5kKVU": 1512,
+    "https://www.youtube.com/watch?v=olF99A5kKVU": 1514,
     "https://www.youtube.com/watch?v=HCYTieoTsuE": 199,
     "https://www.youtube.com/watch?v=MjhvHoC9BaY": 496,
     "https://www.youtube.com/watch?v=iDsHd2X5huk": 2507,
@@ -50,7 +50,7 @@ Dreamers.autoContenido("jaden-garcia", {
     "https://www.youtube.com/watch?v=zVjvK6Nx6IM": "Future Trap Melody #Flstudio #Beat #Flume #IMANU",
     "https://www.youtube.com/watch?v=W-MuUy81_-A": "JadenGarcia, RDJMB - On Your Face",
     "https://www.youtube.com/watch?v=Prbyn174CBs": "Rodezel, JCBG, Saibu - BLOW (JadenGarcia Remix)",
-    "https://www.tiktok.com/@jadengarciaaaa/video/6643981825063813126": "@jadengarciaaaa 42.9k seguidores, 7003 siguiendo, 598.4k me gusta: no te pierdas los genia"
+    "https://www.tiktok.com/@jadengarciaaaa/video/6643981825063813126": "@jadengarciaaaa 42.9k seguidores, 7012 siguiendo, 598.9k me gusta: no te pierdas los genia"
   },
   "candidatas": [
     {
@@ -225,7 +225,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=GfEocWeRYU0",
       "titulo": "que hice mal – JadenGarcia (Official Video) | XXV",
-      "vistas": 1308,
+      "vistas": 1314,
       "fecha": 1770769946
     },
     {
@@ -267,7 +267,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=INjKLWVNL1Y",
       "titulo": "ALEXA",
-      "vistas": 3794,
+      "vistas": 3799,
       "fecha": 1741716915
     },
     {
@@ -281,7 +281,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=olF99A5kKVU",
       "titulo": "Gordo - Olvidarte Feat. Emilia (JadenGarcia Remix) (Afro House Music)",
-      "vistas": 1512,
+      "vistas": 1514,
       "fecha": 1735453019
     },
     {
@@ -329,7 +329,7 @@ Dreamers.autoContenido("jaden-garcia", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@jadengarciaaaa/video/6643981825063813126",
-      "titulo": "@jadengarciaaaa 42.9k seguidores, 7003 siguiendo, 598.4k me gusta: no te pierdas los genia",
+      "titulo": "@jadengarciaaaa 42.9k seguidores, 7012 siguiendo, 598.9k me gusta: no te pierdas los genia",
       "vistas": null,
       "fecha": 1546922564
     }

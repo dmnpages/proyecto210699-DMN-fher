@@ -1,17 +1,34 @@
-/admin/sesiones
-/__pycache__
-/admin
-*.py
-*.md
-*.zip
-*.zip
-/admin/sesiones-chrome
-
-*.exe
-/build
-/dist
-*.spec
+# ===== Lo que NO se publica en GitHub / el sitio =====
+# Panel del editor y su información local (historial, visitas, sesiones, perfil de la app)
+/admin/
 /editor-registro.txt
-*.ico
-construir_exe.bat
+
+# Código del editor y del programa de escritorio
+*.py
 *.bat
+*.spec
+/__pycache__/
+__pycache__/
+/_admin_empaquetado/
+/build/
+/dist/
+
+# Programas, comprimidos, iconos de la app y documentación interna
+*.exe
+*.zip
+*.rar
+*.7z
+*.ico
+*.md
+
+# Basura y secretos
+*.log
+*.bak
+*.tmp
+*~
+.env
+.env.*
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

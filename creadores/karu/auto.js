@@ -1,5 +1,5 @@
 Dreamers.autoContenido("karu", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.tiktok.com/@rvkaru/video/7706700370709449997",
     "https://www.tiktok.com/@rvkaru/video/7706280040689863950",
@@ -23,8 +23,8 @@ Dreamers.autoContenido("karu", {
     "https://www.youtube.com/watch?v=cw2HIyJkWzY": 782,
     "https://www.youtube.com/watch?v=RTaNtGjzTik": 520,
     "https://www.youtube.com/watch?v=hx0LAbrfdHA": 301,
-    "https://www.youtube.com/watch?v=BCE13ObOFyM": 181,
-    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 317,
+    "https://www.youtube.com/watch?v=BCE13ObOFyM": 183,
+    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 318,
     "https://www.youtube.com/watch?v=0auwJvemmZQ": 794,
     "https://www.youtube.com/watch?v=DA_xUxRt9Ls": 1284,
     "https://www.youtube.com/watch?v=tZhu66CLu8E": 1106,
@@ -241,14 +241,14 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=BCE13ObOFyM",
       "titulo": "El port de Twilight Princess para PC y Móviles",
-      "vistas": 181,
+      "vistas": 183,
       "fecha": 1778422208
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Ntv_KVJCN3E",
       "titulo": "Tutorial de como descargar el port de Twilight Princess!",
-      "vistas": 317,
+      "vistas": 318,
       "fecha": 1778421721
     },
     {

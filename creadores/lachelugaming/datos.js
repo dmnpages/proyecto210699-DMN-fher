@@ -9,6 +9,7 @@ Dreamers.talento({
   "fotoZoom": 1,
   "genero": "M",
   "nacimiento": "12-04",
+  "cumpleanos": true,
   "categorias": [
     "Streamer"
   ],
@@ -22,7 +23,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/lachelugaming/",
-      "seguidores": "525"
+      "seguidores": "526"
     },
     {
       "plataforma": "Twitch",
@@ -51,6 +52,5 @@ Dreamers.talento({
     "valor": "54.5K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": [],
-  "cumpleanos": true
+  "frames": []
 });

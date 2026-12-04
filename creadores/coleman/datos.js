@@ -1,6 +1,6 @@
 Dreamers.talento({
   "nombre": "Colemann11",
-  "ciudad": "Caribe Norte",
+  "ciudad": "",
   "seguidores": "3.1K",
   "descripcion": "",
   "foto": "foto-admin.webp",
@@ -29,7 +29,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/thecolemann777/",
-      "seguidores": "302"
+      "seguidores": "303"
     }
   ],
   "formatos": [
@@ -39,7 +39,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "256.4K",
+    "valor": "256.5K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

@@ -149,13 +149,3 @@ html[data-modo="oscuro"] .pills li{background:#14213a}
 @keyframes amb-hoja{0%{top:-12%; transform:translateX(0) rotate(0); opacity:0} 12%{opacity:.85} 100%{top:104%; transform:translateX(var(--dx,12px)) rotate(300deg); opacity:.3}}
 @keyframes amb-luz{0%,100%{opacity:.2; transform:translate(0,0) scale(.7)} 50%{opacity:1; transform:translate(var(--dx,8px),var(--dy,-10px)) scale(1.1)}}
 @media (prefers-reduced-motion:reduce){ .amb-fx .hoja{display:none} .amb-fx .luz{animation:none; opacity:.7} }
-
-/* ===== En vivo: lo pone assets/js/envivo.js cuando el creador está transmitiendo ===== */
-html .card.en-vivo{box-shadow:0 0 0 3px #ff2d3d, 0 6px 26px rgba(255,45,61,.55)}
-html .card.en-vivo:hover{box-shadow:0 0 0 3px #ff2d3d, 0 12px 32px rgba(255,45,61,.7)}
-.vivo-btn{display:flex; align-items:center; justify-content:center; gap:.55rem; min-height:44px; padding:.7rem 1rem; background:#d9112a; color:#fff; font-family:var(--display); font-size:.9rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; text-decoration:none; transition:background .2s}
-.vivo-btn:hover{background:#ff2d3d}
-.vivo-btn:focus-visible{outline:3px solid #fff; outline-offset:-6px; background:#ff2d3d}
-.vivo-btn i{flex:none; width:.7em; height:.7em; border-radius:50%; background:#fff; animation:vivo-pulso 1.4s ease-in-out infinite}
-@keyframes vivo-pulso{0%,100%{opacity:1; transform:scale(1)}50%{opacity:.35; transform:scale(.7)}}
-@media (prefers-reduced-motion:reduce){.vivo-btn i{animation:none}}

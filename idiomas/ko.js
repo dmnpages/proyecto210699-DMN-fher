@@ -1,6 +1,5 @@
 Dreamers.i18n = Dreamers.i18n || {};
 Dreamers.i18n.ko = {
- "En vivo": "라이브 중",
  "+{n} likes esta semana": "+{n} 이번 주 좋아요",
  "+{n} seguidores esta semana": "이번 주 +{n} 팔로어",
  "1 o 2 veces por semana": "일주일에 1~2회",
@@ -31,7 +30,6 @@ Dreamers.i18n.ko = {
  "Cambiar a modo claro": "라이트 모드로 전환",
  "Cambiar a modo oscuro": "다크 모드로 전환",
  "Carazo": "카라조",
- "Caribe Norte": "북부 카리브해",
  "Casi nunca": "거의",
  "Categoría de contenido": "콘텐츠 카테고리",
  "Cerrar": "닫다",

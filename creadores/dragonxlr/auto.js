@@ -1,27 +1,27 @@
 Dreamers.autoContenido("dragonxlr", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.twitch.tv/dragonxlrgames",
+    "https://www.instagram.com/p/Dgf69OXNICb/",
+    "https://www.instagram.com/p/DgdbhvqtVHS/",
     "https://www.instagram.com/p/DgajHAEtf_L/",
-    "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
-    "https://www.instagram.com/reel/DgXLQc0tGEp/",
-    "https://www.instagram.com/reel/DgPWpo2Nfj2/"
+    "https://www.youtube.com/watch?v=1HhK0nV_MZ8"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgXLQc0tGEp/",
+    "https://www.instagram.com/reel/DgPWpo2Nfj2/",
     "https://www.instagram.com/p/DgOhxojGMd0/",
     "https://www.instagram.com/reel/DgLeX2ktGU3/",
     "https://www.youtube.com/watch?v=z9jiOFx5qfA",
     "https://www.tiktok.com/@dragonxlr/video/7712207112109182216",
     "https://www.instagram.com/reel/DgI78w1N8iv/",
-    "https://www.instagram.com/reel/DgIG0NaR-vc/",
-    "https://www.tiktok.com/@dragonxlr/video/7711642575999978770",
-    "https://www.instagram.com/reel/DgGLVa7NQsW/"
+    "https://www.instagram.com/reel/DgIG0NaR-vc/"
   ],
   "fijados": [
     "https://www.twitch.tv/dragonxlrgames"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 32,
+    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 33,
     "https://www.youtube.com/watch?v=z9jiOFx5qfA": 1167,
     "https://www.youtube.com/watch?v=sAM4NgS3JZo": 917,
     "https://www.youtube.com/watch?v=qOveUdASfQA": 5,
@@ -48,6 +48,20 @@ Dreamers.autoContenido("dragonxlr", {
     },
     {
       "red": "instagram",
+      "url": "https://www.instagram.com/p/Dgf69OXNICb/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796327456
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgdbhvqtVHS/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796243869
+    },
+    {
+      "red": "instagram",
       "url": "https://www.instagram.com/p/DgajHAEtf_L/",
       "titulo": "",
       "vistas": null,
@@ -57,7 +71,7 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
       "titulo": "¡Mike Leal nos cuenta qué piensa de Nicaragua y cuál ha sido su personaje más difícil! #Mi",
-      "vistas": 32,
+      "vistas": 33,
       "fecha": 1796035172
     },
     {
@@ -304,20 +318,6 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "",
       "vistas": null,
       "fecha": 1790363547
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DdmRQ8mtEqu/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790098028
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@dragonxlr/video/7688410634542697736",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790097596
     }
   ]
 });

@@ -36,7 +36,7 @@ Dreamers.talento({
     "Musicales"
   ],
   "dato": {
-    "valor": "361.9K",
+    "valor": "362.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("netsu", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/reel/DgbgbtON3c-/",
     "https://www.instagram.com/p/DgZHkW0ggPz/",
@@ -23,7 +23,7 @@ Dreamers.autoContenido("netsu", {
     "https://www.youtube.com/watch?v=VzgletnzoKM": 6909,
     "https://www.youtube.com/watch?v=uVPjF2L2CTw": 39,
     "https://www.youtube.com/watch?v=nLOG6_0MSPo": 673,
-    "https://www.youtube.com/watch?v=zbteM1uksXY": 402,
+    "https://www.youtube.com/watch?v=zbteM1uksXY": 403,
     "https://www.youtube.com/watch?v=AOO2AetCylQ": 357,
     "https://www.youtube.com/watch?v=EWqkieI9iO0": 81,
     "https://www.youtube.com/watch?v=ioF0wyJFKRs": 645,
@@ -281,7 +281,7 @@ Dreamers.autoContenido("netsu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=zbteM1uksXY",
       "titulo": "¿SABIAS QUE el menú del Gamecube tiene este secreto? #nintendo #gaming #nintendoconsole #g",
-      "vistas": 402,
+      "vistas": 403,
       "fecha": 1690227064
     },
     {

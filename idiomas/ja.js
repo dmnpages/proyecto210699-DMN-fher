@@ -1,6 +1,5 @@
 Dreamers.i18n = Dreamers.i18n || {};
 Dreamers.i18n.ja = {
- "En vivo": "ライブ中",
  "+{n} likes esta semana": "今週 +{n} 件のいいね！",
  "+{n} seguidores esta semana": "今週 +{n} 人のフォロワー",
  "1 o 2 veces por semana": "週に1～2回",
@@ -31,7 +30,6 @@ Dreamers.i18n.ja = {
  "Cambiar a modo claro": "ライトモードに切り替え",
  "Cambiar a modo oscuro": "ダークモードに切り替え",
  "Carazo": "カラソ",
- "Caribe Norte": "北カリブ海",
  "Casi nunca": "ほとんどない",
  "Categoría de contenido": "コンテンツカテゴリ",
  "Cerrar": "近い",

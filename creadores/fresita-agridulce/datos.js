@@ -21,7 +21,7 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@samy.fresita/",
       "clave": true,
-      "seguidores": "567"
+      "seguidores": "566"
     }
   ],
   "formatos": [

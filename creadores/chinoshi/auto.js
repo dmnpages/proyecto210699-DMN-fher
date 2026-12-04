@@ -1,5 +1,5 @@
 Dreamers.autoContenido("chinoshi", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/p/DgZLifxD1Ec/",
     "https://www.instagram.com/p/DgFvYPzhqds/",

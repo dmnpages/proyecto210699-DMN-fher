@@ -1,27 +1,30 @@
 Dreamers.autoContenido("pollino", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.youtube.com/watch?v=1DJ4GJYlSzc",
+    "https://www.youtube.com/watch?v=VFKIyXwTxRU",
+    "https://www.youtube.com/watch?v=LtJF7nZPYM8",
     "https://www.youtube.com/watch?v=JVs9P9Bkod0",
-    "https://www.youtube.com/watch?v=6fK8CdnJ3wg",
-    "https://www.youtube.com/watch?v=lMrFmWdES9s",
-    "https://www.youtube.com/watch?v=0MrTaNlUa6E",
-    "https://www.youtube.com/watch?v=DMSrr3P01Uk"
+    "https://www.youtube.com/watch?v=6fK8CdnJ3wg"
   ],
   "reserva": [
+    "https://www.youtube.com/watch?v=lMrFmWdES9s",
+    "https://www.youtube.com/watch?v=0MrTaNlUa6E",
+    "https://www.youtube.com/watch?v=DMSrr3P01Uk",
     "https://www.youtube.com/watch?v=4aoKXNwGrOI",
     "https://www.youtube.com/watch?v=qHdnHBV8Wbg",
     "https://www.youtube.com/watch?v=37s_L2KNrrk",
     "https://www.youtube.com/watch?v=1bCvJJoqft8",
-    "https://www.tiktok.com/@pollinot/video/7711959369499413781",
-    "https://www.tiktok.com/@pollinot/video/7710663699576507669",
-    "https://www.tiktok.com/@pollinot/video/7710636510541876501",
-    "https://www.tiktok.com/@pollinot/video/7709731472294350086"
+    "https://www.tiktok.com/@pollinot/video/7711959369499413781"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=JVs9P9Bkod0": 151,
-    "https://www.youtube.com/watch?v=6fK8CdnJ3wg": 219,
+    "https://www.youtube.com/watch?v=1DJ4GJYlSzc": 53,
+    "https://www.youtube.com/watch?v=VFKIyXwTxRU": 220,
+    "https://www.youtube.com/watch?v=LtJF7nZPYM8": 1204,
+    "https://www.youtube.com/watch?v=JVs9P9Bkod0": 447,
+    "https://www.youtube.com/watch?v=6fK8CdnJ3wg": 309,
     "https://www.youtube.com/watch?v=lMrFmWdES9s": 609,
-    "https://www.youtube.com/watch?v=0MrTaNlUa6E": 12899,
+    "https://www.youtube.com/watch?v=0MrTaNlUa6E": 13621,
     "https://www.youtube.com/watch?v=DMSrr3P01Uk": 206,
     "https://www.youtube.com/watch?v=4aoKXNwGrOI": 349,
     "https://www.youtube.com/watch?v=qHdnHBV8Wbg": 502,
@@ -31,6 +34,9 @@ Dreamers.autoContenido("pollino", {
     "https://www.facebook.com/reel/1723282352554071/": 1
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=1DJ4GJYlSzc": "Monitor LG UltraGear G5 / 200Hz",
+    "https://www.youtube.com/watch?v=VFKIyXwTxRU": "Cómo se usa este puerto USB del Nintendo Switch?",
+    "https://www.youtube.com/watch?v=LtJF7nZPYM8": "Regleta CDP / Cuidado al comprar su regleta multicontacto",
     "https://www.youtube.com/watch?v=JVs9P9Bkod0": "Cómo cambiar un código de juego Global en Ubisoft Conect?",
     "https://www.youtube.com/watch?v=6fK8CdnJ3wg": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX / Parte 5",
     "https://www.youtube.com/watch?v=lMrFmWdES9s": "Un Suscriptor me regaló Silent Hill 2 en código digital / Cómo reclamarlo en Steam ?",
@@ -44,16 +50,37 @@ Dreamers.autoContenido("pollino", {
   "candidatas": [
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=1DJ4GJYlSzc",
+      "titulo": "Monitor LG UltraGear G5 / 200Hz",
+      "vistas": 53,
+      "fecha": 1796396418
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=VFKIyXwTxRU",
+      "titulo": "Cómo se usa este puerto USB del Nintendo Switch?",
+      "vistas": 220,
+      "fecha": 1796310003
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=LtJF7nZPYM8",
+      "titulo": "Regleta CDP / Cuidado al comprar su regleta multicontacto",
+      "vistas": 1204,
+      "fecha": 1796223601
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=JVs9P9Bkod0",
       "titulo": "Cómo cambiar un código de juego Global en Ubisoft Conect?",
-      "vistas": 151,
+      "vistas": 447,
       "fecha": 1796179425
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=6fK8CdnJ3wg",
       "titulo": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX / Parte 5",
-      "vistas": 219,
+      "vistas": 309,
       "fecha": 1796083235
     },
     {
@@ -67,7 +94,7 @@ Dreamers.autoContenido("pollino", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=0MrTaNlUa6E",
       "titulo": "Es cierto que GTA VI se juega mejor en Xbox?  -Vamos a probar",
-      "vistas": 12899,
+      "vistas": 13621,
       "fecha": 1795710021
     },
     {
@@ -254,6 +281,20 @@ Dreamers.autoContenido("pollino", {
     },
     {
       "red": "facebook",
+      "url": "https://www.facebook.com/reel/4386374148281325/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=FgPcTqNGB2I",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
       "url": "https://www.facebook.com/PollinoYouTube/videos/1705113894503042/",
       "titulo": "",
       "vistas": 4,
@@ -261,7 +302,7 @@ Dreamers.autoContenido("pollino", {
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=6Pi97Okk_Hg",
+      "url": "https://www.youtube.com/watch?v=ZRi4jt5J1y4",
       "titulo": "",
       "vistas": null,
       "fecha": null
@@ -275,7 +316,7 @@ Dreamers.autoContenido("pollino", {
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=FgPcTqNGB2I",
+      "url": "https://www.youtube.com/watch?v=FQL1aEAnj9A",
       "titulo": "",
       "vistas": null,
       "fecha": null
@@ -283,41 +324,6 @@ Dreamers.autoContenido("pollino", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/reel/1134834719312899/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=ugTXiqbhSDo",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=oRmcvhdAlgU",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=5J1fs-RBG88",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=qQzmyBnMVLs",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=5CQaALqg-Ks",
       "titulo": "",
       "vistas": null,
       "fecha": null

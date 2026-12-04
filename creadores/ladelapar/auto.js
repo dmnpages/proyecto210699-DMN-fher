@@ -1,5 +1,5 @@
 Dreamers.autoContenido("ladelapar", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/reel/DgWUdGkNRYK/",
     "https://www.instagram.com/reel/DgNZRW4tJh8/",
@@ -17,9 +17,6 @@ Dreamers.autoContenido("ladelapar", {
     "https://www.instagram.com/p/DKy0dRduDn2/",
     "https://www.instagram.com/p/DInZGStM3GO/"
   ],
-  "vistas": {
-    "https://www.facebook.com/reel/2410113546429417/": 5
-  },
   "candidatas": [
     {
       "red": "instagram",
@@ -116,7 +113,7 @@ Dreamers.autoContenido("ladelapar", {
       "red": "facebook",
       "url": "https://www.facebook.com/reel/2410113546429417/",
       "titulo": "",
-      "vistas": 5,
+      "vistas": null,
       "fecha": null
     }
   ]

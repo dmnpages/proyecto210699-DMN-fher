@@ -1,5 +1,5 @@
 Dreamers.autoContenido("fer-ciech", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/reel/DgbJG1jMDOp/",
     "https://www.instagram.com/reel/DgJixdNBOdZ/",
@@ -18,7 +18,6 @@ Dreamers.autoContenido("fer-ciech", {
     "https://www.instagram.com/p/DekN8yLIOt4/"
   ],
   "vistas": {
-    "https://www.facebook.com/reel/3840444649472885/": 2,
     "https://www.facebook.com/ferciechcosplay/posts/pfbid0UN3Upfc2DTkRTQLUTnjdtcF1XxnRrfUWB3E4b1jBae8GTMreZqrjCTek8q6TSrrtl": 5,
     "https://www.facebook.com/ferciechcosplay/posts/pfbid0SUHbfkTRN7irGWU8hQpDiQwda9e8sw6XWH4vpug6FMbh3YeqUQfvjsBwJvjqQqizl": 5
   },
@@ -188,7 +187,7 @@ Dreamers.autoContenido("fer-ciech", {
       "red": "facebook",
       "url": "https://www.facebook.com/reel/3840444649472885/",
       "titulo": "",
-      "vistas": 2,
+      "vistas": null,
       "fecha": null
     },
     {

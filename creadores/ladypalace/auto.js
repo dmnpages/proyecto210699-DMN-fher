@@ -1,5 +1,5 @@
 Dreamers.autoContenido("ladypalace", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/reel/DgbJG1jMDOp/",
     "https://www.tiktok.com/@ladypalacecosplay/video/7711945451146104084",

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("kimera", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/p/DgakI2InX9g/",
     "https://www.instagram.com/reel/DgQdq2YvDnZ/",

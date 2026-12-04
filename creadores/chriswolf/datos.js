@@ -38,7 +38,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/chriswolf45_1",
-      "seguidores": "187"
+      "seguidores": "188"
     }
   ],
   "formatos": [
