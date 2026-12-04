@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Netsugames",
   "ciudad": "",
-  "seguidores": "25.5K",
+  "seguidores": "25.6K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "43.10937500000001% 49.375%",
@@ -20,7 +20,7 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@netsugames/",
       "clave": true,
-      "seguidores": "21.1K"
+      "seguidores": "21.2K"
     },
     {
       "plataforma": "Facebook",
@@ -43,7 +43,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "596.3K",
+    "valor": "601.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

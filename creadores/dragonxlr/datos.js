@@ -15,7 +15,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/dragonxlrgames/",
-      "seguidores": "209"
+      "seguidores": "210"
     },
     {
       "plataforma": "Tiktok",
@@ -41,7 +41,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@dragonxlrgames",
-      "seguidores": "399"
+      "seguidores": "400"
     }
   ],
   "formatos": [

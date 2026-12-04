@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Guadalupe",
   "ciudad": "",
   "correo": "Guadalupep14@gmail.com",
-  "seguidores": "56K",
+  "seguidores": "56.1K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -16,7 +16,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/guadalupep14",
-      "seguidores": "5.8K"
+      "seguidores": "5.9K"
     },
     {
       "plataforma": "Tiktok",

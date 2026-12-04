@@ -21,7 +21,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/chinoshi_art",
-      "seguidores": "604"
+      "seguidores": "606"
     }
   ],
   "formatos": [
@@ -33,7 +33,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "20.1K",
+    "valor": "20.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

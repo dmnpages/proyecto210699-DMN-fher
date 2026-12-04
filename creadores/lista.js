@@ -61,5 +61,6 @@ Dreamers.listaTalentos = [
   "chinoshi",
   "el-profe",
   "akrotarly",
-  "jefrollex"
+  "jefrollex",
+  "dani"
 ];

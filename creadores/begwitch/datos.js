@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Begwitch",
   "ciudad": "León",
   "correo": "begoiid@gmail.com",
-  "seguidores": "11.9K",
+  "seguidores": "12K",
   "descripcion": "Cosplayer enfocada en conectar con personas que comparten su pasión. Su meta es encontrar un espacio para aportar su creatividad, mostrar sus procesos y crear contenido fresco que dé mayor visibilidad a la comunidad cosplayer del país.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -22,7 +22,7 @@ Dreamers.talento({
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/begwitch",
       "clave": true,
-      "seguidores": "4.3K"
+      "seguidores": "4.4K"
     },
     {
       "plataforma": "Facebook",
@@ -38,7 +38,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "104.8K",
+    "valor": "105.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

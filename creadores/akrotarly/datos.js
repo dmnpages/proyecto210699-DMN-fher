@@ -25,8 +25,15 @@ Dreamers.talento({
     "valor": "16.8K",
     "texto": "Likes totales en TikTok"
   },
-  "formatos": [],
-  "ideal": [],
+  "formatos": [
+    "Videos cortos",
+    "Cosplay"
+  ],
+  "ideal": [
+    "Gaming",
+    "Anime y cultura pop",
+    "Eventos"
+  ],
   "correo": "priscilasarainavarrete@gmail.com",
   "nacimiento": "11-01",
   "genero": "M",

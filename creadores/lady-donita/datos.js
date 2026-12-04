@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Lady Donita",
   "ciudad": "Managua",
-  "seguidores": "17.1K",
+  "seguidores": "17.2K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 49.6875%",
@@ -15,7 +15,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/_ladydonita/",
-      "seguidores": "3.9K"
+      "seguidores": "4K"
     },
     {
       "plataforma": "Tiktok",

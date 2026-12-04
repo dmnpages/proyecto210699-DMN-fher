@@ -17,13 +17,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/nathy.jca",
-      "seguidores": "367",
+      "seguidores": "370",
       "clave": true
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@ladelpar",
-      "seguidores": "84"
+      "seguidores": "87"
     },
     {
       "plataforma": "Facebook",

@@ -21,7 +21,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/tanooki_ni",
-      "seguidores": "31"
+      "seguidores": "32"
     },
     {
       "plataforma": "Facebook",
