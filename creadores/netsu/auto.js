@@ -1,21 +1,21 @@
 Dreamers.autoContenido("netsu", {
   "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.instagram.com/reel/DgiZMX3Bujy/",
+    "https://www.instagram.com/p/Dgd6nIXDehl/",
+    "https://www.instagram.com/reel/Dgde-auBqKL/",
     "https://www.instagram.com/reel/DgbgbtON3c-/",
-    "https://www.instagram.com/p/DgZHkW0ggPz/",
-    "https://www.instagram.com/reel/DgWmxKQhsO2/",
-    "https://www.instagram.com/reel/DgV865gBOjf/",
-    "https://www.instagram.com/reel/DgQp24jB59S/"
+    "https://www.instagram.com/p/DgZHkW0ggPz/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgWmxKQhsO2/",
+    "https://www.instagram.com/reel/DgV865gBOjf/",
+    "https://www.instagram.com/reel/DgQp24jB59S/",
     "https://www.instagram.com/reel/DgQO29oSQ_d/",
     "https://www.instagram.com/reel/DgOxM0mNBcw/",
     "https://www.instagram.com/p/DgOBpXdOKOL/",
     "https://www.instagram.com/p/DgHHD1KlYDW/",
-    "https://www.instagram.com/reel/DgHEZioNa2L/",
-    "https://www.instagram.com/reel/DgEVKswNyc0/",
-    "https://www.instagram.com/p/DgDtJyboMnG/",
-    "https://www.instagram.com/p/DgDnF_rIMS1/"
+    "https://www.instagram.com/reel/DgHEZioNa2L/"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=hGxf1zdAPm4": 567,
@@ -26,10 +26,7 @@ Dreamers.autoContenido("netsu", {
     "https://www.youtube.com/watch?v=zbteM1uksXY": 403,
     "https://www.youtube.com/watch?v=AOO2AetCylQ": 357,
     "https://www.youtube.com/watch?v=EWqkieI9iO0": 81,
-    "https://www.youtube.com/watch?v=ioF0wyJFKRs": 645,
-    "https://www.youtube.com/watch?v=Ax2TDeClglc": 2096,
-    "https://www.youtube.com/watch?v=8njMxuaSZIk": 357,
-    "https://www.youtube.com/watch?v=XvhP84g09qM": 53
+    "https://www.youtube.com/watch?v=ioF0wyJFKRs": 645
   },
   "titulos": {
     "https://www.youtube.com/watch?v=hGxf1zdAPm4": "Lanzamientos mas importantes de Nintendo Switch en 2025. #nintedoswitch #2025 #juegos",
@@ -40,12 +37,30 @@ Dreamers.autoContenido("netsu", {
     "https://www.youtube.com/watch?v=zbteM1uksXY": "¿SABIAS QUE el menú del Gamecube tiene este secreto? #nintendo #gaming #nintendoconsole #g",
     "https://www.youtube.com/watch?v=AOO2AetCylQ": "GameCube Menu Intro. ¿Qué juegos se te recordaste al ver esta nostalgia? #nintendo #gamecu",
     "https://www.youtube.com/watch?v=EWqkieI9iO0": "Nintendo finalmente tendrá un Directo ¡MAÑANA! #nintendo #nintendoswitch #nintendodirect",
-    "https://www.youtube.com/watch?v=ioF0wyJFKRs": "Lanzamientos de VIDEOJUEGOS más RELEVANTES en Mayo 2023. #shorts #gaming #zelda #nintendo",
-    "https://www.youtube.com/watch?v=Ax2TDeClglc": "UNBOXING: Nintendo Switch OLED - The Legend of Zelda: Tears of the Kingdom. #unboxing #zel",
-    "https://www.youtube.com/watch?v=8njMxuaSZIk": "El GOTY 2023 ya tiene dueño y es para Zelda. #nintendo #zeldabreathofthewild #zeldatotk #s",
-    "https://www.youtube.com/watch?v=XvhP84g09qM": "NUEVAS HABILIDADES en Zelda Tears of the Kingdom. #nintendo #nintendoswitch #zelda #zeldat"
+    "https://www.youtube.com/watch?v=ioF0wyJFKRs": "Lanzamientos de VIDEOJUEGOS más RELEVANTES en Mayo 2023. #shorts #gaming #zelda #nintendo"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgiZMX3Bujy/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796410418
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dgd6nIXDehl/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796260166
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgde-auBqKL/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796245677
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgbgbtON3c-/",
@@ -304,27 +319,6 @@ Dreamers.autoContenido("netsu", {
       "titulo": "Lanzamientos de VIDEOJUEGOS más RELEVANTES en Mayo 2023. #shorts #gaming #zelda #nintendo",
       "vistas": 645,
       "fecha": 1683004736
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Ax2TDeClglc",
-      "titulo": "UNBOXING: Nintendo Switch OLED - The Legend of Zelda: Tears of the Kingdom. #unboxing #zel",
-      "vistas": 2096,
-      "fecha": 1682927828
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=8njMxuaSZIk",
-      "titulo": "El GOTY 2023 ya tiene dueño y es para Zelda. #nintendo #zeldabreathofthewild #zeldatotk #s",
-      "vistas": 357,
-      "fecha": 1681532944
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=XvhP84g09qM",
-      "titulo": "NUEVAS HABILIDADES en Zelda Tears of the Kingdom. #nintendo #nintendoswitch #zelda #zeldat",
-      "vistas": 53,
-      "fecha": 1680065682
     }
   ]
 });

@@ -20,16 +20,16 @@ Dreamers.autoContenido("jaden-garcia", {
   "vistas": {
     "https://www.youtube.com/watch?v=IryHia3wK9w": 1236,
     "https://www.youtube.com/watch?v=VMlqsQxQNQU": 1212,
-    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1314,
-    "https://www.youtube.com/watch?v=H4uQDfjepuM": 447,
+    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1315,
+    "https://www.youtube.com/watch?v=H4uQDfjepuM": 448,
     "https://www.youtube.com/watch?v=hO8fiDP-kxk": 426,
     "https://www.youtube.com/watch?v=PjKdf1wHyE0": 728,
     "https://www.youtube.com/watch?v=INjKLWVNL1Y": 3799,
     "https://www.youtube.com/watch?v=ThwzyLjqxfQ": 657,
-    "https://www.youtube.com/watch?v=olF99A5kKVU": 1514,
+    "https://www.youtube.com/watch?v=olF99A5kKVU": 1515,
     "https://www.youtube.com/watch?v=HCYTieoTsuE": 199,
-    "https://www.youtube.com/watch?v=MjhvHoC9BaY": 496,
-    "https://www.youtube.com/watch?v=iDsHd2X5huk": 2507,
+    "https://www.youtube.com/watch?v=MjhvHoC9BaY": 497,
+    "https://www.youtube.com/watch?v=iDsHd2X5huk": 2508,
     "https://www.youtube.com/watch?v=zVjvK6Nx6IM": 135,
     "https://www.youtube.com/watch?v=W-MuUy81_-A": 3714,
     "https://www.youtube.com/watch?v=Prbyn174CBs": 1293
@@ -225,7 +225,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=GfEocWeRYU0",
       "titulo": "que hice mal – JadenGarcia (Official Video) | XXV",
-      "vistas": 1314,
+      "vistas": 1315,
       "fecha": 1770769946
     },
     {
@@ -239,7 +239,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=H4uQDfjepuM",
       "titulo": "Rels B - a new star (2 0 2 6)",
-      "vistas": 447,
+      "vistas": 448,
       "fecha": 1758222017
     },
     {
@@ -281,7 +281,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=olF99A5kKVU",
       "titulo": "Gordo - Olvidarte Feat. Emilia (JadenGarcia Remix) (Afro House Music)",
-      "vistas": 1514,
+      "vistas": 1515,
       "fecha": 1735453019
     },
     {
@@ -295,14 +295,14 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=MjhvHoC9BaY",
       "titulo": "RDJMB, JadenGarcia, DEIIN - Throne",
-      "vistas": 496,
+      "vistas": 497,
       "fecha": 1702335893
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=iDsHd2X5huk",
       "titulo": "JadenGarcia, RDJMB, Delta Mvsic - Lost (Lyric Sub Español)",
-      "vistas": 2507,
+      "vistas": 2508,
       "fecha": 1695967203
     },
     {

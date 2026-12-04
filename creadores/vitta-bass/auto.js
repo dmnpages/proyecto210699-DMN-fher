@@ -50,7 +50,7 @@ Dreamers.autoContenido("vitta-bass", {
     "https://www.youtube.com/watch?v=KxenH6pkdGc": "VITTA - Ando 900 ( oficial video )",
     "https://www.youtube.com/watch?v=nihlfhMA2QI": "VITTA - Modo Cotto",
     "https://www.youtube.com/watch?v=I26XSpb2HI8": "VITTA - LOLLIPOP",
-    "https://www.tiktok.com/@vittamusic/video/254036624928628736": "@vittamusic 140.9k seguidores, 1672 siguiendo, 14.1m me gusta: no te pierdas los geniales "
+    "https://www.tiktok.com/@vittamusic/video/254036624928628736": "@vittamusic 140.9k seguidores, 1671 siguiendo, 14.1m me gusta: no te pierdas los geniales "
   },
   "candidatas": [
     {
@@ -294,7 +294,7 @@ Dreamers.autoContenido("vitta-bass", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@vittamusic/video/254036624928628736",
-      "titulo": "@vittamusic 140.9k seguidores, 1672 siguiendo, 14.1m me gusta: no te pierdas los geniales ",
+      "titulo": "@vittamusic 140.9k seguidores, 1671 siguiendo, 14.1m me gusta: no te pierdas los geniales ",
       "vistas": null,
       "fecha": null
     },
@@ -307,14 +307,14 @@ Dreamers.autoContenido("vitta-bass", {
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=aGqFBEtMi8c",
+      "url": "https://www.youtube.com/watch?v=kcXzelN6EnY",
       "titulo": "",
       "vistas": null,
       "fecha": null
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=kcXzelN6EnY",
+      "url": "https://www.youtube.com/watch?v=aGqFBEtMi8c",
       "titulo": "",
       "vistas": null,
       "fecha": null

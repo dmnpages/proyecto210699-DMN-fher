@@ -18,13 +18,13 @@ Dreamers.autoContenido("pollino", {
     "https://www.tiktok.com/@pollinot/video/7711959369499413781"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=1DJ4GJYlSzc": 72,
-    "https://www.youtube.com/watch?v=VFKIyXwTxRU": 221,
-    "https://www.youtube.com/watch?v=LtJF7nZPYM8": 1204,
-    "https://www.youtube.com/watch?v=JVs9P9Bkod0": 449,
-    "https://www.youtube.com/watch?v=6fK8CdnJ3wg": 309,
+    "https://www.youtube.com/watch?v=1DJ4GJYlSzc": 216,
+    "https://www.youtube.com/watch?v=VFKIyXwTxRU": 238,
+    "https://www.youtube.com/watch?v=LtJF7nZPYM8": 1215,
+    "https://www.youtube.com/watch?v=JVs9P9Bkod0": 458,
+    "https://www.youtube.com/watch?v=6fK8CdnJ3wg": 323,
     "https://www.youtube.com/watch?v=lMrFmWdES9s": 609,
-    "https://www.youtube.com/watch?v=0MrTaNlUa6E": 13636,
+    "https://www.youtube.com/watch?v=0MrTaNlUa6E": 13640,
     "https://www.youtube.com/watch?v=DMSrr3P01Uk": 206,
     "https://www.youtube.com/watch?v=4aoKXNwGrOI": 349,
     "https://www.youtube.com/watch?v=qHdnHBV8Wbg": 502,
@@ -50,35 +50,35 @@ Dreamers.autoContenido("pollino", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1DJ4GJYlSzc",
       "titulo": "Monitor LG UltraGear G5 / 200Hz",
-      "vistas": 72,
+      "vistas": 216,
       "fecha": 1796396418
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=VFKIyXwTxRU",
       "titulo": "Cómo se usa este puerto USB del Nintendo Switch?",
-      "vistas": 221,
+      "vistas": 238,
       "fecha": 1796310003
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=LtJF7nZPYM8",
       "titulo": "Regleta CDP / Cuidado al comprar su regleta multicontacto",
-      "vistas": 1204,
+      "vistas": 1215,
       "fecha": 1796223601
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=JVs9P9Bkod0",
       "titulo": "Cómo cambiar un código de juego Global en Ubisoft Conect?",
-      "vistas": 449,
+      "vistas": 458,
       "fecha": 1796179425
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=6fK8CdnJ3wg",
       "titulo": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX / Parte 5",
-      "vistas": 309,
+      "vistas": 323,
       "fecha": 1796083235
     },
     {
@@ -92,7 +92,7 @@ Dreamers.autoContenido("pollino", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=0MrTaNlUa6E",
       "titulo": "Es cierto que GTA VI se juega mejor en Xbox?  -Vamos a probar",
-      "vistas": 13636,
+      "vistas": 13640,
       "fecha": 1795710021
     },
     {

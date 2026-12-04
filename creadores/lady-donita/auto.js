@@ -1,8 +1,8 @@
 Dreamers.autoContenido("lady-donita", {
   "actualizado": "2026-12-04",
   "elegidos": [
-    "https://www.youtube.com/watch?v=jSk5j7znY6k",
     "https://www.youtube.com/watch?v=xBJpS79yZZw",
+    "https://www.youtube.com/watch?v=jSk5j7znY6k",
     "https://www.instagram.com/p/Dggofx-gKl5/",
     "https://www.instagram.com/reel/DggMgP-B3zr/",
     "https://www.youtube.com/watch?v=KzVji1wR3ew"
@@ -18,13 +18,13 @@ Dreamers.autoContenido("lady-donita", {
     "https://www.instagram.com/reel/Dga-pt6AW13/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=jSk5j7znY6k": 2,
     "https://www.youtube.com/watch?v=xBJpS79yZZw": 1074,
-    "https://www.youtube.com/watch?v=KzVji1wR3ew": 1039,
-    "https://www.youtube.com/watch?v=AephNdU69tI": 28,
-    "https://www.youtube.com/watch?v=Vh4h8KE6xB4": 1487,
-    "https://www.youtube.com/watch?v=AcAoVECFwO8": 269,
-    "https://www.youtube.com/watch?v=_Gy6XvjP-zU": 1439,
+    "https://www.youtube.com/watch?v=jSk5j7znY6k": 3,
+    "https://www.youtube.com/watch?v=KzVji1wR3ew": 1054,
+    "https://www.youtube.com/watch?v=AephNdU69tI": 34,
+    "https://www.youtube.com/watch?v=Vh4h8KE6xB4": 1499,
+    "https://www.youtube.com/watch?v=AcAoVECFwO8": 276,
+    "https://www.youtube.com/watch?v=_Gy6XvjP-zU": 1440,
     "https://www.youtube.com/watch?v=74ZYPp1UfOk": 262,
     "https://www.youtube.com/watch?v=JRxJ2zyNv_Q": 1075,
     "https://www.youtube.com/watch?v=DQ0XoGyOTK4": 1377,
@@ -35,8 +35,8 @@ Dreamers.autoContenido("lady-donita", {
     "https://www.youtube.com/watch?v=yVXsxspWzTE": 1592
   },
   "titulos": {
-    "https://www.youtube.com/watch?v=jSk5j7znY6k": "WoW Relatos pero se me atravesó un farmeito de oro primero",
     "https://www.youtube.com/watch?v=xBJpS79yZZw": "WoW Relatos pero se me atravesó un farmeito de oro primero",
+    "https://www.youtube.com/watch?v=jSk5j7znY6k": "WoW Relatos pero se me atravesó un farmeito de oro primero",
     "https://www.youtube.com/watch?v=KzVji1wR3ew": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS?",
     "https://www.youtube.com/watch?v=AephNdU69tI": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS? | Amparo Umbrío",
     "https://www.youtube.com/watch?v=Vh4h8KE6xB4": "¿Cómo empezar a jugar WOW: RELATOS?",
@@ -54,17 +54,17 @@ Dreamers.autoContenido("lady-donita", {
   "candidatas": [
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=jSk5j7znY6k",
-      "titulo": "WoW Relatos pero se me atravesó un farmeito de oro primero",
-      "vistas": 2,
-      "fecha": 1796354437
-    },
-    {
-      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=xBJpS79yZZw",
       "titulo": "WoW Relatos pero se me atravesó un farmeito de oro primero",
       "vistas": 1074,
-      "fecha": 1796354313
+      "fecha": 1796411817
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=jSk5j7znY6k",
+      "titulo": "WoW Relatos pero se me atravesó un farmeito de oro primero",
+      "vistas": 3,
+      "fecha": 1796354437
     },
     {
       "red": "instagram",
@@ -84,14 +84,14 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=KzVji1wR3ew",
       "titulo": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS?",
-      "vistas": 1039,
+      "vistas": 1054,
       "fecha": 1796336363
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=AephNdU69tI",
       "titulo": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS? | Amparo Umbrío",
-      "vistas": 28,
+      "vistas": 34,
       "fecha": 1796334155
     },
     {
@@ -105,14 +105,14 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Vh4h8KE6xB4",
       "titulo": "¿Cómo empezar a jugar WOW: RELATOS?",
-      "vistas": 1487,
+      "vistas": 1499,
       "fecha": 1796242375
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=AcAoVECFwO8",
       "titulo": "¿Cómo empezar a jugar WOW: RELATOS? | Guía para principiantes",
-      "vistas": 269,
+      "vistas": 276,
       "fecha": 1796240438
     },
     {
@@ -126,7 +126,7 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_Gy6XvjP-zU",
       "titulo": "✨️YA ESTÁ DISPONIBLE :World of Warcraft: Talebound",
-      "vistas": 1439,
+      "vistas": 1440,
       "fecha": 1796177147
     },
     {

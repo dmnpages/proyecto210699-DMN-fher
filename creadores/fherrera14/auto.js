@@ -21,11 +21,11 @@ Dreamers.autoContenido("fherrera14", {
     "https://www.youtube.com/watch?v=sdCMiS-8AQ8": 12,
     "https://www.youtube.com/watch?v=hzMsytXttOw": 1329,
     "https://www.youtube.com/watch?v=WRzPjRaB5Ms": 1908,
-    "https://www.youtube.com/watch?v=SCDY4UMgKm0": 30,
+    "https://www.youtube.com/watch?v=SCDY4UMgKm0": 33,
     "https://www.youtube.com/watch?v=7TvUMYuP7uU": 52,
     "https://www.youtube.com/watch?v=WWJKMAbIEpA": 53,
     "https://www.youtube.com/watch?v=-dFAgxlp-0Y": 1435,
-    "https://www.youtube.com/watch?v=ROUeooRPrVk": 17020,
+    "https://www.youtube.com/watch?v=ROUeooRPrVk": 17022,
     "https://www.youtube.com/watch?v=s9d8RKIIuAA": 2828
   },
   "titulos": {
@@ -86,7 +86,7 @@ Dreamers.autoContenido("fherrera14", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=SCDY4UMgKm0",
       "titulo": "Evento de cocina en Minecraft con creadores de Latinoamérica",
-      "vistas": 30,
+      "vistas": 33,
       "fecha": 1778052391
     },
     {
@@ -114,7 +114,7 @@ Dreamers.autoContenido("fherrera14", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ROUeooRPrVk",
       "titulo": "Ben 10 Opening completo | FanMade",
-      "vistas": 17020,
+      "vistas": 17022,
       "fecha": 1746200841
     },
     {

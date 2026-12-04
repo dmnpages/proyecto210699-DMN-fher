@@ -6,24 +6,51 @@
       return '<ul class="' + clase + '">' + (items || []).map(function (x) { return '<li>' + D.esc(x) + '</li>'; }).join('') + '</ul>';
     }
     var MAX_CARRUSEL = 5;
-    // Hasta 5 publicaciones: primero las fijadas a mano, luego las 5 con más vistas que dejó «Actualizar contenido» (auto.js) y, si faltan, los enlaces escritos en el creador.
-    // Ya no se descarta nada por «no se puede incrustar»: cada tarjeta trae su botón «Ver en…» por si la red no deja mostrarla aquí.
-    function elegirContenido(t, auto) {
+    var formatos = {};   // url -> 'v' (9:16) o 'h' (16:9), ya resuelto antes de pintar
+    // Formato de una publicación: 'v' vertical (9:16), 'h' horizontal (16:9) o null si no es un video (enlace, foto, audio, Spotify...).
+    function formatoDe(u, m) {
+      if (!m || !(m.src || m.video) || m.alto) return null;
+      if (formatos[u]) return formatos[u];
+      return m.vertical ? 'v' : 'h';
+    }
+    // Cola de publicaciones por prioridad: primero las fijadas a mano, luego las que dejó «Actualizar contenido» (auto.js) y, si faltan, los enlaces escritos en el creador.
+    function colaContenido(t, auto) {
       var fijos = (Array.isArray(t.frames) ? t.frames : []).filter(Boolean);
       var cola = ((auto && auto.fijados) || []).concat((auto && auto.elegidos) || [], fijos, (auto && auto.reserva) || []);
       var vistos = {}, sel = [];
       cola.forEach(function (u) {
-        if (sel.length >= MAX_CARRUSEL || vistos[u]) return;
+        if (vistos[u]) return;
         vistos[u] = 1;
-        if (D.detectarMedio(u)) sel.push(u);
+        var m = D.detectarMedio(u);
+        if (m) sel.push({ u: u, m: m });
       });
       return sel;
+    }
+    // Los enlaces de YouTube normales (watch?v=) pueden ser Shorts: se le pregunta a YouTube cuáles son verticales antes de armar el carrusel.
+    function resolverFormatos(t, auto) {
+      var pend = colaContenido(t, auto).filter(function (x) { return x.m.src && !x.m.vertical && x.m.tipo === 'Video' && /^https:\/\/www\.youtube\.com\/embed\//.test(x.m.src); }).slice(0, 16);
+      return Promise.all(pend.map(function (x) {
+        var id = /embed\/([\w-]+)/.exec(x.m.src)[1];
+        return D.formatoYouTube(id).then(function (f) { formatos[x.u] = f; });
+      }));
+    }
+    // El carrusel usa UN solo formato: o todo 9:16 (Shorts, Reels, TikTok) o todo 16:9 (videos, directos, clips). Nunca se mezclan.
+    // Gana el formato que llena más tarjetas (hasta 5); si empatan, el del contenido más prioritario.
+    function elegirContenido(t, auto) {
+      var items = colaContenido(t, auto).map(function (x) { return { u: x.u, f: formatoDe(x.u, x.m) }; });
+      var videos = items.filter(function (x) { return x.f; });
+      if (!videos.length) return { urls: items.slice(0, MAX_CARRUSEL).map(function (x) { return x.u; }), formato: 'v' };
+      var nV = videos.filter(function (x) { return x.f === 'v'; }).length, nH = videos.length - nV;
+      var cV = Math.min(MAX_CARRUSEL, nV), cH = Math.min(MAX_CARRUSEL, nH);
+      var formato = cV === cH ? videos[0].f : (cV > cH ? 'v' : 'h');
+      return { urls: videos.filter(function (x) { return x.f === formato; }).slice(0, MAX_CARRUSEL).map(function (x) { return x.u; }), formato: formato };
     }
     var OJO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5C6.5 5 2.7 9.2 1.5 12c1.2 2.8 5 7 10.5 7s9.3-4.2 10.5-7C21.3 9.2 17.5 5 12 5zm0 11.2a4.2 4.2 0 1 1 0-8.4 4.2 4.2 0 0 1 0 8.4zm0-2.2a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>';
     // Tarjeta de una publicación: red + tipo, vistas (si se conocen), el contenido y un botón para abrirla en su red.
     function tarjeta(u, auto) {
       var m = D.detectarMedio(u);
       if (!m) return '';
+      if (formatos[u] === 'v' && !m.vertical && m.src) { m.vertical = true; m.aspect = '9/16'; if (m.tipo === 'Video') m.tipo = 'Short'; }   // un Short con enlace normal
       var vistas = auto && auto.vistas && +auto.vistas[u], titulo = auto && auto.titulos && auto.titulos[u];
       var incrustado = !!(m.src || m.imagen || m.video || m.audio);
       var red = String(m.plataforma || '').toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -35,11 +62,11 @@
         (incrustado ? '<a class="vc-ver" href="' + D.esc(u) + '" target="_blank" rel="noopener">' + D.esc(D.t('Ver en')) + ' ' + D.esc(m.plataforma) + ' <span aria-hidden="true">&#8599;</span></a>' : '') + '</div>' +
         '</article>';
     }
-    function carrusel(urls, auto) {
+    function carrusel(urls, auto, formato) {
       if (!urls.length) return '';
       var slides = urls.map(function (u) { return '<div class="car-slide" data-url="' + D.esc(u) + '">' + tarjeta(u, auto) + '</div>'; }).join('');
       return '<section class="media-section"><h2>' + D.esc(c.tituloTransmisiones) + '</h2>' +
-        '<div class="car" role="region" aria-roledescription="carrusel" aria-label="' + D.esc(c.tituloTransmisiones) + '">' +
+        '<div class="car" data-formato="' + (formato === 'h' ? 'h' : 'v') + '" role="region" aria-roledescription="carrusel" aria-label="' + D.esc(c.tituloTransmisiones) + '">' +
         '<div class="car-track" tabindex="0">' + slides + '</div>' +
         '<div class="car-ctrl"><button type="button" class="car-btn prev" aria-label="' + D.esc(D.t('Anterior')) + '" disabled>&#8249;</button>' +
         '<div class="car-dots"></div>' +
@@ -168,7 +195,7 @@
       }).join('');
       var dato = (t.dato && t.dato.valor) ? '<div><b>' + D.esc(t.dato.valor) + '</b><span>' + D.esc(t.dato.texto) + '</span></div>' : '';
       var elegidos = elegirContenido(t, auto);
-      var mediosHtml = carrusel(elegidos, auto);
+      var mediosHtml = carrusel(elegidos.urls, auto, elegidos.formato);
       var contacto = D.irA('contacto/');
       el.innerHTML =
         '<section class="tp"><div class="in"><div class="crumb"><a href="' + D.irA('creadores/') + '">' + D.esc(c.migas) + '</a> / ' + D.esc(t.nombre) + '</div>' +
@@ -282,8 +309,12 @@
     var carpetaActual = D.talentoActual();
     Promise.all([D.cargarAuto(carpetaActual), (D.crecimiento && D.crecimiento.series) ? null : D.cargarScript('creadores/crecimiento.js')]).then(function (r) {
       var auto = r[0];
-      pintar(auto);
       var t = D.talentos.filter(function (x) { return x.carpeta === carpetaActual; })[0];
+      // Antes de pintar se averigua qué enlaces de YouTube son verticales, para que el carrusel elija un solo formato.
+      return (t ? resolverFormatos(t, auto).catch(function () {}) : Promise.resolve()).then(function () { alistar(auto, t); });
+    });
+    function alistar(auto, t) {
+      pintar(auto);
       if (!t) return;
       D.contarVisita(t.carpeta);          // suma 1 al contador de visitas (para «Creador Más Visitado»)
       activarCarrusel(el);
@@ -292,6 +323,6 @@
       if (D.esCumple(t)) D.cargarScript('secciones/perfil/cumple.js').then(function () { if (D.efectosCumple) D.efectosCumple(t, el); });
       if (D.tieneAmbiente(t)) D.cargarScript('secciones/perfil/ambiente.js').then(function () { if (D.efectosAmbiente) D.efectosAmbiente(t, el); });
       el.addEventListener('click', function (e) { var b = e.target.closest('[data-contactar]'); if (b) abrirContacto(t, b); });
-    });
+    }
   });
 })();

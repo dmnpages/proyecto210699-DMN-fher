@@ -414,6 +414,25 @@
     });
   };
 
+  // Formato real de un video de YouTube: 'v' (vertical, Short) o 'h' (horizontal). Pregunta a YouTube (oEmbed) y lo recuerda en la sesión.
+  // Si YouTube no responde a tiempo se toma como horizontal (lo normal en un enlace watch?v=). Lo usa el carrusel para no mezclar formatos.
+  D.formatoYouTube = function (id) {
+    var clave = 'dmn-yt-' + id, previo = null;
+    try { previo = sessionStorage.getItem(clave); } catch (_) {}
+    if (previo) return Promise.resolve(previo === 'v' ? 'v' : 'h');
+    if (!window.fetch) return Promise.resolve('h');
+    return new Promise(function (ok) {
+      var listo = false, reloj = setTimeout(function () { if (!listo) { listo = true; ok('h'); } }, 3000);
+      fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + id))
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+        .then(function (j) {
+          var v = +j.height > +j.width;
+          try { sessionStorage.setItem(clave, v ? 'v' : 'h'); } catch (_) {}
+          if (!listo) { listo = true; clearTimeout(reloj); ok(v ? 'v' : 'h'); }
+        }).catch(function () { if (!listo) { listo = true; clearTimeout(reloj); ok('h'); } });
+    });
+  };
+
   // Solo el contenido encajado (iframe, imagen, video, audio o botón), sin etiqueta ni marco.
   D.cuerpoMedio = function (m) {
     var cuerpo;

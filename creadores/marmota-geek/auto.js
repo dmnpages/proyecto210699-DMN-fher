@@ -1,21 +1,21 @@
 Dreamers.autoContenido("marmota-geek", {
   "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.instagram.com/reel/DgeSwtVxID0/",
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk",
     "https://www.instagram.com/reel/DgQh7KBharC/",
     "https://www.youtube.com/watch?v=pg2DqVmnRbE",
-    "https://www.tiktok.com/@marmotageek/video/7711752474008309013",
-    "https://www.instagram.com/reel/DgINqJhRVl3/"
+    "https://www.tiktok.com/@marmotageek/video/7711752474008309013"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgINqJhRVl3/",
     "https://www.instagram.com/reel/DgGfs26BzBg/",
     "https://www.tiktok.com/@marmotageek/video/7708250370631306497",
     "https://www.instagram.com/reel/Dfv6hjeKn9Y/",
     "https://www.youtube.com/watch?v=zqC6HuSzaww",
     "https://www.tiktok.com/@marmotageek/video/7691673900631067956",
     "https://www.instagram.com/reel/Dd85KvCqQ8D/",
-    "https://www.instagram.com/reel/Dd4xeXZKWR-/",
-    "https://www.tiktok.com/@marmotageek/video/7691079054694305045"
+    "https://www.instagram.com/reel/Dd4xeXZKWR-/"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk": 1183,
@@ -40,6 +40,13 @@ Dreamers.autoContenido("marmota-geek", {
     "https://www.youtube.com/watch?v=AaXds8_7c9o": "¿Podrá ADIVINAR el Pokémon de la carta? 🃏"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgeSwtVxID0/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796272828
+    },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=T3zE3UZ7nvk",
@@ -312,13 +319,6 @@ Dreamers.autoContenido("marmota-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1772667014
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DVeyEI0iqkG/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1772666920
     }
   ]
 });

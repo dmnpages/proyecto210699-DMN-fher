@@ -21,9 +21,9 @@ Dreamers.autoContenido("jefrollex", {
     "https://x.com/Jefrollexx/status/2125778211124478346": 9,
     "https://www.youtube.com/watch?v=xJeCniQq4qg": 265,
     "https://www.youtube.com/watch?v=leNYJHWCZkk": 564,
-    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1078,
+    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1083,
     "https://x.com/Jefrollexx/status/2121293113754800367": 104,
-    "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7248,
+    "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7256,
     "https://www.youtube.com/watch?v=7qOM-mm7mXU": 1727,
     "https://x.com/Jefrollexx/status/2113087693647163489": 23,
     "https://x.com/Jefrollexx/status/2113085547329491418": 19,
@@ -142,7 +142,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=X6vEDFYMgmc",
       "titulo": "¿Cómo ELIMINAR el RUIDO de FONDO de tu micrófono en OBS y TIKTOK LIVE STUDIO? #obs #tiktok",
-      "vistas": 1078,
+      "vistas": 1083,
       "fecha": 1794712640
     },
     {
@@ -177,7 +177,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=WlSL3yswZJQ",
       "titulo": "Naruto es mi infancia y mi todo 🍥 siempre será mi anime favorito 🍥🧡#naruto #narutoshadowri",
-      "vistas": 7248,
+      "vistas": 7256,
       "fecha": 1793482951
     },
     {

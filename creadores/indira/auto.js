@@ -1,24 +1,24 @@
 Dreamers.autoContenido("indira", {
   "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.instagram.com/reel/Dgia9pKRCyw/",
     "https://www.instagram.com/reel/DggKyypxV9W/",
     "https://www.youtube.com/watch?v=CM3zqJjjh7I",
     "https://www.instagram.com/reel/DgdzYcBRaeD/",
-    "https://www.instagram.com/reel/DgdVitrxRYC/",
-    "https://www.instagram.com/p/DgcLkqoB0WJ/"
+    "https://www.instagram.com/reel/DgdVitrxRYC/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DgcLkqoB0WJ/",
     "https://www.instagram.com/p/DgbxWx1jQOR/",
     "https://www.instagram.com/reel/Dgat4omygx-/",
     "https://www.youtube.com/watch?v=wT3watiM2Uo",
     "https://www.instagram.com/reel/DgTEl9mxh3_/",
     "https://www.instagram.com/reel/DgIuNbyRq2V/",
     "https://www.instagram.com/reel/DgGm73rs3rF/",
-    "https://www.youtube.com/watch?v=EJcj2ohZepA",
-    "https://www.tiktok.com/@indirapellas/video/7711434472738098484"
+    "https://www.youtube.com/watch?v=EJcj2ohZepA"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=CM3zqJjjh7I": 2244,
+    "https://www.youtube.com/watch?v=CM3zqJjjh7I": 2781,
     "https://www.youtube.com/watch?v=wT3watiM2Uo": 1937,
     "https://www.youtube.com/watch?v=EJcj2ohZepA": 1229,
     "https://www.youtube.com/watch?v=Sym7Sy1VU00": 1180,
@@ -34,6 +34,13 @@ Dreamers.autoContenido("indira", {
   "candidatas": [
     {
       "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgia9pKRCyw/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796411346
+    },
+    {
+      "red": "instagram",
       "url": "https://www.instagram.com/reel/DggKyypxV9W/",
       "titulo": "",
       "vistas": null,
@@ -43,7 +50,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=CM3zqJjjh7I",
       "titulo": "JAJAJA #blackclover #blackcloveredit #otaku #friki #anime #hinata #crunchyroll",
-      "vistas": 2244,
+      "vistas": 2781,
       "fecha": 1796309469
     },
     {
@@ -304,13 +311,6 @@ Dreamers.autoContenido("indira", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794746693
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfsjycTxe4f/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794604033
     }
   ]
 });
