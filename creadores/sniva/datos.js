@@ -20,7 +20,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@sniva2509/",
-      "seguidores": "321"
+      "seguidores": "322"
     },
     {
       "plataforma": "Facebook",
@@ -53,7 +53,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "22K",
+    "valor": "22.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

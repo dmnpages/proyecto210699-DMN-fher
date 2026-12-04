@@ -43,7 +43,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "17.5K",
+    "valor": "19.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -148,7 +148,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "274.6K",
+    "valor": "274.8K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],
@@ -208,7 +208,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "154.7K",
+    "valor": "154.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -460,7 +460,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "140.5K",
+    "valor": "140.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -565,7 +565,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "747.5K",
+    "valor": "748K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -667,7 +667,7 @@ Dreamers.talento({
     "Cosméticos"
   ],
   "dato": {
-    "valor": "438.4K",
+    "valor": "438.5K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -718,7 +718,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "602.3K",
+    "valor": "603.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -939,7 +939,7 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@samy.fresita/",
       "clave": true,
-      "seguidores": "566"
+      "seguidores": "567"
     }
   ],
   "formatos": [
@@ -1217,7 +1217,7 @@ Dreamers.talento({
     "Musicales"
   ],
   "dato": {
-    "valor": "362.2K",
+    "valor": "362.4K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],
@@ -1321,7 +1321,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "353.3K",
+    "valor": "353.5K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1349,7 +1349,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@sniva2509/",
-      "seguidores": "321"
+      "seguidores": "322"
     },
     {
       "plataforma": "Facebook",
@@ -1382,7 +1382,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "22K",
+    "valor": "22.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1854,7 +1854,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "962.6K",
+    "valor": "962.7K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -1957,7 +1957,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "105.2K",
+    "valor": "105.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -2167,7 +2167,8 @@ Dreamers.talento({
     }
   ],
   "formatos": [
-    "Videos cortos"
+    "Videos cortos",
+    "Streams"
   ],
   "ideal": [
     "Gaming"
@@ -2218,7 +2219,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "785K",
+    "valor": "785.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -2370,7 +2371,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "75.4K",
+    "valor": "75.5K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -2474,7 +2475,7 @@ Dreamers.talento({
   "nombre": "Ashlys21",
   "ciudad": "Managua",
   "correo": "araicaashlys@gmail.com",
-  "seguidores": "256",
+  "seguidores": "257",
   "descripcion": "Diseñadora gráfica y productora audiovisual que combina estética y narrativa para crear piezas de impacto, explorando además el cosplay y la caracterización para contar historias.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -2494,7 +2495,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@ashlys21",
-      "seguidores": "161",
+      "seguidores": "162",
       "clave": true
     }
   ],
@@ -2578,7 +2579,7 @@ Dreamers.talento({
     "Tecnología"
   ],
   "dato": {
-    "valor": "911K",
+    "valor": "911.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -3161,7 +3162,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@fherrera_14",
-      "seguidores": "359"
+      "seguidores": "360"
     },
     {
       "plataforma": "Twitch",
@@ -3191,7 +3192,7 @@ Dreamers.talento({
     }
   ],
   "dato": {
-    "valor": "4.5K",
+    "valor": "4.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
