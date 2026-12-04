@@ -1,3 +1,100 @@
+Dreamers._actual="mia-cano";
+Dreamers.talento({
+  "nombre": "Mia Cano",
+  "ciudad": "Chinandega",
+  "correo": "mariaguadalupemontenegrocano@gmail.com",
+  "seguidores": "4K",
+  "descripcion": "",
+  "foto": "foto-admin.webp",
+  "seo": "",
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
+  "genero": "M",
+  "categorias": [
+    "Cosplayer"
+  ],
+  "redes": [
+    {
+      "plataforma": "Tiktok",
+      "enlace": "https://www.tiktok.com/@miacano0",
+      "seguidores": "2.5K",
+      "clave": true
+    },
+    {
+      "plataforma": "Instagram",
+      "enlace": "https://www.instagram.com/miacano202005",
+      "seguidores": "509"
+    },
+    {
+      "plataforma": "Facebook",
+      "enlace": "https://www.facebook.com/rini.cano",
+      "seguidores": "1K"
+    }
+  ],
+  "formatos": [
+    "Videos cortos",
+    "Cosplay"
+  ],
+  "ideal": [
+    "Anime y cultura pop",
+    "Eventos"
+  ],
+  "dato": {
+    "valor": "17.5K",
+    "texto": "Likes totales en TikTok"
+  },
+  "frames": []
+});
+Dreamers._actual="yan";
+Dreamers.talento({
+  "nombre": "Yanfluu",
+  "ciudad": "Chinandega",
+  "seguidores": "40.1K",
+  "descripcion": "",
+  "foto": "foto-admin.webp",
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
+  "genero": "H",
+  "categorias": [
+    "Streamer"
+  ],
+  "redes": [
+    {
+      "plataforma": "Instagram",
+      "enlace": "https://www.instagram.com/yanfluu/",
+      "seguidores": "1.3K"
+    },
+    {
+      "plataforma": "Tiktok",
+      "enlace": "https://www.tiktok.com/@yanfluu/",
+      "clave": true,
+      "seguidores": "38.7K"
+    },
+    {
+      "plataforma": "Twitch",
+      "enlace": "https://www.twitch.tv/yanfluu",
+      "seguidores": "76"
+    }
+  ],
+  "formatos": [
+    "Streams",
+    "Gameplays",
+    "Videos cortos"
+  ],
+  "ideal": [
+    "Gaming",
+    "Eventos"
+  ],
+  "dato": {
+    "valor": "2.2M",
+    "texto": "Likes totales en TikTok"
+  },
+  "frames": [],
+  "seo": {
+    "posicion": "64.5% 50.0%",
+    "zoom": 1
+  }
+});
 Dreamers._actual="indira";
 Dreamers.talento({
   "nombre": "Indira Pellas",
@@ -57,55 +154,61 @@ Dreamers.talento({
     "zoom": 1.18
   }
 });
-Dreamers._actual="yan";
+Dreamers._actual="kimera";
 Dreamers.talento({
-  "nombre": "Yanfluu",
-  "ciudad": "Chinandega",
-  "seguidores": "40.1K",
-  "descripcion": "",
+  "nombre": "KimeraSM",
+  "ciudad": "Managua",
+  "correo": "kimerasm.business@gmail.com",
+  "seguidores": "8.2K",
+  "descripcion": "Creador de contenido enfocado en el mundo del gaming y la tecnología.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "H",
   "categorias": [
-    "Streamer"
+    "Streamer",
+    "Tecnología"
   ],
   "redes": [
     {
       "plataforma": "Instagram",
-      "enlace": "https://www.instagram.com/yanfluu/",
-      "seguidores": "1.3K"
+      "enlace": "https://www.instagram.com/kimera_sm/",
+      "seguidores": "356"
     },
     {
       "plataforma": "Tiktok",
-      "enlace": "https://www.tiktok.com/@yanfluu/",
+      "enlace": "https://www.tiktok.com/@kimerasm/",
       "clave": true,
-      "seguidores": "38.7K"
+      "seguidores": "7K"
+    },
+    {
+      "plataforma": "Youtube",
+      "enlace": "https://www.youtube.com/@kimerasm/",
+      "seguidores": "586"
     },
     {
       "plataforma": "Twitch",
-      "enlace": "https://www.twitch.tv/yanfluu",
-      "seguidores": "76"
+      "enlace": "https://www.twitch.tv/kimerasm",
+      "seguidores": "301"
     }
   ],
   "formatos": [
     "Streams",
-    "Gameplays",
+    "Tecnología",
+    "Review",
+    "Geek News",
     "Videos cortos"
   ],
   "ideal": [
+    "Tecnología",
     "Gaming",
     "Eventos"
   ],
   "dato": {
-    "valor": "2.2M",
+    "valor": "154.7K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": [],
-  "seo": {
-    "posicion": "64.5% 50.0%",
-    "zoom": 1
-  }
+  "frames": []
 });
 Dreamers._actual="lachelugaming";
 Dreamers.talento({
@@ -164,58 +267,44 @@ Dreamers.talento({
   },
   "frames": []
 });
-Dreamers._actual="kimera";
+Dreamers._actual="sirmitu";
 Dreamers.talento({
-  "nombre": "KimeraSM",
-  "ciudad": "Managua",
-  "correo": "kimerasm.business@gmail.com",
-  "seguidores": "8.2K",
-  "descripcion": "Creador de contenido enfocado en el mundo del gaming y la tecnología.",
+  "nombre": "SirMitu",
+  "ciudad": "Estelí",
+  "seguidores": "38.7K",
+  "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "H",
   "categorias": [
-    "Streamer",
-    "Tecnología"
+    "Streamer"
   ],
   "redes": [
     {
       "plataforma": "Instagram",
-      "enlace": "https://www.instagram.com/kimera_sm/",
-      "seguidores": "356"
+      "enlace": "https://www.instagram.com/sr.mitu/",
+      "seguidores": "209"
     },
     {
       "plataforma": "Tiktok",
-      "enlace": "https://www.tiktok.com/@kimerasm/",
+      "enlace": "https://www.tiktok.com/@sir.mitu/",
       "clave": true,
-      "seguidores": "7K"
-    },
-    {
-      "plataforma": "Youtube",
-      "enlace": "https://www.youtube.com/@kimerasm/",
-      "seguidores": "586"
-    },
-    {
-      "plataforma": "Twitch",
-      "enlace": "https://www.twitch.tv/kimerasm",
-      "seguidores": "301"
+      "seguidores": "38.5K"
     }
   ],
   "formatos": [
     "Streams",
-    "Tecnología",
-    "Review",
-    "Geek News",
+    "LifeStyle",
+    "Gameplays",
     "Videos cortos"
   ],
   "ideal": [
-    "Tecnología",
     "Gaming",
     "Eventos"
   ],
   "dato": {
-    "valor": "154.7K",
+    "valor": "1.2M",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -264,44 +353,52 @@ Dreamers.talento({
   },
   "frames": []
 });
-Dreamers._actual="sirmitu";
+Dreamers._actual="thepeggo";
 Dreamers.talento({
-  "nombre": "SirMitu",
-  "ciudad": "Estelí",
-  "seguidores": "38.7K",
+  "nombre": "Thepeggo",
+  "ciudad": "",
+  "seguidores": "45.6K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "H",
   "categorias": [
-    "Streamer"
+    "Streamer",
+    "LifeStyle",
+    "Comedia"
   ],
   "redes": [
     {
       "plataforma": "Instagram",
-      "enlace": "https://www.instagram.com/sr.mitu/",
-      "seguidores": "209"
+      "enlace": "https://www.instagram.com/bryangc1313y/",
+      "seguidores": "3.1K"
     },
     {
       "plataforma": "Tiktok",
-      "enlace": "https://www.tiktok.com/@sir.mitu/",
+      "enlace": "https://www.tiktok.com/@thepeggonic/",
       "clave": true,
-      "seguidores": "38.5K"
+      "seguidores": "42.5K"
+    },
+    {
+      "plataforma": "Facebook",
+      "enlace": "https://www.facebook.com/profile.php?id=61592772106424",
+      "seguidores": "9"
     }
   ],
   "formatos": [
     "Streams",
-    "LifeStyle",
-    "Gameplays",
-    "Videos cortos"
+    "Comedia",
+    "Videos cortos",
+    "Lifestyle"
   ],
   "ideal": [
+    "Eventos",
     "Gaming",
-    "Eventos"
+    "Entretenimiento"
   ],
   "dato": {
-    "valor": "1.2M",
+    "valor": "3.5M",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -365,11 +462,11 @@ Dreamers.talento({
   },
   "frames": []
 });
-Dreamers._actual="thepeggo";
+Dreamers._actual="bryam-contreras";
 Dreamers.talento({
-  "nombre": "Thepeggo",
-  "ciudad": "",
-  "seguidores": "45.6K",
+  "nombre": "Bryam Contreras",
+  "ciudad": "Costa Caribe Sur",
+  "seguidores": "4.1K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -377,40 +474,40 @@ Dreamers.talento({
   "genero": "H",
   "categorias": [
     "Streamer",
-    "LifeStyle",
-    "Comedia"
+    "Músico"
   ],
   "redes": [
     {
       "plataforma": "Instagram",
-      "enlace": "https://www.instagram.com/bryangc1313y/",
-      "seguidores": "3.1K"
+      "enlace": "https://www.instagram.com/soybryam06c/",
+      "seguidores": "556"
     },
     {
       "plataforma": "Tiktok",
-      "enlace": "https://www.tiktok.com/@thepeggonic/",
+      "enlace": "https://www.tiktok.com/@soybryam06c/",
       "clave": true,
-      "seguidores": "42.5K"
+      "seguidores": "3.2K"
     },
     {
-      "plataforma": "Facebook",
-      "enlace": "https://www.facebook.com/profile.php?id=61592772106424",
-      "seguidores": "9"
+      "plataforma": "Kick",
+      "enlace": "https://kick.com/soybryam06c/",
+      "seguidores": "316"
     }
   ],
   "formatos": [
     "Streams",
-    "Comedia",
-    "Videos cortos",
-    "Lifestyle"
+    "Música",
+    "Gameplays",
+    "Videos cortos"
   ],
   "ideal": [
-    "Eventos",
     "Gaming",
-    "Entretenimiento"
+    "Eventos",
+    "Desarrollo",
+    "Musicales"
   ],
   "dato": {
-    "valor": "3.5M",
+    "valor": "50.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -466,103 +563,6 @@ Dreamers.talento({
   ],
   "dato": {
     "valor": "747.5K",
-    "texto": "Likes totales en TikTok"
-  },
-  "frames": []
-});
-Dreamers._actual="bryam-contreras";
-Dreamers.talento({
-  "nombre": "Bryam Contreras",
-  "ciudad": "Costa Caribe Sur",
-  "seguidores": "4.1K",
-  "descripcion": "",
-  "foto": "foto-admin.webp",
-  "posicionFoto": "50% 50%",
-  "fotoZoom": 1,
-  "genero": "H",
-  "categorias": [
-    "Streamer",
-    "Músico"
-  ],
-  "redes": [
-    {
-      "plataforma": "Instagram",
-      "enlace": "https://www.instagram.com/soybryam06c/",
-      "seguidores": "556"
-    },
-    {
-      "plataforma": "Tiktok",
-      "enlace": "https://www.tiktok.com/@soybryam06c/",
-      "clave": true,
-      "seguidores": "3.2K"
-    },
-    {
-      "plataforma": "Kick",
-      "enlace": "https://kick.com/soybryam06c/",
-      "seguidores": "316"
-    }
-  ],
-  "formatos": [
-    "Streams",
-    "Música",
-    "Gameplays",
-    "Videos cortos"
-  ],
-  "ideal": [
-    "Gaming",
-    "Eventos",
-    "Desarrollo",
-    "Musicales"
-  ],
-  "dato": {
-    "valor": "50.9K",
-    "texto": "Likes totales en TikTok"
-  },
-  "frames": []
-});
-Dreamers._actual="mia-cano";
-Dreamers.talento({
-  "nombre": "Mia Cano",
-  "ciudad": "Chinandega",
-  "correo": "mariaguadalupemontenegrocano@gmail.com",
-  "seguidores": "4K",
-  "descripcion": "",
-  "foto": "foto-admin.webp",
-  "seo": "",
-  "posicionFoto": "50% 50%",
-  "fotoZoom": 1,
-  "genero": "M",
-  "categorias": [
-    "Cosplayer"
-  ],
-  "redes": [
-    {
-      "plataforma": "Tiktok",
-      "enlace": "https://www.tiktok.com/@miacano0",
-      "seguidores": "2.5K",
-      "clave": true
-    },
-    {
-      "plataforma": "Instagram",
-      "enlace": "https://www.instagram.com/miacano202005",
-      "seguidores": "509"
-    },
-    {
-      "plataforma": "Facebook",
-      "enlace": "https://www.facebook.com/rini.cano",
-      "seguidores": "1K"
-    }
-  ],
-  "formatos": [
-    "Videos cortos",
-    "Cosplay"
-  ],
-  "ideal": [
-    "Anime y cultura pop",
-    "Eventos"
-  ],
-  "dato": {
-    "valor": "17.5K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
@@ -964,9 +964,14 @@ Dreamers.talento({
   "seguidores": "2.7K",
   "descripcion": "Creador de contenido enfocado en el mundo gaming, Minecraft y los directos. También comparte contenido relacionado con medicina y salud, combinando su pasión por crear con su formación en Enfermería. Se caracteriza por su creatividad y entusiasmo por seguir creciendo.",
   "foto": "foto-admin.webp",
+  "seo": {
+    "posicion": "100.0% 50.0%",
+    "zoom": 1
+  },
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "H",
+  "nacimiento": "11-12",
   "categorias": [
     "Streamer"
   ],
@@ -979,8 +984,8 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@dragonxlr",
-      "clave": true,
-      "seguidores": "2K"
+      "seguidores": "2K",
+      "clave": true
     },
     {
       "plataforma": "Facebook",
@@ -1006,7 +1011,8 @@ Dreamers.talento({
   "formatos": [
     "Videos Cortos",
     "Gameplays",
-    "Streams"
+    "Streams",
+    "Educación"
   ],
   "ideal": [
     "Eventos",
@@ -1016,11 +1022,7 @@ Dreamers.talento({
     "valor": "40.8K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": [],
-  "seo": {
-    "posicion": "100.0% 50.0%",
-    "zoom": 1
-  }
+  "frames": []
 });
 Dreamers._actual="nini";
 Dreamers.talento({
@@ -3128,6 +3130,10 @@ Dreamers.talento({
   "descripcion": "Creador de contenido autodidacta y multifacético cuyo motor principal es la iniciativa práctica. Se define por su capacidad de construir soluciones desde cero, impulsado por el propósito genuino de aportar estructura, dar visibilidad y fortalecer el crecimiento de la comunidad de creadores de su entorno.",
   "foto": "foto-admin.webp",
   "fundador": true,
+  "seo": {
+    "posicion": "57.0% 48.7%",
+    "zoom": 1.32
+  },
   "posicionFoto": "50.66667556762695% 48.66667175292969%",
   "fotoZoom": 1.3200000000000003,
   "genero": "H",
@@ -3146,7 +3152,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/fherrera_14",
-      "seguidores": "471",
+      "seguidores": "472",
       "clave": true
     },
     {
@@ -3185,9 +3191,5 @@ Dreamers.talento({
     "valor": "4.5K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": [],
-  "seo": {
-    "posicion": "57.0% 48.7%",
-    "zoom": 1.32
-  }
+  "frames": []
 });

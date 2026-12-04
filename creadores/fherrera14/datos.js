@@ -6,6 +6,10 @@ Dreamers.talento({
   "descripcion": "Creador de contenido autodidacta y multifacético cuyo motor principal es la iniciativa práctica. Se define por su capacidad de construir soluciones desde cero, impulsado por el propósito genuino de aportar estructura, dar visibilidad y fortalecer el crecimiento de la comunidad de creadores de su entorno.",
   "foto": "foto-admin.webp",
   "fundador": true,
+  "seo": {
+    "posicion": "57.0% 48.7%",
+    "zoom": 1.32
+  },
   "posicionFoto": "50.66667556762695% 48.66667175292969%",
   "fotoZoom": 1.3200000000000003,
   "genero": "H",
@@ -24,7 +28,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/fherrera_14",
-      "seguidores": "471",
+      "seguidores": "472",
       "clave": true
     },
     {
@@ -63,9 +67,5 @@ Dreamers.talento({
     "valor": "4.5K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": [],
-  "seo": {
-    "posicion": "57.0% 48.7%",
-    "zoom": 1.32
-  }
+  "frames": []
 });
