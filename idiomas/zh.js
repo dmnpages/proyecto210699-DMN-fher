@@ -282,6 +282,7 @@ Dreamers.i18n.zh = {
  "Podcaster": "播客",
  "Productor": "制作人",
  "Propuesta de colaboración para {nombre}": "{nombre} 的合作提案",
+ "Publicidad": "广告",
  "Página no encontrada": "页面未找到",
  "Quiero formar parte": "我想加入",
  "Quitar": "消除",

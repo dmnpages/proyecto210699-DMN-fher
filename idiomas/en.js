@@ -281,6 +281,7 @@ Dreamers.i18n.en = {
  "Podcaster": "Podcaster",
  "Productor": "Producer",
  "Propuesta de colaboración para {nombre}": "Collaboration proposal for {nombre}",
+ "Publicidad": "Advertisement",
  "Página no encontrada": "Page not found",
  "Quiero formar parte": "I want to join",
  "Quitar": "Remove",

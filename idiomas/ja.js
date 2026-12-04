@@ -281,6 +281,7 @@ Dreamers.i18n.ja = {
  "Podcaster": "ポッドキャスター",
  "Productor": "プロデューサー",
  "Propuesta de colaboración para {nombre}": "{nombre} のコラボレーション提案",
+ "Publicidad": "広告",
  "Página no encontrada": "ページが見つかりません",
  "Quiero formar parte": "参加したい",
  "Quitar": "取り除く",

@@ -15,6 +15,7 @@
     D.bloquesExtra();
     D.limpiarBarra();
     D.cargarScript('assets/js/temporada.js');
+    D.cargarScript('assets/js/anuncios.js');   // anuncios de AdSense donde indique el panel (admin → Anuncios)
   }
   Promise.all([D.cargarTalentos(), D.cargarScript('secciones/textos/contenido.js'), D.cargarFormulario()])
     .then(function () {

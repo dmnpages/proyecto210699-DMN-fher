@@ -281,6 +281,7 @@ Dreamers.i18n.ko = {
  "Podcaster": "팟캐스터",
  "Productor": "프로듀서",
  "Propuesta de colaboración para {nombre}": "{nombre}에 대한 협업 제안",
+ "Publicidad": "광고",
  "Página no encontrada": "페이지를 찾을 수 없습니다",
  "Quiero formar parte": "참여하고 싶어요",
  "Quitar": "제거하다",
