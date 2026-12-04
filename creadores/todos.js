@@ -9,6 +9,9 @@ Dreamers.talento({
   "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
+  "fotoPerfil": "foto-perfil.webp",
+  "posicionFotoPerfil": "56.390624999999986% 44.000000000000014%",
+  "fotoPerfilZoom": 1.1199999999999997,
   "genero": "M",
   "categorias": [
     "Cosplayer"
