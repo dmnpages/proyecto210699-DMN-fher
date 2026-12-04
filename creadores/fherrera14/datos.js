@@ -9,7 +9,6 @@ Dreamers.talento({
   "posicionFoto": "50.66667556762695% 48.66667175292969%",
   "fotoZoom": 1.3200000000000003,
   "genero": "H",
-  "lugar": 57,
   "nacimiento": "06-21",
   "categorias": [
     "Streamer",

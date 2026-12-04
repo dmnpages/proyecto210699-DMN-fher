@@ -55,12 +55,12 @@ Dreamers.listaTalentos = [
   "oleslie",
   "la-cabra-geek",
   "nuevo-creador",
-  "fherrera14",
-  "ladelapar",
   "chriswolf",
   "chinoshi",
   "el-profe",
   "akrotarly",
   "jefrollex",
-  "dani"
+  "dani",
+  "fherrera14",
+  "ladelapar"
 ];
