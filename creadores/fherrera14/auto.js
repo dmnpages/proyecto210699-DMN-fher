@@ -1,5 +1,5 @@
 Dreamers.autoContenido("fherrera14", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "elegidos": [
     "https://www.youtube.com/watch?v=sdCMiS-8AQ8",
     "https://www.instagram.com/reel/Da8zJGWSQL3/",
@@ -25,7 +25,7 @@ Dreamers.autoContenido("fherrera14", {
     "https://www.youtube.com/watch?v=7TvUMYuP7uU": 52,
     "https://www.youtube.com/watch?v=WWJKMAbIEpA": 53,
     "https://www.youtube.com/watch?v=-dFAgxlp-0Y": 1435,
-    "https://www.youtube.com/watch?v=ROUeooRPrVk": 17013,
+    "https://www.youtube.com/watch?v=ROUeooRPrVk": 17018,
     "https://www.youtube.com/watch?v=s9d8RKIIuAA": 2828
   },
   "titulos": {
@@ -114,7 +114,7 @@ Dreamers.autoContenido("fherrera14", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ROUeooRPrVk",
       "titulo": "Ben 10 Opening completo | FanMade",
-      "vistas": 17013,
+      "vistas": 17018,
       "fecha": 1746200841
     },
     {
