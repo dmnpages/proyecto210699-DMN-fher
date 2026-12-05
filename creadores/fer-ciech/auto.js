@@ -1,28 +1,34 @@
 Dreamers.autoContenido("fer-ciech", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.instagram.com/reel/DgdIb9NhK7i/",
     "https://www.instagram.com/reel/DgbJG1jMDOp/",
     "https://www.instagram.com/reel/DgJixdNBOdZ/",
     "https://www.instagram.com/p/DgIoTvGoNJh/",
-    "https://www.instagram.com/reel/Df5KzAHuBNK/",
-    "https://www.instagram.com/reel/Df3Wsi0MIuT/"
+    "https://www.instagram.com/reel/Df5KzAHuBNK/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Df3Wsi0MIuT/",
     "https://www.instagram.com/p/Df2gfmCIFUg/",
     "https://www.instagram.com/reel/Df0L0RDCtb4/",
     "https://www.instagram.com/reel/DfvaN2Ri1pg/",
     "https://www.instagram.com/p/Dffa_XzoEYj/",
     "https://www.instagram.com/reel/DfDVqJTi2PK/",
     "https://www.instagram.com/reel/De24p6SuwEn/",
-    "https://www.instagram.com/reel/Des0TIBObiC/",
-    "https://www.instagram.com/p/DekN8yLIOt4/"
+    "https://www.instagram.com/reel/Des0TIBObiC/"
   ],
   "vistas": {
-    "https://www.facebook.com/reel/3840444649472885/": 2,
     "https://www.facebook.com/ferciechcosplay/posts/pfbid0UN3Upfc2DTkRTQLUTnjdtcF1XxnRrfUWB3E4b1jBae8GTMreZqrjCTek8q6TSrrtl": 5,
     "https://www.facebook.com/ferciechcosplay/posts/pfbid0SUHbfkTRN7irGWU8hQpDiQwda9e8sw6XWH4vpug6FMbh3YeqUQfvjsBwJvjqQqizl": 5
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgdIb9NhK7i/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796233860
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgbJG1jMDOp/",
@@ -188,7 +194,7 @@ Dreamers.autoContenido("fer-ciech", {
       "red": "facebook",
       "url": "https://www.facebook.com/reel/3840444649472885/",
       "titulo": "",
-      "vistas": 2,
+      "vistas": null,
       "fecha": null
     },
     {

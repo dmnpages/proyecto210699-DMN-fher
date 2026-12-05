@@ -1,21 +1,21 @@
 Dreamers.autoContenido("flamera", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
     "https://www.tiktok.com/@_flamera_/video/7682579946350316820",
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401",
-    "https://www.instagram.com/reel/DgblRkQJqY3/",
-    "https://www.instagram.com/reel/DgY-UWlJEZb/"
+    "https://www.instagram.com/reel/DggnQ-4tev_/",
+    "https://www.instagram.com/p/DggJ-IwMf_n/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgeH3attWC9/",
+    "https://www.youtube.com/watch?v=TI1jBZ_SPNA",
+    "https://www.instagram.com/reel/DgeBlACt91d/",
+    "https://www.instagram.com/reel/DgblRkQJqY3/",
+    "https://www.instagram.com/reel/DgY-UWlJEZb/",
     "https://www.instagram.com/reel/DgWZ_ZNp8pF/",
     "https://www.instagram.com/reel/DgVh4kRpdUx/",
-    "https://www.instagram.com/reel/DgTo7aOJMJ2/",
-    "https://www.instagram.com/reel/DgROK1sJGHl/",
-    "https://www.instagram.com/reel/DgQspOOp5ne/",
-    "https://www.instagram.com/reel/DgOas8EJXmd/",
-    "https://www.youtube.com/watch?v=as9H2wO0Mog",
-    "https://www.instagram.com/reel/DgLMbvupIo4/"
+    "https://www.instagram.com/reel/DgTo7aOJMJ2/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
@@ -23,22 +23,20 @@ Dreamers.autoContenido("flamera", {
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=as9H2wO0Mog": 1222,
-    "https://www.youtube.com/watch?v=QDUHyiPKqqQ": 1093,
-    "https://www.youtube.com/watch?v=PtIV-nPYAgE": 1230,
-    "https://www.youtube.com/watch?v=UbiCzXAvXOs": 3021,
-    "https://www.youtube.com/watch?v=XvgqBCjKZmc": 4046,
-    "https://www.youtube.com/watch?v=1AVpsT-zdA0": 3512,
-    "https://www.youtube.com/watch?v=eYSQwUHdJN0": 3233
+    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": 1315,
+    "https://www.youtube.com/watch?v=as9H2wO0Mog": 1225,
+    "https://www.youtube.com/watch?v=QDUHyiPKqqQ": 1095,
+    "https://www.youtube.com/watch?v=PtIV-nPYAgE": 1231,
+    "https://www.youtube.com/watch?v=UbiCzXAvXOs": 3022,
+    "https://www.youtube.com/watch?v=XvgqBCjKZmc": 4048
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi",
     "https://www.youtube.com/watch?v=as9H2wO0Mog": "gustos finos #animes #vinlandsaga #codegeass  #monster #anime",
     "https://www.youtube.com/watch?v=QDUHyiPKqqQ": "farmeando aura #darklink #ocarinaoftime #farmearaura",
     "https://www.youtube.com/watch?v=PtIV-nPYAgE": "Pro Controller zelda 40 aniversario  #zelda40thanniversary #procontroller #nintendoswitch2",
     "https://www.youtube.com/watch?v=UbiCzXAvXOs": "¿ cual es la mejor batalla del anime ??  #batallaanime #anime #peleasanime",
-    "https://www.youtube.com/watch?v=XvgqBCjKZmc": "cadena mejor cosplay Tsunamifest 2026 #cosplay #cosplayer #tsunamifest",
-    "https://www.youtube.com/watch?v=1AVpsT-zdA0": "aguanta zelda esa caca non se saca sola  #botw #zelda",
-    "https://www.youtube.com/watch?v=eYSQwUHdJN0": "¿ Cual es el mejor zelda ? 👀  #zelda #ocarinaoftime #majorasmask"
+    "https://www.youtube.com/watch?v=XvgqBCjKZmc": "cadena mejor cosplay Tsunamifest 2026 #cosplay #cosplayer #tsunamifest"
   },
   "candidatas": [
     {
@@ -61,6 +59,41 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794019082
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DggnQ-4tev_/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796350687
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DggJ-IwMf_n/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796335328
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgeH3attWC9/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796267115
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=TI1jBZ_SPNA",
+      "titulo": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi",
+      "vistas": 1315,
+      "fecha": 1796264748
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgeBlACt91d/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796263819
     },
     {
       "red": "instagram",
@@ -122,7 +155,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=as9H2wO0Mog",
       "titulo": "gustos finos #animes #vinlandsaga #codegeass  #monster #anime",
-      "vistas": 1222,
+      "vistas": 1225,
       "fecha": 1795711179
     },
     {
@@ -199,7 +232,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=QDUHyiPKqqQ",
       "titulo": "farmeando aura #darklink #ocarinaoftime #farmearaura",
-      "vistas": 1093,
+      "vistas": 1095,
       "fecha": 1795290468
     },
     {
@@ -213,14 +246,14 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=PtIV-nPYAgE",
       "titulo": "Pro Controller zelda 40 aniversario  #zelda40thanniversary #procontroller #nintendoswitch2",
-      "vistas": 1230,
+      "vistas": 1231,
       "fecha": 1795228188
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=UbiCzXAvXOs",
       "titulo": "¿ cual es la mejor batalla del anime ??  #batallaanime #anime #peleasanime",
-      "vistas": 3021,
+      "vistas": 3022,
       "fecha": 1795228172
     },
     {
@@ -283,43 +316,8 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=XvgqBCjKZmc",
       "titulo": "cadena mejor cosplay Tsunamifest 2026 #cosplay #cosplayer #tsunamifest",
-      "vistas": 4046,
+      "vistas": 4048,
       "fecha": 1794968856
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=1AVpsT-zdA0",
-      "titulo": "aguanta zelda esa caca non se saca sola  #botw #zelda",
-      "vistas": 3512,
-      "fecha": 1794968775
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df3QGO8Mg9M/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794962808
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df3PHJ2p05k/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794962291
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@_flamera_/video/7709303714204454196",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794962145
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=eYSQwUHdJN0",
-      "titulo": "¿ Cual es el mejor zelda ? 👀  #zelda #ocarinaoftime #majorasmask",
-      "vistas": 3233,
-      "fecha": 1794883247
     }
   ]
 });

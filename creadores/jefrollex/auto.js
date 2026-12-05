@@ -1,5 +1,5 @@
 Dreamers.autoContenido("jefrollex", {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/reel/DgbsaykOzCQ/",
     "https://www.instagram.com/reel/DgWDEWoxbRZ/",
@@ -18,15 +18,15 @@ Dreamers.autoContenido("jefrollex", {
     "https://www.youtube.com/watch?v=X6vEDFYMgmc"
   ],
   "vistas": {
-    "https://x.com/Jefrollexx/status/2125778211124478346": 7,
-    "https://www.youtube.com/watch?v=xJeCniQq4qg": 264,
+    "https://x.com/Jefrollexx/status/2125778211124478346": 9,
+    "https://www.youtube.com/watch?v=xJeCniQq4qg": 265,
     "https://www.youtube.com/watch?v=leNYJHWCZkk": 564,
-    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1052,
-    "https://x.com/Jefrollexx/status/2121293113754800367": 102,
-    "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7201,
-    "https://www.youtube.com/watch?v=7qOM-mm7mXU": 1726,
-    "https://x.com/Jefrollexx/status/2113087693647163489": 21,
-    "https://x.com/Jefrollexx/status/2113085547329491418": 17,
+    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1083,
+    "https://x.com/Jefrollexx/status/2121293113754800367": 104,
+    "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7256,
+    "https://www.youtube.com/watch?v=7qOM-mm7mXU": 1727,
+    "https://x.com/Jefrollexx/status/2113087693647163489": 23,
+    "https://x.com/Jefrollexx/status/2113085547329491418": 19,
     "https://www.youtube.com/watch?v=326wxLtBKEw": 1309,
     "https://www.youtube.com/watch?v=v_xPXEPDGU8": 1134,
     "https://www.youtube.com/watch?v=wR7qnmOU2sE": 191,
@@ -35,8 +35,8 @@ Dreamers.autoContenido("jefrollex", {
     "https://www.youtube.com/watch?v=f2FYacmoeAM": 1322,
     "https://www.youtube.com/watch?v=22hrwYgkhbs": 1269,
     "https://www.youtube.com/watch?v=__S6BAuGgSk": 995,
-    "https://x.com/Jefrollexx/status/2080726354480218369": 37,
-    "https://x.com/Jefrollexx/status/2074971761385607609": 29
+    "https://x.com/Jefrollexx/status/2080726354480218369": 39,
+    "https://x.com/Jefrollexx/status/2074971761385607609": 31
   },
   "titulos": {
     "https://www.youtube.com/watch?v=xJeCniQq4qg": "Meet & Food! Conoce a tus actores de doblaje favoritos este 11 de diciembre en Crowne Plaz",
@@ -79,7 +79,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2125778211124478346",
       "titulo": "",
-      "vistas": 7,
+      "vistas": 9,
       "fecha": 1795659995
     },
     {
@@ -114,7 +114,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=xJeCniQq4qg",
       "titulo": "Meet & Food! Conoce a tus actores de doblaje favoritos este 11 de diciembre en Crowne Plaz",
-      "vistas": 264,
+      "vistas": 265,
       "fecha": 1795224996
     },
     {
@@ -142,7 +142,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=X6vEDFYMgmc",
       "titulo": "¿Cómo ELIMINAR el RUIDO de FONDO de tu micrófono en OBS y TIKTOK LIVE STUDIO? #obs #tiktok",
-      "vistas": 1052,
+      "vistas": 1083,
       "fecha": 1794712640
     },
     {
@@ -156,7 +156,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2121293113754800367",
       "titulo": "",
-      "vistas": 102,
+      "vistas": 104,
       "fecha": 1794590664
     },
     {
@@ -177,7 +177,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=WlSL3yswZJQ",
       "titulo": "Naruto es mi infancia y mi todo 🍥 siempre será mi anime favorito 🍥🧡#naruto #narutoshadowri",
-      "vistas": 7201,
+      "vistas": 7256,
       "fecha": 1793482951
     },
     {
@@ -191,21 +191,21 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=7qOM-mm7mXU",
       "titulo": "Cuando le donan $5K a un Streamer Grande: 😐 | Cuando le donan $0.02 a Jefro: 🕺😈 #grefg #au",
-      "vistas": 1726,
+      "vistas": 1727,
       "fecha": 1792869124
     },
     {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2113087693647163489",
       "titulo": "",
-      "vistas": 21,
+      "vistas": 23,
       "fecha": 1792634340
     },
     {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2113085547329491418",
       "titulo": "",
-      "vistas": 17,
+      "vistas": 19,
       "fecha": 1792633828
     },
     {
@@ -289,7 +289,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2080726354480218369",
       "titulo": "",
-      "vistas": 37,
+      "vistas": 39,
       "fecha": 1784918795
     },
     {
@@ -310,15 +310,8 @@ Dreamers.autoContenido("jefrollex", {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2074971761385607609",
       "titulo": "",
-      "vistas": 29,
+      "vistas": 31,
       "fecha": 1783546793
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Fhg6ll4gZPc",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
     },
     {
       "red": "youtube",
@@ -330,6 +323,13 @@ Dreamers.autoContenido("jefrollex", {
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=3Gy2Cs5V9CI",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=AuSMv3Qe1aI",
       "titulo": "",
       "vistas": null,
       "fecha": null

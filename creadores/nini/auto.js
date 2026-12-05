@@ -1,5 +1,5 @@
 Dreamers.autoContenido("nini", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.tiktok.com/@cherryjaneblossom/video/7687757449822063893",
     "https://www.tiktok.com/@cherryjaneblossom/video/7700020959960386837",
@@ -24,7 +24,7 @@ Dreamers.autoContenido("nini", {
     "https://www.tiktok.com/@cherryjaneblossom/video/7628153615370194197"
   ],
   "titulos": {
-    "https://www.tiktok.com/@cherryjaneblossom/video/7020469200327050246": "@cherryjaneblossom 1613 seguidores, 102 siguiendo, 117.6k me gusta: no te pierdas los geni"
+    "https://www.tiktok.com/@cherryjaneblossom/video/7020469200327050246": ""
   },
   "candidatas": [
     {
@@ -233,7 +233,7 @@ Dreamers.autoContenido("nini", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@cherryjaneblossom/video/7020469200327050246",
-      "titulo": "@cherryjaneblossom 1613 seguidores, 102 siguiendo, 117.6k me gusta: no te pierdas los geni",
+      "titulo": "",
       "vistas": null,
       "fecha": 1634580362
     }

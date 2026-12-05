@@ -40,7 +40,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@starttergamers",
-      "seguidores": "703"
+      "seguidores": "701"
     }
   ],
   "formatos": [

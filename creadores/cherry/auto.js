@@ -1,5 +1,5 @@
 Dreamers.autoContenido("cherry", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/p/DbxIv2-B1g6/",
     "https://www.instagram.com/p/DZgftELBqkM/",

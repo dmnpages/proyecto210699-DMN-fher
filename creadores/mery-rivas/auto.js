@@ -1,21 +1,21 @@
 Dreamers.autoContenido("mery-rivas", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/p/DfsleLoM7wI/",
     "https://www.instagram.com/p/DfYnDDBvFnv/",
     "https://www.tiktok.com/@meryrivas18/video/7691159848779599122",
     "https://www.tiktok.com/@meryrivas18/video/7685183394539506951",
-    "https://www.instagram.com/reel/DgbuV0ghc3c/"
+    "https://www.instagram.com/reel/DggesRGBpkt/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgeTfjRhNQ5/",
+    "https://www.instagram.com/reel/DgbuV0ghc3c/",
     "https://www.instagram.com/reel/DgZDfqghHQh/",
     "https://www.instagram.com/reel/DgT8t9DhoLa/",
     "https://www.instagram.com/p/DgSc8KuhI3P/",
     "https://www.instagram.com/reel/DgRbHqLhwhR/",
     "https://www.instagram.com/reel/DgO3kGXhRpL/",
-    "https://www.instagram.com/reel/DgOp2ScBlp_/",
-    "https://www.instagram.com/reel/DgMQL85BQF0/",
-    "https://www.instagram.com/reel/DgJkX3hBDu4/"
+    "https://www.instagram.com/reel/DgOp2ScBlp_/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfsleLoM7wI/",
@@ -51,6 +51,20 @@ Dreamers.autoContenido("mery-rivas", {
       "titulo": "",
       "vistas": null,
       "fecha": 1789346196
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DggesRGBpkt/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796346191
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgeTfjRhNQ5/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796273211
     },
     {
       "red": "instagram",
@@ -289,20 +303,6 @@ Dreamers.autoContenido("mery-rivas", {
       "titulo": "",
       "vistas": null,
       "fecha": 1759531906
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DPPIFkfgBTV/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1759256693
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DONU79ojcri/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1757048837
     }
   ]
 });

@@ -51,7 +51,7 @@
       var chispas = esSemana ? '<span class="chispas" aria-hidden="true"><i></i><i></i><i></i><i></i></span>' : '';
       var ICONO = { semana: '&#127942;', promesa: '&#11088;', visitado: '&#128293;' };
       var bandas = item.clases.filter(function (k) { return e[k]; }).map(function (k) { return '<span class="b-' + k + '"><i aria-hidden="true">' + (ICONO[k] || '') + '</i>' + D.esc(e[k]) + '</span>'; }).join('');
-      return '<article class="card' + D.claseCumple(t) + D.claseAmbiente(t) + item.clases.map(function (k) { return ' dest-' + k; }).join('') + '" data-carpeta="' + D.esc(t.carpeta) + '">' + (bandas ? '<div class="etqs">' + bandas + '</div>' : '') +
+      return '<article class="card' + D.claseCumple(t) + D.claseAmbiente(t) + item.clases.map(function (k) { return ' dest-' + k; }).join('') + '">' + (bandas ? '<div class="etqs">' + bandas + '</div>' : '') +
         '<a class="ph" href="' + url + '" tabindex="-1" aria-hidden="true">' + D.img(D.rutaFoto(t), '', t) + D.confeti(t) + D.ambienteCard(t) + chispas + corona + '</a>' +
         '<div class="body">' + D.insigniaCumple(t) + '<h3><a href="' + url + '">' + D.esc(t.nombre) + '</a></h3><div class="soc">' + soc + '</div>' +
         (item.est.length ? '<p class="dest-dato">' + item.est.map(function (x) { return D.esc(x); }).join(' · ') + '</p>' : '') +

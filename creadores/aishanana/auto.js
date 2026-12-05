@@ -1,5 +1,5 @@
 Dreamers.autoContenido("aishanana", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.tiktok.com/@aishananaaa/video/7710729836808998165",
     "https://www.tiktok.com/@aishananaaa/video/7710728121330257173",
@@ -18,7 +18,7 @@ Dreamers.autoContenido("aishanana", {
     "https://www.tiktok.com/@aishananaaa/video/7700767326320332052"
   ],
   "titulos": {
-    "https://www.tiktok.com/@aishananaaa/video/6781164974908867590": "@aishananaaa 5049 seguidores, 1138 siguiendo, 74.4k me gusta: no te pierdas los geniales v"
+    "https://www.tiktok.com/@aishananaaa/video/6781164974908867590": ""
   },
   "candidatas": [
     {
@@ -206,7 +206,7 @@ Dreamers.autoContenido("aishanana", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@aishananaaa/video/6781164974908867590",
-      "titulo": "@aishananaaa 5049 seguidores, 1138 siguiendo, 74.4k me gusta: no te pierdas los geniales v",
+      "titulo": "",
       "vistas": null,
       "fecha": 1578863005
     }

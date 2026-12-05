@@ -1,5 +1,5 @@
 Dreamers.autoContenido("darrell-gg", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/reel/DgKAlPDBk6G/",
     "https://www.instagram.com/p/DgGJMOlNdi_/",
@@ -18,7 +18,7 @@ Dreamers.autoContenido("darrell-gg", {
     "https://www.tiktok.com/@darrellig/video/7050216019399099398"
   ],
   "titulos": {
-    "https://www.tiktok.com/@darrellig/video/7050216019399099398": "@darrellig 461 seguidores, 3561 siguiendo, 1201 me gusta: no te pierdas los geniales vídeo"
+    "https://www.tiktok.com/@darrellig/video/7050216019399099398": ""
   },
   "candidatas": [
     {
@@ -108,7 +108,7 @@ Dreamers.autoContenido("darrell-gg", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@darrellig/video/7050216019399099398",
-      "titulo": "@darrellig 461 seguidores, 3561 siguiendo, 1201 me gusta: no te pierdas los geniales vídeo",
+      "titulo": "",
       "vistas": null,
       "fecha": 1641506333
     }

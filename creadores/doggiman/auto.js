@@ -1,26 +1,33 @@
 Dreamers.autoContenido("doggiman", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.instagram.com/reel/Dgb4smmBNtY/",
     "https://www.instagram.com/reel/DgWiu71ADmJ/",
     "https://www.instagram.com/reel/DgDXQdHzUnR/",
     "https://www.tiktok.com/@doggiman7/video/7711051863415721224",
-    "https://www.instagram.com/reel/Df-RHJTvtTa/",
-    "https://www.instagram.com/reel/Df3_JTfPnOA/"
+    "https://www.instagram.com/reel/Df-RHJTvtTa/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Df3_JTfPnOA/",
     "https://www.tiktok.com/@doggiman7/video/7709411966053305601",
     "https://www.tiktok.com/@doggiman7/video/7709020706779958548",
     "https://www.instagram.com/p/Df1H3YLAJhq/",
     "https://www.instagram.com/p/Df0ihcymq4k/",
     "https://www.instagram.com/reel/DfpcPfOxYgE/",
     "https://www.instagram.com/reel/DfgGT4xAS5X/",
-    "https://www.tiktok.com/@doggiman7/video/7705969324569267476",
-    "https://www.tiktok.com/@doggiman7/video/7705475696935587078"
+    "https://www.tiktok.com/@doggiman7/video/7705969324569267476"
   ],
   "titulos": {
-    "https://www.tiktok.com/@doggiman7/video/6672050141291921414": "@doggiman7 1623 seguidores, 906 siguiendo, 47.1k me gusta: no te pierdas los geniales víde"
+    "https://www.tiktok.com/@doggiman7/video/6672050141291921414": ""
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgb4smmBNtY/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796192054
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgWiu71ADmJ/",
@@ -283,7 +290,7 @@ Dreamers.autoContenido("doggiman", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@doggiman7/video/6672050141291921414",
-      "titulo": "@doggiman7 1623 seguidores, 906 siguiendo, 47.1k me gusta: no te pierdas los geniales víde",
+      "titulo": "",
       "vistas": null,
       "fecha": 1553457728
     }

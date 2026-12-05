@@ -1,5 +1,5 @@
 Dreamers.autoContenido("leslie-nova", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.tiktok.com/@xles_espinox/video/7712089720800529670",
     "https://www.tiktok.com/@xles_espinox/video/7708849929233419541",
@@ -21,7 +21,7 @@ Dreamers.autoContenido("leslie-nova", {
     "https://www.tiktok.com/@xles_espinox/video/7698392248588832052": 891
   },
   "titulos": {
-    "https://www.tiktok.com/@xles_espinox/video/6926693720864424966": "@xles_espinox 26.0k seguidores, 128 siguiendo, 622.6k me gusta: no te pierdas los geniales"
+    "https://www.tiktok.com/@xles_espinox/video/6926693720864424966": ""
   },
   "candidatas": [
     {
@@ -286,7 +286,7 @@ Dreamers.autoContenido("leslie-nova", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@xles_espinox/video/6926693720864424966",
-      "titulo": "@xles_espinox 26.0k seguidores, 128 siguiendo, 622.6k me gusta: no te pierdas los geniales",
+      "titulo": "",
       "vistas": null,
       "fecha": 1612746557
     }

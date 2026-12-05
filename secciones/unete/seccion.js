@@ -115,8 +115,7 @@
       '<label for="comoOtra" id="fila-como-otra" hidden><span class="et">' + X(e.comoOtra) + '</span><input id="comoOtra" maxlength="120"></label>' +
       '<label for="quien" id="fila-quien" hidden><span class="et">' + X(e.quienRecomendo) + '</span><input id="quien" maxlength="80"></label>' +
       campo('motivacion', e.motivacion, e.motivacionPista, '<textarea id="motivacion" rows="6"></textarea><small class="cuenta" id="cuenta-mot" aria-live="polite"></small>', 'full') +
-      '<div class="full foto-bloque"><label for="foto"><span class="et">' + X(e.foto) + '</span><span class="pista">' + X(e.fotoPista) + '</span><input type="file" id="foto" accept="image/*"></label>' +
-      '<article class="vista"><div class="ph"><img id="foto-img" alt="" hidden></div><div class="body"><h3 id="foto-nombre">' + X(e.fotoAlias) + '</h3><div class="fol">' + X(e.seguidores) + '<small>' + X(e.fotoVista) + '</small></div></div></article></div>' +
+      '<div class="full foto-bloque">' + campo('foto', e.foto, e.fotoPista, '<input id="foto" inputmode="url" placeholder="https://..." maxlength="300" autocomplete="off">', 'full') + '</div>' +
       '</div></div>' +
 
       // Envío
@@ -134,7 +133,7 @@
     function v(id) { return $(id).value.trim(); }
     function marcados(nombre) { return Array.prototype.map.call(el.querySelectorAll('input[name="' + nombre + '"]:checked'), function (x) { return x.value; }); }
     function modo() { var r = el.querySelector('input[name="dmn"]:checked'); return r ? r.value : ''; }
-    var fotoBlob = null, ultimaSolicitud = '';
+    var ultimaSolicitud = '';
 
     function normalizarUrl(t) {
       t = String(t || '').trim();
@@ -235,29 +234,15 @@
       });
     })(k);
 
-    // ---------- patrocinadores: nombre, enlace opcional y logo (se descarga para adjuntarlo al correo) ----------
+    // ---------- patrocinadores: nombre, enlace opcional y enlace al logo (no se sube ningún archivo) ----------
     function filaPat() {
       var n = $('pat-lista').children.length + 1, div = document.createElement('div');
       div.className = 'pat-fila';
       div.innerHTML = '<strong class="pat-n">' + X(plantilla(e.patN, { n: n })) + '</strong>' +
         '<label><span class="et">' + X(e.patNombre) + '</span><input class="pat-nombre" maxlength="80"></label>' +
         '<label><span class="et">' + X(e.patEnlace) + '</span><input class="pat-enlace" inputmode="url" placeholder="https://..." maxlength="200"></label>' +
-        '<label class="pat-archivo"><span class="et">' + X(e.patLogo) + '</span><span class="pista">' + X(e.patLogoPista) + '</span><input type="file" class="pat-file" accept="image/*"></label>' +
-        '<span class="pat-vista"><img alt="" hidden></span><button type="button" class="btn2 pat-quitar">' + X(e.patQuitar) + '</button>';
-      div._blob = null;
-      div.querySelector('.pat-file').addEventListener('change', function (ev) {
-        var f = ev.target.files[0], img = div.querySelector('img'); div._blob = null; img.hidden = true;
-        if (!f) return;
-        var url = URL.createObjectURL(f), im = new Image();
-        im.onload = function () {
-          var k = Math.min(1, 400 / Math.max(im.width, im.height)), cv = document.createElement('canvas');
-          cv.width = Math.max(1, Math.round(im.width * k)); cv.height = Math.max(1, Math.round(im.height * k));
-          cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height); URL.revokeObjectURL(url);
-          cv.toBlob(function (b) { div._blob = b; img.src = URL.createObjectURL(b); img.hidden = false; div.classList.remove('mal'); }, 'image/png');
-        };
-        im.onerror = function () { URL.revokeObjectURL(url); };
-        im.src = url;
-      });
+        '<label class="pat-archivo"><span class="et">' + X(e.patLogo) + '</span><span class="pista">' + X(e.patLogoPista) + '</span><input class="pat-logo" inputmode="url" placeholder="https://..." maxlength="300" autocomplete="off"></label>' +
+        '<button type="button" class="btn2 pat-quitar">' + X(e.patQuitar) + '</button>';
       div.querySelector('.pat-quitar').addEventListener('click', function () { div.remove(); renumerarPat(); });
       return div;
     }
@@ -287,25 +272,6 @@
       $('cuenta-mot').classList.toggle('ok', n >= MIN_CARACTERES);
     }
     $('motivacion').addEventListener('input', contarMot); contarMot();
-    $('alias').addEventListener('input', function (ev) { $('foto-nombre').textContent = ev.target.value.trim() || e.fotoAlias; });
-
-    // Foto: se recorta a 4:5 y se reduce (800x1000) para la tarjeta.
-    $('foto').addEventListener('change', function (ev) {
-      var f = ev.target.files[0]; fotoBlob = null;
-      var img = $('foto-img');
-      if (!f) { img.hidden = true; return; }
-      var url = URL.createObjectURL(f), im = new Image();
-      im.onload = function () {
-        var W = 800, H = 1000, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
-        var kk = Math.max(W / im.width, H / im.height), w = im.width * kk, h = im.height * kk;
-        cv.getContext('2d').drawImage(im, (W - w) / 2, (H - h) / 2, w, h);
-        URL.revokeObjectURL(url);
-        cv.toBlob(function (b) { fotoBlob = b; img.src = URL.createObjectURL(b); img.hidden = false; }, 'image/jpeg', 0.85);
-      };
-      im.onerror = function () { URL.revokeObjectURL(url); img.hidden = true; };
-      im.src = url;
-    });
-
     // ---------- validación ----------
     // Devuelve { datos } si todo está bien, o muestra el error y devuelve null.
     function validar() {
@@ -364,15 +330,21 @@
         if (!filas.length) return fallar($('pat-si'), c.mensajeErrorPatDatos);
         for (var q = 0; q < filas.length; q++) {
           var fp = filas[q], nom = fp.querySelector('.pat-nombre').value.trim(), enl = fp.querySelector('.pat-enlace').value.trim(), ue = enl ? normalizarUrl(enl) : null;
-          if (nom.length < 2 || !fp._blob) { fp.classList.add('mal'); return fallar(nom.length < 2 ? fp.querySelector('.pat-nombre') : fp.querySelector('.pat-file'), c.mensajeErrorPatDatos); }
+          var ul = normalizarUrl(fp.querySelector('.pat-logo').value);
+          if (nom.length < 2 || !ul) { fp.classList.add('mal'); return fallar(nom.length < 2 ? fp.querySelector('.pat-nombre') : fp.querySelector('.pat-logo'), c.mensajeErrorPatDatos); }
           if (enl && !ue) return fallar(fp.querySelector('.pat-enlace'), c.mensajeErrorPatLink);
-          datos.patrocinadores.push({ nombre: nom, enlace: ue ? ue.href : '', blob: fp._blob });
+          datos.patrocinadores.push({ nombre: nom, enlace: ue ? ue.href : '', logo: ul.href });
         }
       }
       if (m === 'no') {
         if ($('como').value === '') return fallar($('como'), c.mensajeError);
         if (!$('fila-como-otra').hidden && v('comoOtra').length < 3) return fallar($('comoOtra'), c.mensajeError);
         if ($('motivacion').value.trim().length < MIN_CARACTERES) return fallar($('motivacion'), plantilla(c.mensajeErrorMotivo, { min: MIN_CARACTERES }));
+        if (v('foto')) {
+          var uf = normalizarUrl(v('foto'));
+          if (!uf) return fallar($('foto'), c.mensajeErrorFoto || c.mensajeError);
+          datos.foto = uf.href;
+        }
       }
       if (!$('acepto').checked) return fallar($('acepto'), c.mensajeErrorAcepto);
       return datos;
@@ -412,22 +384,17 @@
       datos.videos.forEach(function (u, i) { L.push((i + 1) + '. ' + u); });
       if (PAT) { L.push(''); L.push(eo.patrocinio.toUpperCase()); }
       if (PAT && !datos.patrocinadores.length) L.push('No tiene patrocinadores por ahora.');
-      datos.patrocinadores.forEach(function (p, i) { L.push((i + 1) + '. ' + p.nombre + (p.enlace ? ' — ' + p.enlace : '') + ' — logo: ' + p.archivo + ' (llega en un correo aparte: «FOTO/LOGO»)'); });
+      datos.patrocinadores.forEach(function (p, i) { L.push((i + 1) + '. ' + p.nombre + (p.enlace ? ' — ' + p.enlace : '') + ' — logo: ' + p.logo); });
       if (datos.modo === 'no') {
         var iComo = +$('como').value, tComo = o.comoNosConociste[iComo];
         L.push(''); L.push('== ' + eo.bloqueIngreso.toUpperCase() + ' ==');
         L.push(eo.comoNosConociste + ' ' + tComo + (v('comoOtra') ? ': ' + v('comoOtra') : ''));
         if (v('quien')) L.push(eo.quienRecomendo.replace(/\s*\(opcional\)/i, '') + ': ' + v('quien'));
         L.push(''); L.push(eo.motivacion); L.push(v('motivacion'));
-        L.push(''); L.push(eo.foto.replace(/\s*\(opcional\)/i, '') + ': ' + (fotoBlob ? '(llega en un correo aparte: «FOTO/LOGO»)' : 'no subió foto'));
+        L.push(''); L.push(eo.foto.replace(/\s*\(opcional\)/i, '') + ': ' + (datos.foto || 'no envió foto'));
       }
       L.push(''); L.push('Confirmó que la información es real y aceptó el uso de sus datos para evaluar la solicitud.');
       return L.join('\n');
-    }
-
-    function descargar(blob, nombre) {
-      var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nombre;
-      document.body.appendChild(a); a.click(); a.remove();
     }
 
     // ---------- envío ----------
@@ -451,28 +418,26 @@
       var texto = armarTexto(datos); ultimaSolicitud = texto;
       var asunto = o.asunto + ': ' + datos.alias, base = 'mailto:' + c.correoDestino + '?subject=' + encodeURIComponent(asunto) + '&body=';
       var boton = form.querySelector('button[type="submit"]'), resMsg = $('res-msg');
-      var archivos = [];
-      if (fotoBlob && datos.modo === 'no') archivos.push({ blob: fotoBlob, nombre: 'foto-' + slug + '.jpg' });
-      datos.patrocinadores.forEach(function (p) { if (p.blob) archivos.push({ blob: p.blob, nombre: p.archivo }); });
       function mostrar(msg) { resMsg.textContent = msg; $('res-unete').hidden = false; try { $('res-unete').scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (_) {} }
+      function copiarAhora() {
+        try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texto).catch(function () {}); } catch (_) {}
+      }
       function respaldo() {
-        // El servicio de envío no respondió: se conserva el método anterior (correo del visitante) para no perder la solicitud.
+        // El servicio de envío no respondió: se abre el correo del visitante con la solicitud. Nunca se descarga nada.
         var largo = (base + encodeURIComponent(texto)).length > MAX_CORREO_URL;
-        archivos.forEach(function (a, i) { setTimeout(function () { descargar(a.blob, a.nombre); }, 400 * i); });
         if (largo) {
-          descargar(new Blob([texto], { type: 'text/plain;charset=utf-8' }), 'solicitud-' + slug + '.txt');
-          location.href = base + encodeURIComponent('Hola DMN, adjunto mi solicitud de ingreso (archivo solicitud-' + slug + '.txt).\n\n' + datos.alias);
+          copiarAhora();
+          location.href = base + encodeURIComponent('Hola DMN, pego aquí mi solicitud de ingreso (' + datos.alias + '):\n\n');
         } else {
           location.href = base + encodeURIComponent(texto);
         }
         mostrar(largo ? c.mensajeCorreoLargo : c.mensajeCorreo);
       }
       boton.disabled = true; st.textContent = c.mensajeEnviando || 'Enviando…';
-      D.enviarCorreo({ para: c.correoDestino, asunto: asunto, texto: texto, nombre: v('nombre') + ' ' + v('apellido'), responderA: v('correo'), archivos: archivos, minimo: 200 }).then(function (r) {
+      D.enviarCorreo({ para: c.correoDestino, asunto: asunto, texto: texto, nombre: v('nombre') + ' ' + v('apellido'), responderA: v('correo'), minimo: 200 }).then(function (r) {
         boton.disabled = false; st.textContent = '';
         if (r.ok || r.motivo === 'repetido') {
-          if (r.ok && archivos.length && !r.conArchivos) archivos.forEach(function (a, i) { setTimeout(function () { descargar(a.blob, a.nombre); }, 400 * i); });
-          mostrar(r.ok && archivos.length && !r.conArchivos ? c.mensajeEnviadoSinArchivos : c.mensajeEnviado);
+          mostrar(c.mensajeEnviado);
           return;
         }
         if (r.motivo === 'enviando') return;

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("ramses-bachata", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.tiktok.com/@ramses_lopez_1/video/7711421813137493254",
     "https://www.tiktok.com/@ramses_lopez_1/video/7710011752229932308",
@@ -18,7 +18,7 @@ Dreamers.autoContenido("ramses-bachata", {
     "https://www.tiktok.com/@ramses_lopez_1/video/7685161501090417940"
   ],
   "titulos": {
-    "https://www.tiktok.com/@ramses_lopez_1/video/7334008533720007685": "@ramses_lopez_1 3665 seguidores, 6222 siguiendo, 45.5k me gusta: no te pierdas los geniale"
+    "https://www.tiktok.com/@ramses_lopez_1/video/7334008533720007685": ""
   },
   "candidatas": [
     {
@@ -150,7 +150,7 @@ Dreamers.autoContenido("ramses-bachata", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@ramses_lopez_1/video/7334008533720007685",
-      "titulo": "@ramses_lopez_1 3665 seguidores, 6222 siguiendo, 45.5k me gusta: no te pierdas los geniale",
+      "titulo": "",
       "vistas": null,
       "fecha": 1707581927
     }

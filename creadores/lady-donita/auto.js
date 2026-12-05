@@ -1,34 +1,46 @@
 Dreamers.autoContenido("lady-donita", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
-    "https://www.youtube.com/watch?v=_Gy6XvjP-zU",
-    "https://www.instagram.com/reel/DgbX9uUxJFn/",
-    "https://www.instagram.com/reel/Dga-pt6AW13/",
-    "https://www.instagram.com/p/DgZHkW0ggPz/",
-    "https://www.instagram.com/p/DgWNY4FtU5b/"
+    "https://www.youtube.com/watch?v=xBJpS79yZZw",
+    "https://www.youtube.com/watch?v=jSk5j7znY6k",
+    "https://www.instagram.com/p/Dggofx-gKl5/",
+    "https://www.instagram.com/reel/DggMgP-B3zr/",
+    "https://www.youtube.com/watch?v=KzVji1wR3ew"
   ],
   "reserva": [
-    "https://www.instagram.com/p/DgVxEHQm5hf/",
-    "https://www.youtube.com/watch?v=74ZYPp1UfOk",
-    "https://www.instagram.com/p/DgTlRYaByUQ/",
-    "https://www.instagram.com/p/DgQw2a5mz9l/",
-    "https://www.instagram.com/p/DgQSloJtyZV/",
-    "https://www.youtube.com/watch?v=JRxJ2zyNv_Q",
-    "https://www.youtube.com/watch?v=DQ0XoGyOTK4",
-    "https://www.instagram.com/reel/DgOmLQNhUBa/"
+    "https://www.youtube.com/watch?v=AephNdU69tI",
+    "https://www.instagram.com/reel/DgdZp0ahd-M/",
+    "https://www.youtube.com/watch?v=Vh4h8KE6xB4",
+    "https://www.youtube.com/watch?v=AcAoVECFwO8",
+    "https://www.instagram.com/reel/DgdEjzWvk00/",
+    "https://www.youtube.com/watch?v=_Gy6XvjP-zU",
+    "https://www.instagram.com/reel/DgbX9uUxJFn/",
+    "https://www.instagram.com/reel/Dga-pt6AW13/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=_Gy6XvjP-zU": 942,
+    "https://www.youtube.com/watch?v=xBJpS79yZZw": 1074,
+    "https://www.youtube.com/watch?v=jSk5j7znY6k": 3,
+    "https://www.youtube.com/watch?v=KzVji1wR3ew": 1054,
+    "https://www.youtube.com/watch?v=AephNdU69tI": 34,
+    "https://www.youtube.com/watch?v=Vh4h8KE6xB4": 1499,
+    "https://www.youtube.com/watch?v=AcAoVECFwO8": 276,
+    "https://www.youtube.com/watch?v=_Gy6XvjP-zU": 1440,
     "https://www.youtube.com/watch?v=74ZYPp1UfOk": 262,
-    "https://www.youtube.com/watch?v=JRxJ2zyNv_Q": 1065,
-    "https://www.youtube.com/watch?v=DQ0XoGyOTK4": 1373,
-    "https://www.youtube.com/watch?v=szZpSxa1V44": 1798,
+    "https://www.youtube.com/watch?v=JRxJ2zyNv_Q": 1075,
+    "https://www.youtube.com/watch?v=DQ0XoGyOTK4": 1377,
+    "https://www.youtube.com/watch?v=szZpSxa1V44": 1812,
     "https://www.youtube.com/watch?v=vZdqYL2_hJA": 98,
     "https://www.youtube.com/watch?v=wsMO7JIKlJo": 307,
     "https://www.youtube.com/watch?v=tVn0I1_VgcE": 1297,
     "https://www.youtube.com/watch?v=yVXsxspWzTE": 1592
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=xBJpS79yZZw": "WoW Relatos pero se me atravesó un farmeito de oro primero",
+    "https://www.youtube.com/watch?v=jSk5j7znY6k": "WoW Relatos pero se me atravesó un farmeito de oro primero",
+    "https://www.youtube.com/watch?v=KzVji1wR3ew": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS?",
+    "https://www.youtube.com/watch?v=AephNdU69tI": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS? | Amparo Umbrío",
+    "https://www.youtube.com/watch?v=Vh4h8KE6xB4": "¿Cómo empezar a jugar WOW: RELATOS?",
+    "https://www.youtube.com/watch?v=AcAoVECFwO8": "¿Cómo empezar a jugar WOW: RELATOS? | Guía para principiantes",
     "https://www.youtube.com/watch?v=_Gy6XvjP-zU": "✨️YA ESTÁ DISPONIBLE :World of Warcraft: Talebound",
     "https://www.youtube.com/watch?v=74ZYPp1UfOk": "Just a Horde Girl Player",
     "https://www.youtube.com/watch?v=JRxJ2zyNv_Q": "¿Cómo conseguir la flor de Plantas vs Zombie en WoW?Juguete: Girasol Cantarín #WorldOfWarc",
@@ -42,9 +54,79 @@ Dreamers.autoContenido("lady-donita", {
   "candidatas": [
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=xBJpS79yZZw",
+      "titulo": "WoW Relatos pero se me atravesó un farmeito de oro primero",
+      "vistas": 1074,
+      "fecha": 1796411817
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=jSk5j7znY6k",
+      "titulo": "WoW Relatos pero se me atravesó un farmeito de oro primero",
+      "vistas": 3,
+      "fecha": 1796354437
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dggofx-gKl5/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796351332
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DggMgP-B3zr/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796336656
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=KzVji1wR3ew",
+      "titulo": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS?",
+      "vistas": 1054,
+      "fecha": 1796336363
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=AephNdU69tI",
+      "titulo": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS? | Amparo Umbrío",
+      "vistas": 34,
+      "fecha": 1796334155
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgdZp0ahd-M/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796242887
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Vh4h8KE6xB4",
+      "titulo": "¿Cómo empezar a jugar WOW: RELATOS?",
+      "vistas": 1499,
+      "fecha": 1796242375
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=AcAoVECFwO8",
+      "titulo": "¿Cómo empezar a jugar WOW: RELATOS? | Guía para principiantes",
+      "vistas": 276,
+      "fecha": 1796240438
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgdEjzWvk00/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796231827
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_Gy6XvjP-zU",
       "titulo": "✨️YA ESTÁ DISPONIBLE :World of Warcraft: Talebound",
-      "vistas": 942,
+      "vistas": 1440,
       "fecha": 1796177147
     },
     {
@@ -114,14 +196,14 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=JRxJ2zyNv_Q",
       "titulo": "¿Cómo conseguir la flor de Plantas vs Zombie en WoW?Juguete: Girasol Cantarín #WorldOfWarc",
-      "vistas": 1065,
+      "vistas": 1075,
       "fecha": 1795794838
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=DQ0XoGyOTK4",
       "titulo": "\"¡Por Azeroth!\"  de Varian Wrynn en la cinemática vs IRL con Pepe Vilchis ✨️ #WorldOfWarcr",
-      "vistas": 1373,
+      "vistas": 1377,
       "fecha": 1795748389
     },
     {
@@ -149,7 +231,7 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=szZpSxa1V44",
       "titulo": "Consigue la Hoguera de Dark Souls en WoW Juguete: Fogata del caminante #WorldOfWarcraft #W",
-      "vistas": 1798,
+      "vistas": 1812,
       "fecha": 1795593816
     },
     {
@@ -249,76 +331,6 @@ Dreamers.autoContenido("lady-donita", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795294795
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DgAp5ZihbvT/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795278324
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@ladydonita/video/7710500669593029896",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795240833
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df_iOmGt2S_/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795240749
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df_A8n_xcUP/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795223301
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@ladydonita/video/7710396477943876916",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795216574
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df-zu1LtbDI/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795216372
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df8W7_-hiXt/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795134166
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@ladydonita/video/7709307053969247495",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794962923
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/Df2yP5JlI6C/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794947159
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@ladydonita/video/7708949515608313095",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794879677
     }
   ]
 });

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("lachelugaming", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.youtube.com/watch?v=oHE_XkyXtEQ",
     "https://www.instagram.com/reel/Dfs7IXGhDr-/",
@@ -20,26 +20,26 @@ Dreamers.autoContenido("lachelugaming", {
   "vistas": {
     "https://www.youtube.com/watch?v=oHE_XkyXtEQ": 1286,
     "https://www.youtube.com/watch?v=rJc9XXxCUYA": 3455,
-    "https://www.youtube.com/watch?v=NIAZFeqcvQs": 1875,
-    "https://x.com/LaCheluGaming/status/2117388978856792294": 248,
+    "https://www.youtube.com/watch?v=NIAZFeqcvQs": 1877,
+    "https://x.com/LaCheluGaming/status/2117388978856792294": 249,
     "https://www.youtube.com/watch?v=5Y3X3xkaW58": 2320,
-    "https://x.com/LaCheluGaming/status/2100949017068699836": 147,
+    "https://x.com/LaCheluGaming/status/2100949017068699836": 148,
     "https://www.youtube.com/watch?v=er4k2aHaV-k": 1463,
     "https://www.youtube.com/watch?v=rKk_1J_VE1g": 1265,
     "https://www.youtube.com/watch?v=xcLUZnydScI": 1413,
     "https://www.youtube.com/watch?v=TVwVrBxb5-U": 1204,
-    "https://x.com/LaCheluGaming/status/2094150461662142881": 252,
-    "https://x.com/LaCheluGaming/status/2093444698430194118": 149,
+    "https://x.com/LaCheluGaming/status/2094150461662142881": 253,
+    "https://x.com/LaCheluGaming/status/2093444698430194118": 150,
     "https://www.youtube.com/watch?v=lxmMD3Irka0": 1136,
-    "https://x.com/LaCheluGaming/status/2092365391997673614": 130,
-    "https://x.com/LaCheluGaming/status/2091911682251424233": 32,
+    "https://x.com/LaCheluGaming/status/2092365391997673614": 131,
+    "https://x.com/LaCheluGaming/status/2091911682251424233": 33,
     "https://x.com/LaCheluGaming/status/2091655345433129260": 2,
     "https://www.youtube.com/watch?v=eR_TBpr466Y": 2706,
     "https://www.youtube.com/watch?v=lp6owX-lO9k": 218,
     "https://www.youtube.com/watch?v=wDMrKHG2hP0": 1253,
     "https://www.youtube.com/watch?v=joghQpJQ4Ro": 1281,
     "https://www.youtube.com/watch?v=GTyHbZuexdY": 1431,
-    "https://www.youtube.com/watch?v=2Wla9ZlOtWg": 1038,
+    "https://www.youtube.com/watch?v=2Wla9ZlOtWg": 1039,
     "https://x.com/LaCheluGaming/status/2088361821350621399": 34
   },
   "titulos": {
@@ -92,7 +92,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=NIAZFeqcvQs",
       "titulo": "No soporté la voz de Navi 😂",
-      "vistas": 1875,
+      "vistas": 1877,
       "fecha": 1794009928
     },
     {
@@ -106,7 +106,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2117388978856792294",
       "titulo": "",
-      "vistas": 248,
+      "vistas": 249,
       "fecha": 1793659846
     },
     {
@@ -127,7 +127,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2100949017068699836",
       "titulo": "",
-      "vistas": 147,
+      "vistas": 148,
       "fecha": 1789740254
     },
     {
@@ -190,14 +190,14 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2094150461662142881",
       "titulo": "",
-      "vistas": 252,
+      "vistas": 253,
       "fecha": 1788119352
     },
     {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2093444698430194118",
       "titulo": "",
-      "vistas": 149,
+      "vistas": 150,
       "fecha": 1787951085
     },
     {
@@ -218,14 +218,14 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2092365391997673614",
       "titulo": "",
-      "vistas": 130,
+      "vistas": 131,
       "fecha": 1787693758
     },
     {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2091911682251424233",
       "titulo": "",
-      "vistas": 32,
+      "vistas": 33,
       "fecha": 1787585585
     },
     {
@@ -309,7 +309,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=2Wla9ZlOtWg",
       "titulo": "Simio Guardian, segundo encuentro",
-      "vistas": 1038,
+      "vistas": 1039,
       "fecha": 1786896214
     },
     {

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("vitta-bass", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.tiktok.com/@vittamusic/video/7712272368671952180",
     "https://www.tiktok.com/@vittamusic/video/7711936510739696914",
@@ -18,21 +18,21 @@ Dreamers.autoContenido("vitta-bass", {
     "https://www.tiktok.com/@vittamusic/video/7707110087755681042"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=A_PhfZHM9W0": 554,
-    "https://www.youtube.com/watch?v=_anYn9RoWoE": 492,
-    "https://www.youtube.com/watch?v=nYxXK0jzV98": 520,
-    "https://www.youtube.com/watch?v=-XmSWCewjE8": 1009,
-    "https://www.youtube.com/watch?v=jwufJBJVf9k": 696,
-    "https://www.youtube.com/watch?v=5NJLk0k2CN4": 822,
-    "https://www.youtube.com/watch?v=SxqhXf53org": 584,
-    "https://www.youtube.com/watch?v=0cl7LEDuMU8": 337,
-    "https://www.youtube.com/watch?v=KMWjADUrh6c": 837,
-    "https://www.youtube.com/watch?v=_3OHjdG0bsU": 1548,
-    "https://www.youtube.com/watch?v=W8XVQTDnp5A": 950,
+    "https://www.youtube.com/watch?v=A_PhfZHM9W0": 566,
+    "https://www.youtube.com/watch?v=_anYn9RoWoE": 497,
+    "https://www.youtube.com/watch?v=nYxXK0jzV98": 522,
+    "https://www.youtube.com/watch?v=-XmSWCewjE8": 1012,
+    "https://www.youtube.com/watch?v=jwufJBJVf9k": 697,
+    "https://www.youtube.com/watch?v=5NJLk0k2CN4": 825,
+    "https://www.youtube.com/watch?v=SxqhXf53org": 586,
+    "https://www.youtube.com/watch?v=0cl7LEDuMU8": 339,
+    "https://www.youtube.com/watch?v=KMWjADUrh6c": 838,
+    "https://www.youtube.com/watch?v=_3OHjdG0bsU": 1551,
+    "https://www.youtube.com/watch?v=W8XVQTDnp5A": 953,
     "https://www.youtube.com/watch?v=J_T1F_yUPUU": 234,
-    "https://www.youtube.com/watch?v=KxenH6pkdGc": 1609,
-    "https://www.youtube.com/watch?v=nihlfhMA2QI": 1356,
-    "https://www.youtube.com/watch?v=I26XSpb2HI8": 219
+    "https://www.youtube.com/watch?v=KxenH6pkdGc": 1611,
+    "https://www.youtube.com/watch?v=nihlfhMA2QI": 1357,
+    "https://www.youtube.com/watch?v=I26XSpb2HI8": 220
   },
   "titulos": {
     "https://www.youtube.com/watch?v=A_PhfZHM9W0": "SNAY & VITTA : Good Life",
@@ -50,7 +50,7 @@ Dreamers.autoContenido("vitta-bass", {
     "https://www.youtube.com/watch?v=KxenH6pkdGc": "VITTA - Ando 900 ( oficial video )",
     "https://www.youtube.com/watch?v=nihlfhMA2QI": "VITTA - Modo Cotto",
     "https://www.youtube.com/watch?v=I26XSpb2HI8": "VITTA - LOLLIPOP",
-    "https://www.tiktok.com/@vittamusic/video/254036624928628736": "@vittamusic 141.0k seguidores, 1671 siguiendo, 14.1m me gusta: no te pierdas los geniales "
+    "https://www.tiktok.com/@vittamusic/video/254036624928628736": ""
   },
   "candidatas": [
     {
@@ -169,7 +169,7 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=A_PhfZHM9W0",
       "titulo": "SNAY & VITTA : Good Life",
-      "vistas": 554,
+      "vistas": 566,
       "fecha": 1783094740
     },
     {
@@ -197,70 +197,70 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_anYn9RoWoE",
       "titulo": "VITTA BASS - Old  School",
-      "vistas": 492,
+      "vistas": 497,
       "fecha": 1757907354
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=nYxXK0jzV98",
       "titulo": "VITTA - Grime Nic",
-      "vistas": 520,
+      "vistas": 522,
       "fecha": 1753301927
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=-XmSWCewjE8",
       "titulo": "VITTA - Lollipop",
-      "vistas": 1009,
+      "vistas": 1012,
       "fecha": 1746045466
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=jwufJBJVf9k",
       "titulo": "VITTA - Una vida & Dos mandados ( lyrics Visual)",
-      "vistas": 696,
+      "vistas": 697,
       "fecha": 1745539206
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=5NJLk0k2CN4",
       "titulo": "EL SAMURAI DE 4 OJOS  ALBUM",
-      "vistas": 822,
+      "vistas": 825,
       "fecha": 1740540062
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=SxqhXf53org",
       "titulo": "Flow Kalari feat  Nachas & Lirrod #musica #musica #newmusic #trap #rap #hiphop #anime",
-      "vistas": 584,
+      "vistas": 586,
       "fecha": 1739932484
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=0cl7LEDuMU8",
       "titulo": "#2 Seijaku feat  LuíNelson & Russell",
-      "vistas": 337,
+      "vistas": 339,
       "fecha": 1739904463
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=KMWjADUrh6c",
       "titulo": "Dos tragos de ron ( lyric video )",
-      "vistas": 837,
+      "vistas": 838,
       "fecha": 1739316404
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_3OHjdG0bsU",
       "titulo": "Vitta & Shinekid - y si mañana no estoy? ( Oficial video )",
-      "vistas": 1548,
+      "vistas": 1551,
       "fecha": 1735583405
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=W8XVQTDnp5A",
       "titulo": "VITTA & GG  -  Doble GG",
-      "vistas": 950,
+      "vistas": 953,
       "fecha": 1730872806
     },
     {
@@ -274,27 +274,34 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=KxenH6pkdGc",
       "titulo": "VITTA - Ando 900 ( oficial video )",
-      "vistas": 1609,
+      "vistas": 1611,
       "fecha": 1724544006
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=nihlfhMA2QI",
       "titulo": "VITTA - Modo Cotto",
-      "vistas": 1356,
+      "vistas": 1357,
       "fecha": 1719794710
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=I26XSpb2HI8",
       "titulo": "VITTA - LOLLIPOP",
-      "vistas": 219,
+      "vistas": 220,
       "fecha": 1706853607
     },
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@vittamusic/video/254036624928628736",
-      "titulo": "@vittamusic 141.0k seguidores, 1671 siguiendo, 14.1m me gusta: no te pierdas los geniales ",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=6Zq9l4Owdos",
+      "titulo": "",
       "vistas": null,
       "fecha": null
     },
@@ -322,13 +329,6 @@ Dreamers.autoContenido("vitta-bass", {
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=eo5K6KVyVz8",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=EDTix3Ef4Mk",
       "titulo": "",
       "vistas": null,
       "fecha": null

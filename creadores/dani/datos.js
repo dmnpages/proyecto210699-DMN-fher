@@ -39,11 +39,11 @@ Dreamers.talento({
   ],
   "correo": "danishius6@gmail.com",
   "nacimiento": "03-26",
-  "genero": "M",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "seo": {
     "posicion": "89.5% 50.0%",
     "zoom": 1
-  }
+  },
+  "genero": "M"
 });

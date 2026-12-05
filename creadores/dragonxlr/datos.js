@@ -5,9 +5,14 @@ Dreamers.talento({
   "seguidores": "2.7K",
   "descripcion": "Creador de contenido enfocado en el mundo gaming, Minecraft y los directos. También comparte contenido relacionado con medicina y salud, combinando su pasión por crear con su formación en Enfermería. Se caracteriza por su creatividad y entusiasmo por seguir creciendo.",
   "foto": "foto-admin.webp",
+  "seo": {
+    "posicion": "100.0% 50.0%",
+    "zoom": 1
+  },
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "H",
+  "nacimiento": "11-12",
   "categorias": [
     "Streamer"
   ],
@@ -15,13 +20,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/dragonxlrgames/",
-      "seguidores": "210"
+      "seguidores": "211"
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@dragonxlr",
-      "clave": true,
-      "seguidores": "2K"
+      "seguidores": "2K",
+      "clave": true
     },
     {
       "plataforma": "Facebook",
@@ -47,7 +52,8 @@ Dreamers.talento({
   "formatos": [
     "Videos Cortos",
     "Gameplays",
-    "Streams"
+    "Streams",
+    "Educación"
   ],
   "ideal": [
     "Eventos",
@@ -57,9 +63,5 @@ Dreamers.talento({
     "valor": "40.8K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": [],
-  "seo": {
-    "posicion": "100.0% 50.0%",
-    "zoom": 1
-  }
+  "frames": []
 });

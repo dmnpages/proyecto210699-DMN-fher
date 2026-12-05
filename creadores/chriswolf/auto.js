@@ -1,5 +1,5 @@
 Dreamers.autoContenido("chriswolf", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/reel/DgQCNXgh5tX/",
     "https://www.instagram.com/reel/Df1KXoUKqQ7/",
@@ -162,6 +162,13 @@ Dreamers.autoContenido("chriswolf", {
       "titulo": "",
       "vistas": null,
       "fecha": 1771983591
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DVKacHBiioE/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1771983444
     },
     {
       "red": "youtube",

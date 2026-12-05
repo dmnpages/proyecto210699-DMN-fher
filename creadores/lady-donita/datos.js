@@ -46,7 +46,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "408.5K",
+    "valor": "408.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

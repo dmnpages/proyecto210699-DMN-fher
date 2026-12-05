@@ -1,37 +1,79 @@
 Dreamers.autoContenido("indira", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.instagram.com/reel/Dgia9pKRCyw/",
+    "https://www.instagram.com/reel/DggKyypxV9W/",
+    "https://www.youtube.com/watch?v=CM3zqJjjh7I",
+    "https://www.instagram.com/reel/DgdzYcBRaeD/",
+    "https://www.instagram.com/reel/DgdVitrxRYC/"
+  ],
+  "reserva": [
+    "https://www.instagram.com/p/DgcLkqoB0WJ/",
     "https://www.instagram.com/p/DgbxWx1jQOR/",
     "https://www.instagram.com/reel/Dgat4omygx-/",
     "https://www.youtube.com/watch?v=wT3watiM2Uo",
     "https://www.instagram.com/reel/DgTEl9mxh3_/",
-    "https://www.instagram.com/reel/DgIuNbyRq2V/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/reel/DgIuNbyRq2V/",
     "https://www.instagram.com/reel/DgGm73rs3rF/",
-    "https://www.youtube.com/watch?v=EJcj2ohZepA",
-    "https://www.tiktok.com/@indirapellas/video/7711434472738098484",
-    "https://www.instagram.com/p/DgEewSVNVwc/",
-    "https://www.tiktok.com/@indirapellas/video/7710406504062504199",
-    "https://www.instagram.com/reel/Df-u79YxdXh/",
-    "https://www.instagram.com/p/Df7ztaymVWV/",
-    "https://www.tiktok.com/@indirapellas/video/7709650455147646209"
+    "https://www.youtube.com/watch?v=EJcj2ohZepA"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=wT3watiM2Uo": 1491,
-    "https://www.youtube.com/watch?v=EJcj2ohZepA": 1227,
-    "https://www.youtube.com/watch?v=Sym7Sy1VU00": 1177,
-    "https://www.youtube.com/watch?v=-ec4MP_wzb0": 1569,
-    "https://www.youtube.com/watch?v=395pWO4XdFE": 2463
+    "https://www.youtube.com/watch?v=CM3zqJjjh7I": 2781,
+    "https://www.youtube.com/watch?v=wT3watiM2Uo": 1937,
+    "https://www.youtube.com/watch?v=EJcj2ohZepA": 1229,
+    "https://www.youtube.com/watch?v=Sym7Sy1VU00": 1180,
+    "https://www.youtube.com/watch?v=-ec4MP_wzb0": 1570
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=CM3zqJjjh7I": "JAJAJA #blackclover #blackcloveredit #otaku #friki #anime #hinata #crunchyroll",
     "https://www.youtube.com/watch?v=wT3watiM2Uo": "parte 2 jaja #blackclover #blackcloveredit #anime #otaku #friki #crunchyroll",
     "https://www.youtube.com/watch?v=EJcj2ohZepA": "😀 #blackclover #blackcloveredit #astablackclover #anime #fyp #crunchyroll #otaku",
     "https://www.youtube.com/watch?v=Sym7Sy1VU00": "¿Que piensas tu? #nicaragua #otaku #convenciones #friki #tsunami #anime #fyp #managua",
-    "https://www.youtube.com/watch?v=-ec4MP_wzb0": "¿Para vos cual es la mejor pareja?#nicaragua #anime #convenciones #otaku #friki #managua #",
-    "https://www.youtube.com/watch?v=395pWO4XdFE": "🙄 #blackclover #blackcloveredit #friki #otaku #anime #yuno #crunchyroll"
+    "https://www.youtube.com/watch?v=-ec4MP_wzb0": "¿Para vos cual es la mejor pareja?#nicaragua #anime #convenciones #otaku #friki #managua #"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgia9pKRCyw/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796411346
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DggKyypxV9W/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796335759
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=CM3zqJjjh7I",
+      "titulo": "JAJAJA #blackclover #blackcloveredit #otaku #friki #anime #hinata #crunchyroll",
+      "vistas": 2781,
+      "fecha": 1796309469
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgdzYcBRaeD/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796256376
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgdVitrxRYC/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796240731
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgcLkqoB0WJ/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796201950
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DgbxWx1jQOR/",
@@ -50,7 +92,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=wT3watiM2Uo",
       "titulo": "parte 2 jaja #blackclover #blackcloveredit #anime #otaku #friki #crunchyroll",
-      "vistas": 1491,
+      "vistas": 1937,
       "fecha": 1796149575
     },
     {
@@ -78,7 +120,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=EJcj2ohZepA",
       "titulo": "😀 #blackclover #blackcloveredit #astablackclover #anime #fyp #crunchyroll #otaku",
-      "vistas": 1227,
+      "vistas": 1229,
       "fecha": 1795458530
     },
     {
@@ -155,7 +197,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Sym7Sy1VU00",
       "titulo": "¿Que piensas tu? #nicaragua #otaku #convenciones #friki #tsunami #anime #fyp #managua",
-      "vistas": 1177,
+      "vistas": 1180,
       "fecha": 1794948319
     },
     {
@@ -176,7 +218,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=-ec4MP_wzb0",
       "titulo": "¿Para vos cual es la mejor pareja?#nicaragua #anime #convenciones #otaku #friki #managua #",
-      "vistas": 1569,
+      "vistas": 1570,
       "fecha": 1794878764
     },
     {
@@ -269,48 +311,6 @@ Dreamers.autoContenido("indira", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794746693
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfsjycTxe4f/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794604033
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfqVNi4s7jB/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794529282
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfqMQ5iMPZA/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794524591
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfnfZKeR-gH/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794433957
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=395pWO4XdFE",
-      "titulo": "🙄 #blackclover #blackcloveredit #friki #otaku #anime #yuno #crunchyroll",
-      "vistas": 2463,
-      "fecha": 1794354384
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@indirapellas/video/7706691290049547538",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794353893
     }
   ]
 });

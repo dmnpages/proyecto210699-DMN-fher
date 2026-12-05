@@ -17,13 +17,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/nathy.jca",
-      "seguidores": "370",
+      "seguidores": "371",
       "clave": true
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@ladelpar",
-      "seguidores": "87"
+      "seguidores": "88"
     },
     {
       "plataforma": "Facebook",
@@ -38,7 +38,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "1K",
+    "valor": "1.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

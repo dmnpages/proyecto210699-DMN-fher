@@ -1,39 +1,51 @@
 Dreamers.autoContenido("kimera", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.instagram.com/reel/DghEuEMP7s1/",
+    "https://www.instagram.com/p/DgdWOsyEYdi/",
     "https://www.instagram.com/p/DgakI2InX9g/",
     "https://www.instagram.com/reel/DgQdq2YvDnZ/",
-    "https://www.youtube.com/watch?v=ivLugKZK8Dk",
-    "https://www.instagram.com/reel/DgLpJFFvZ_j/",
-    "https://www.tiktok.com/@kimerasm/video/7711879654684069127"
+    "https://www.youtube.com/watch?v=ivLugKZK8Dk"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgLpJFFvZ_j/",
+    "https://www.tiktok.com/@kimerasm/video/7711879654684069127",
     "https://www.tiktok.com/@kimerasm/video/7711513714188504338",
     "https://www.tiktok.com/@kimerasm/video/7711477824737103111",
     "https://www.youtube.com/watch?v=-JGiNhICdXI",
     "https://www.tiktok.com/@kimerasm/video/7711234739323112711",
     "https://www.tiktok.com/@kimerasm/video/7711159207248153864",
-    "https://www.tiktok.com/@kimerasm/video/7711099770529484050",
-    "https://www.tiktok.com/@kimerasm/video/7710875210232171794",
-    "https://www.tiktok.com/@kimerasm/video/7710752860929101074"
+    "https://www.tiktok.com/@kimerasm/video/7711099770529484050"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=ivLugKZK8Dk": 15,
     "https://www.youtube.com/watch?v=-JGiNhICdXI": 45,
     "https://www.youtube.com/watch?v=lBpkpvIf0kE": 1483,
     "https://www.youtube.com/watch?v=LPF0wzaw4_A": 1516,
-    "https://www.youtube.com/watch?v=lr5B8XBi8Os": 2324,
-    "https://www.youtube.com/watch?v=zqMz9sSyEWs": 1953
+    "https://www.youtube.com/watch?v=lr5B8XBi8Os": 2324
   },
   "titulos": {
     "https://www.youtube.com/watch?v=ivLugKZK8Dk": "NO COMPRES ESTÁ TARJETA GRÁFICA #pcgaming #pcgamer #gaming #nvidia #tarjetagráfica",
     "https://www.youtube.com/watch?v=-JGiNhICdXI": "NO COMPRES la PS4 #playstation #playstation4 #ps4 #gaming",
     "https://www.youtube.com/watch?v=lBpkpvIf0kE": "Steam deck ¿vale la pena? #steamdeck #steam #pcgaming #gaming",
     "https://www.youtube.com/watch?v=LPF0wzaw4_A": "¿Cuál es el mejor juego? #gta #zelda #gaming #nintendo #playstation",
-    "https://www.youtube.com/watch?v=lr5B8XBi8Os": "El GRAN PROBLEMA de switch 2 #nintendo #nintendoswitch2 #switch2 #gaming",
-    "https://www.youtube.com/watch?v=zqMz9sSyEWs": "Xbox series SERÁN MÁS POTENTES #xbox #xboxseriesx #xboxseriess #gaming"
+    "https://www.youtube.com/watch?v=lr5B8XBi8Os": "El GRAN PROBLEMA de switch 2 #nintendo #nintendoswitch2 #switch2 #gaming"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DghEuEMP7s1/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796366129
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgdWOsyEYdi/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796241092
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DgakI2InX9g/",
@@ -299,20 +311,6 @@ Dreamers.autoContenido("kimera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1792864938
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=zqMz9sSyEWs",
-      "titulo": "Xbox series SERÁN MÁS POTENTES #xbox #xboxseriesx #xboxseriess #gaming",
-      "vistas": 1953,
-      "fecha": 1792862666
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/De2fql7vRwo/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792789932
     }
   ]
 });

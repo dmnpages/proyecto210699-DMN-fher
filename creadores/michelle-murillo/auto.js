@@ -1,21 +1,21 @@
 Dreamers.autoContenido("michelle-murillo", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.instagram.com/reel/Dgggne4JBrM/",
+    "https://www.instagram.com/reel/DgdH_McpwHO/",
     "https://www.instagram.com/reel/DgbtkJuRCM7/",
     "https://www.instagram.com/reel/DgVjRp4PfE9/",
-    "https://www.instagram.com/reel/DgVjAPVvVD7/",
-    "https://www.instagram.com/reel/DgVi4enPYq5/",
-    "https://www.instagram.com/reel/DgN2o0Uzq81/"
+    "https://www.instagram.com/reel/DgVjAPVvVD7/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgVi4enPYq5/",
+    "https://www.instagram.com/reel/DgN2o0Uzq81/",
     "https://www.instagram.com/reel/DgN0kuhvZfz/",
     "https://www.tiktok.com/@micheladamiaw/video/7711795213500452104",
     "https://www.instagram.com/reel/DgGZsstPD-W/",
     "https://www.instagram.com/reel/DgDvSJTvPiQ/",
     "https://www.instagram.com/reel/DgBJwrYvr99/",
-    "https://www.instagram.com/reel/Df8YscWP9Ki/",
-    "https://www.tiktok.com/@micheladamiaw/video/7709708832133352722",
-    "https://www.tiktok.com/@micheladamiaw/video/7708970233637113096"
+    "https://www.instagram.com/reel/Df8YscWP9Ki/"
   ],
   "vistas": {
     "https://www.tiktok.com/@micheladamiaw/video/7711795213500452104": 335,
@@ -32,11 +32,23 @@ Dreamers.autoContenido("michelle-murillo", {
     "https://www.tiktok.com/@micheladamiaw/video/7703007139672984840": 705,
     "https://www.tiktok.com/@micheladamiaw/video/7701898196318047496": 618,
     "https://www.tiktok.com/@micheladamiaw/video/7700479303074516242": 616,
-    "https://www.tiktok.com/@micheladamiaw/video/7698831667716246791": 796,
-    "https://www.tiktok.com/@micheladamiaw/video/7698237466532121864": 654,
-    "https://www.tiktok.com/@micheladamiaw/video/7698230006262123784": 986
+    "https://www.tiktok.com/@micheladamiaw/video/7698831667716246791": 796
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgggne4JBrM/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796347201
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgdH_McpwHO/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796233625
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgbtkJuRCM7/",
@@ -302,20 +314,6 @@ Dreamers.autoContenido("michelle-murillo", {
       "titulo": "",
       "vistas": 796,
       "fecha": 1792523932
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@micheladamiaw/video/7698237466532121864",
-      "titulo": "",
-      "vistas": 654,
-      "fecha": 1792385584
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@micheladamiaw/video/7698230006262123784",
-      "titulo": "",
-      "vistas": 986,
-      "fecha": 1792383847
     }
   ]
 });

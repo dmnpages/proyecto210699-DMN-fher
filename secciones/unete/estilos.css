@@ -15,7 +15,7 @@
 
 .unete .fila{display:grid; gap:.25rem; margin-top:.7rem}
 .unete .fila input{padding:.6rem .9rem}
-.unete .foto-bloque{display:grid; grid-template-columns:1fr 210px; gap:1.2rem; align-items:start}
+.unete .foto-bloque{display:block}
 .unete input[type=file]{padding:.6rem; font-size:.85rem}
 .unete .vista{width:210px; background:var(--white); box-shadow:0 6px 24px rgba(0,0,0,.4); overflow:hidden; border-radius:4px; color:var(--head)}
 .unete .vista .ph{aspect-ratio:4/5; background:linear-gradient(160deg,#cfd8e3,#9fb0c5); overflow:hidden}

@@ -1,32 +1,28 @@
 Dreamers.autoContenido("startter-gamers", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.twitch.tv/starttergamers",
     "https://www.facebook.com/reel/2324700334988065/",
-    "https://www.instagram.com/reel/DgaARNfhtAk/",
-    "https://www.instagram.com/reel/DgXbpBdhBkg/",
-    "https://www.instagram.com/p/DgV6fqalJpl/"
+    "https://www.instagram.com/reel/DgiSm5jhL6W/",
+    "https://www.instagram.com/reel/DggBCncBDh7/",
+    "https://www.instagram.com/reel/Dgd8CwyR25Q/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgaARNfhtAk/",
+    "https://www.instagram.com/reel/DgXbpBdhBkg/",
+    "https://www.instagram.com/p/DgV6fqalJpl/",
     "https://www.instagram.com/reel/DgQfOiKuz8K/",
     "https://www.instagram.com/reel/DgLomFRNmyE/",
     "https://www.tiktok.com/@starttergamers/video/7712242005434305812",
     "https://www.instagram.com/reel/DgDiVzny191/",
-    "https://www.tiktok.com/@starttergamers/video/7711069995714891029",
-    "https://www.instagram.com/reel/Df8IN-hhxh8/",
-    "https://www.tiktok.com/@starttergamers/video/7710004781615533333",
-    "https://www.tiktok.com/@starttergamers/video/7709232325824875797"
+    "https://www.tiktok.com/@starttergamers/video/7711069995714891029"
   ],
   "fijados": [
     "https://www.twitch.tv/starttergamers",
     "https://www.facebook.com/reel/2324700334988065/"
   ],
   "vistas": {
-    "https://www.facebook.com/reel/2324700334988065/": 5,
-    "https://www.youtube.com/watch?v=xKgQdyQxWC8": 1610
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=xKgQdyQxWC8": "El Remake ya esta listo, visualmente es hermoso, #starttergamers #nintendo #zelda"
+    "https://www.facebook.com/reel/2324700334988065/": 5
   },
   "candidatas": [
     {
@@ -42,6 +38,27 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": 5,
       "fecha": null
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgiSm5jhL6W/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796406965
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DggBCncBDh7/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796330646
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgd8CwyR25Q/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796260917
     },
     {
       "red": "instagram",
@@ -287,27 +304,6 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794171277
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=xKgQdyQxWC8",
-      "titulo": "El Remake ya esta listo, visualmente es hermoso, #starttergamers #nintendo #zelda",
-      "vistas": 1610,
-      "fecha": 1793810157
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7704350645096123668",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793808919
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7703921097191853332",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793708907
     }
   ]
 });

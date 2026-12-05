@@ -1,26 +1,30 @@
 Dreamers.autoContenido("ladypalace", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.instagram.com/reel/DgdIb9NhK7i/",
     "https://www.instagram.com/reel/DgbJG1jMDOp/",
     "https://www.tiktok.com/@ladypalacecosplay/video/7711945451146104084",
     "https://www.instagram.com/reel/DgJixdNBOdZ/",
-    "https://www.instagram.com/reel/DgInxvlhbdF/",
-    "https://www.tiktok.com/@ladypalacecosplay/video/7711809506983922965"
+    "https://www.instagram.com/reel/DgInxvlhbdF/"
   ],
   "reserva": [
+    "https://www.tiktok.com/@ladypalacecosplay/video/7711809506983922965",
     "https://www.instagram.com/reel/DgD6D6mBSJi/",
     "https://www.tiktok.com/@ladypalacecosplay/video/7711130051764374805",
     "https://www.instagram.com/reel/Df3OXozhKRz/",
     "https://www.tiktok.com/@ladypalacecosplay/video/7709301459531189525",
     "https://www.instagram.com/p/Df04N1rlY_3/",
     "https://www.instagram.com/p/Df01ce1FSbh/",
-    "https://www.instagram.com/reel/Df0xclisID_/",
-    "https://www.instagram.com/reel/Df0vgqLh5AK/"
+    "https://www.instagram.com/reel/Df0xclisID_/"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@ladypalacecosplay/video/7016374198860170245": "@ladypalacecosplay 3910 seguidores, 497 siguiendo, 220.2k me gusta: no te pierdas los geni"
-  },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgdIb9NhK7i/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796233860
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgbJG1jMDOp/",
@@ -293,13 +297,6 @@ Dreamers.autoContenido("ladypalace", {
       "titulo": "",
       "vistas": null,
       "fecha": 1758553580
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@ladypalacecosplay/video/7016374198860170245",
-      "titulo": "@ladypalacecosplay 3910 seguidores, 497 siguiendo, 220.2k me gusta: no te pierdas los geni",
-      "vistas": null,
-      "fecha": 1633626920
     }
   ]
 });

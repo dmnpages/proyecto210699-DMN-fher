@@ -1,5 +1,5 @@
 Dreamers.autoContenido("itssomau", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
     "https://www.instagram.com/reel/Dgd0GSEgypr/",
     "https://www.instagram.com/reel/DgaQl6CAYMV/",

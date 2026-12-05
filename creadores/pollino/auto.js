@@ -1,36 +1,40 @@
 Dreamers.autoContenido("pollino", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.youtube.com/watch?v=1DJ4GJYlSzc",
+    "https://www.youtube.com/watch?v=VFKIyXwTxRU",
+    "https://www.youtube.com/watch?v=LtJF7nZPYM8",
     "https://www.youtube.com/watch?v=JVs9P9Bkod0",
-    "https://www.youtube.com/watch?v=6fK8CdnJ3wg",
-    "https://www.youtube.com/watch?v=lMrFmWdES9s",
-    "https://www.youtube.com/watch?v=0MrTaNlUa6E",
-    "https://www.youtube.com/watch?v=DMSrr3P01Uk"
+    "https://www.youtube.com/watch?v=6fK8CdnJ3wg"
   ],
   "reserva": [
+    "https://www.youtube.com/watch?v=lMrFmWdES9s",
+    "https://www.youtube.com/watch?v=0MrTaNlUa6E",
+    "https://www.youtube.com/watch?v=DMSrr3P01Uk",
     "https://www.youtube.com/watch?v=4aoKXNwGrOI",
     "https://www.youtube.com/watch?v=qHdnHBV8Wbg",
     "https://www.youtube.com/watch?v=37s_L2KNrrk",
     "https://www.youtube.com/watch?v=1bCvJJoqft8",
-    "https://www.tiktok.com/@pollinot/video/7711959369499413781",
-    "https://www.tiktok.com/@pollinot/video/7710663699576507669",
-    "https://www.tiktok.com/@pollinot/video/7710636510541876501",
-    "https://www.tiktok.com/@pollinot/video/7709731472294350086"
+    "https://www.tiktok.com/@pollinot/video/7711959369499413781"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=JVs9P9Bkod0": 151,
-    "https://www.youtube.com/watch?v=6fK8CdnJ3wg": 219,
+    "https://www.youtube.com/watch?v=1DJ4GJYlSzc": 216,
+    "https://www.youtube.com/watch?v=VFKIyXwTxRU": 238,
+    "https://www.youtube.com/watch?v=LtJF7nZPYM8": 1215,
+    "https://www.youtube.com/watch?v=JVs9P9Bkod0": 458,
+    "https://www.youtube.com/watch?v=6fK8CdnJ3wg": 323,
     "https://www.youtube.com/watch?v=lMrFmWdES9s": 609,
-    "https://www.youtube.com/watch?v=0MrTaNlUa6E": 12899,
+    "https://www.youtube.com/watch?v=0MrTaNlUa6E": 13640,
     "https://www.youtube.com/watch?v=DMSrr3P01Uk": 206,
     "https://www.youtube.com/watch?v=4aoKXNwGrOI": 349,
     "https://www.youtube.com/watch?v=qHdnHBV8Wbg": 502,
     "https://www.youtube.com/watch?v=37s_L2KNrrk": 1221,
-    "https://www.youtube.com/watch?v=1bCvJJoqft8": 217,
-    "https://www.facebook.com/PollinoYouTube/videos/1705113894503042/": 4,
-    "https://www.facebook.com/reel/1723282352554071/": 1
+    "https://www.youtube.com/watch?v=1bCvJJoqft8": 217
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=1DJ4GJYlSzc": "Monitor LG UltraGear G5 / 200Hz",
+    "https://www.youtube.com/watch?v=VFKIyXwTxRU": "Cómo se usa este puerto USB del Nintendo Switch?",
+    "https://www.youtube.com/watch?v=LtJF7nZPYM8": "Regleta CDP / Cuidado al comprar su regleta multicontacto",
     "https://www.youtube.com/watch?v=JVs9P9Bkod0": "Cómo cambiar un código de juego Global en Ubisoft Conect?",
     "https://www.youtube.com/watch?v=6fK8CdnJ3wg": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX / Parte 5",
     "https://www.youtube.com/watch?v=lMrFmWdES9s": "Un Suscriptor me regaló Silent Hill 2 en código digital / Cómo reclamarlo en Steam ?",
@@ -44,16 +48,37 @@ Dreamers.autoContenido("pollino", {
   "candidatas": [
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=1DJ4GJYlSzc",
+      "titulo": "Monitor LG UltraGear G5 / 200Hz",
+      "vistas": 216,
+      "fecha": 1796396418
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=VFKIyXwTxRU",
+      "titulo": "Cómo se usa este puerto USB del Nintendo Switch?",
+      "vistas": 238,
+      "fecha": 1796310003
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=LtJF7nZPYM8",
+      "titulo": "Regleta CDP / Cuidado al comprar su regleta multicontacto",
+      "vistas": 1215,
+      "fecha": 1796223601
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=JVs9P9Bkod0",
       "titulo": "Cómo cambiar un código de juego Global en Ubisoft Conect?",
-      "vistas": 151,
+      "vistas": 458,
       "fecha": 1796179425
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=6fK8CdnJ3wg",
       "titulo": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX / Parte 5",
-      "vistas": 219,
+      "vistas": 323,
       "fecha": 1796083235
     },
     {
@@ -67,7 +92,7 @@ Dreamers.autoContenido("pollino", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=0MrTaNlUa6E",
       "titulo": "Es cierto que GTA VI se juega mejor en Xbox?  -Vamos a probar",
-      "vistas": 12899,
+      "vistas": 13640,
       "fecha": 1795710021
     },
     {
@@ -134,6 +159,13 @@ Dreamers.autoContenido("pollino", {
       "fecha": 1795061741
     },
     {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Df1JjaqP51U/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1794892268
+    },
+    {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@pollinot/video/7707329755539836181",
       "titulo": "",
@@ -183,6 +215,20 @@ Dreamers.autoContenido("pollino", {
       "fecha": 1793243521
     },
     {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/De8dl8rvAUV/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1792990172
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/De8dbvSvAHx/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1792990089
+    },
+    {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@pollinot/video/7700218337556516117",
       "titulo": "",
@@ -225,102 +271,60 @@ Dreamers.autoContenido("pollino", {
       "fecha": 1791646009
     },
     {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7450763309999049989",
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dd68JUpvo44/",
       "titulo": "",
       "vistas": null,
-      "fecha": 1734766017
+      "fecha": 1790791598
     },
     {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7359401988624338181",
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dd67tX2Pmlc/",
       "titulo": "",
       "vistas": null,
-      "fecha": 1713494301
+      "fecha": 1790791369
     },
     {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7306724112171420933",
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dd0Hz5RvNWQ/",
       "titulo": "",
       "vistas": null,
-      "fecha": 1701229278
+      "fecha": 1790562833
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=VOESKAs07EQ",
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dd0Hlrav-o4/",
       "titulo": "",
       "vistas": null,
-      "fecha": null
+      "fecha": 1790562717
     },
     {
-      "red": "facebook",
-      "url": "https://www.facebook.com/PollinoYouTube/videos/1705113894503042/",
-      "titulo": "",
-      "vistas": 4,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=6Pi97Okk_Hg",
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dd0HXCwv8N6/",
       "titulo": "",
       "vistas": null,
-      "fecha": null
+      "fecha": 1790562597
     },
     {
-      "red": "facebook",
-      "url": "https://www.facebook.com/reel/1723282352554071/",
-      "titulo": "",
-      "vistas": 1,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=FgPcTqNGB2I",
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dcl6vM6v4zu/",
       "titulo": "",
       "vistas": null,
-      "fecha": null
+      "fecha": 1787938733
     },
     {
-      "red": "facebook",
-      "url": "https://www.facebook.com/reel/1134834719312899/",
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DcgjSmBvIZl/",
       "titulo": "",
       "vistas": null,
-      "fecha": null
+      "fecha": 1787758668
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=ugTXiqbhSDo",
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DcgjO9fPYH3/",
       "titulo": "",
       "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=oRmcvhdAlgU",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=5J1fs-RBG88",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=qQzmyBnMVLs",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=5CQaALqg-Ks",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
+      "fecha": 1787758638
     }
   ]
 });

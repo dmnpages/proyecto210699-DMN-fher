@@ -1,31 +1,31 @@
 Dreamers.autoContenido("marmota-geek", {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.instagram.com/reel/DgeSwtVxID0/",
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk",
     "https://www.instagram.com/reel/DgQh7KBharC/",
     "https://www.youtube.com/watch?v=pg2DqVmnRbE",
-    "https://www.tiktok.com/@marmotageek/video/7711752474008309013",
-    "https://www.instagram.com/reel/DgINqJhRVl3/"
+    "https://www.tiktok.com/@marmotageek/video/7711752474008309013"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgINqJhRVl3/",
     "https://www.instagram.com/reel/DgGfs26BzBg/",
     "https://www.tiktok.com/@marmotageek/video/7708250370631306497",
     "https://www.instagram.com/reel/Dfv6hjeKn9Y/",
     "https://www.youtube.com/watch?v=zqC6HuSzaww",
     "https://www.tiktok.com/@marmotageek/video/7691673900631067956",
     "https://www.instagram.com/reel/Dd85KvCqQ8D/",
-    "https://www.instagram.com/reel/Dd4xeXZKWR-/",
-    "https://www.tiktok.com/@marmotageek/video/7691079054694305045"
+    "https://www.instagram.com/reel/Dd4xeXZKWR-/"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk": 1183,
-    "https://www.youtube.com/watch?v=pg2DqVmnRbE": 1792,
-    "https://www.youtube.com/watch?v=zqC6HuSzaww": 142,
+    "https://www.youtube.com/watch?v=pg2DqVmnRbE": 1793,
+    "https://www.youtube.com/watch?v=zqC6HuSzaww": 147,
     "https://www.youtube.com/watch?v=ryE1jAzjsM8": 347,
     "https://www.youtube.com/watch?v=MrTG6h3gRNw": 710,
     "https://www.youtube.com/watch?v=rFxteVW_ehU": 2019,
-    "https://www.youtube.com/watch?v=3TK4paNYZaE": 1337,
-    "https://www.youtube.com/watch?v=1cbE_TCsi0I": 2162,
+    "https://www.youtube.com/watch?v=3TK4paNYZaE": 1339,
+    "https://www.youtube.com/watch?v=1cbE_TCsi0I": 2171,
     "https://www.youtube.com/watch?v=AaXds8_7c9o": 2060
   },
   "titulos": {
@@ -40,6 +40,13 @@ Dreamers.autoContenido("marmota-geek", {
     "https://www.youtube.com/watch?v=AaXds8_7c9o": "¿Podrá ADIVINAR el Pokémon de la carta? 🃏"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgeSwtVxID0/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796272828
+    },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=T3zE3UZ7nvk",
@@ -58,7 +65,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=pg2DqVmnRbE",
       "titulo": "👏 ¡FELICIDADES, JENSEN! ¡FELICIDADES! 👏 #jensenhuang #nvidia #evangelion",
-      "vistas": 1792,
+      "vistas": 1793,
       "fecha": 1795532624
     },
     {
@@ -100,7 +107,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=zqC6HuSzaww",
       "titulo": "Cosplay Music Video - Tsunami Fest 2026",
-      "vistas": 142,
+      "vistas": 147,
       "fecha": 1794716319
     },
     {
@@ -240,7 +247,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=3TK4paNYZaE",
       "titulo": "¿Sabías que Dragon Ball se llamó “Zero y el Dragón Mágico”?",
-      "vistas": 1337,
+      "vistas": 1339,
       "fecha": 1786404607
     },
     {
@@ -261,7 +268,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1cbE_TCsi0I",
       "titulo": "¿Quién es Yamoshi, el primer Super Saiyajin Dios de Dragon Ball?",
-      "vistas": 2162,
+      "vistas": 2171,
       "fecha": 1786119375
     },
     {
@@ -312,13 +319,6 @@ Dreamers.autoContenido("marmota-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1772667014
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DVeyEI0iqkG/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1772666920
     }
   ]
 });
