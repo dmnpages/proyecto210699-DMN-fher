@@ -40,8 +40,13 @@ Dreamers.talento({
       "seguidores": "43"
     }
   ],
-  "formatos": [],
-  "ideal": [],
+  "formatos": [
+    "Streams",
+    "Videos cortos"
+  ],
+  "ideal": [
+    "Gaming"
+  ],
   "dato": {
     "valor": "7.7K",
     "texto": "Likes totales en TikTok"

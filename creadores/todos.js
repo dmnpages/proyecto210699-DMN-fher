@@ -2167,7 +2167,8 @@ Dreamers.talento({
     }
   ],
   "formatos": [
-    "Videos cortos"
+    "Videos cortos",
+    "Streams"
   ],
   "ideal": [
     "Gaming"
@@ -3102,8 +3103,13 @@ Dreamers.talento({
       "seguidores": "1.7K"
     }
   ],
-  "formatos": [],
-  "ideal": [],
+  "formatos": [
+    "Streams",
+    "Videos cortos"
+  ],
+  "ideal": [
+    "Gaming"
+  ],
   "dato": {
     "valor": "30K",
     "texto": "Likes totales en TikTok"
@@ -3153,8 +3159,13 @@ Dreamers.talento({
       "seguidores": "43"
     }
   ],
-  "formatos": [],
-  "ideal": [],
+  "formatos": [
+    "Streams",
+    "Videos cortos"
+  ],
+  "ideal": [
+    "Gaming"
+  ],
   "dato": {
     "valor": "7.7K",
     "texto": "Likes totales en TikTok"

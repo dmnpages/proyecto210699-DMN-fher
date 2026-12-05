@@ -33,7 +33,8 @@ Dreamers.talento({
     }
   ],
   "formatos": [
-    "Videos cortos"
+    "Videos cortos",
+    "Streams"
   ],
   "ideal": [
     "Gaming"
