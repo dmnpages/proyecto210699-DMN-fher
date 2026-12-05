@@ -24,9 +24,6 @@ Dreamers.autoContenido("sirmitu", {
     "https://www.tiktok.com/@sir.mitu/video/7682947508997262612",
     "https://www.tiktok.com/@sir.mitu/video/7611373185551961351"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@sir.mitu/video/7008250491931509765": ""
-  },
   "candidatas": [
     {
       "red": "instagram",

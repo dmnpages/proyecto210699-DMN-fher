@@ -23,7 +23,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@ladelpar",
-      "seguidores": "88"
+      "seguidores": "90"
     },
     {
       "plataforma": "Facebook",

@@ -23,9 +23,6 @@ Dreamers.autoContenido("catpool", {
     "https://www.tiktok.com/@catpool01/video/7697476880907160850",
     "https://www.tiktok.com/@catpool_gaming/video/7700394668894293266"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@catpool01/video/7278358956366939141": ""
-  },
   "candidatas": [
     {
       "red": "instagram",

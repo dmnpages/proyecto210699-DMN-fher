@@ -20,18 +20,18 @@ Dreamers.autoContenido("jaden-garcia", {
   "vistas": {
     "https://www.youtube.com/watch?v=IryHia3wK9w": 1236,
     "https://www.youtube.com/watch?v=VMlqsQxQNQU": 1212,
-    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1315,
+    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1317,
     "https://www.youtube.com/watch?v=H4uQDfjepuM": 448,
     "https://www.youtube.com/watch?v=hO8fiDP-kxk": 426,
     "https://www.youtube.com/watch?v=PjKdf1wHyE0": 728,
-    "https://www.youtube.com/watch?v=INjKLWVNL1Y": 3799,
-    "https://www.youtube.com/watch?v=ThwzyLjqxfQ": 657,
+    "https://www.youtube.com/watch?v=INjKLWVNL1Y": 3802,
+    "https://www.youtube.com/watch?v=ThwzyLjqxfQ": 660,
     "https://www.youtube.com/watch?v=olF99A5kKVU": 1515,
     "https://www.youtube.com/watch?v=HCYTieoTsuE": 199,
     "https://www.youtube.com/watch?v=MjhvHoC9BaY": 497,
     "https://www.youtube.com/watch?v=iDsHd2X5huk": 2508,
     "https://www.youtube.com/watch?v=zVjvK6Nx6IM": 135,
-    "https://www.youtube.com/watch?v=W-MuUy81_-A": 3714,
+    "https://www.youtube.com/watch?v=W-MuUy81_-A": 3718,
     "https://www.youtube.com/watch?v=Prbyn174CBs": 1293
   },
   "titulos": {
@@ -49,8 +49,7 @@ Dreamers.autoContenido("jaden-garcia", {
     "https://www.youtube.com/watch?v=iDsHd2X5huk": "JadenGarcia, RDJMB, Delta Mvsic - Lost (Lyric Sub Español)",
     "https://www.youtube.com/watch?v=zVjvK6Nx6IM": "Future Trap Melody #Flstudio #Beat #Flume #IMANU",
     "https://www.youtube.com/watch?v=W-MuUy81_-A": "JadenGarcia, RDJMB - On Your Face",
-    "https://www.youtube.com/watch?v=Prbyn174CBs": "Rodezel, JCBG, Saibu - BLOW (JadenGarcia Remix)",
-    "https://www.tiktok.com/@jadengarciaaaa/video/6643981825063813126": ""
+    "https://www.youtube.com/watch?v=Prbyn174CBs": "Rodezel, JCBG, Saibu - BLOW (JadenGarcia Remix)"
   },
   "candidatas": [
     {
@@ -225,7 +224,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=GfEocWeRYU0",
       "titulo": "que hice mal – JadenGarcia (Official Video) | XXV",
-      "vistas": 1315,
+      "vistas": 1317,
       "fecha": 1770769946
     },
     {
@@ -267,14 +266,14 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=INjKLWVNL1Y",
       "titulo": "ALEXA",
-      "vistas": 3799,
+      "vistas": 3802,
       "fecha": 1741716915
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ThwzyLjqxfQ",
       "titulo": "BAD BUNNY ft. RaiNao - PERFuMITO NUEVO (JadenGarcia EDIT)",
-      "vistas": 657,
+      "vistas": 660,
       "fecha": 1736109026
     },
     {
@@ -316,7 +315,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=W-MuUy81_-A",
       "titulo": "JadenGarcia, RDJMB - On Your Face",
-      "vistas": 3714,
+      "vistas": 3718,
       "fecha": 1684173080
     },
     {

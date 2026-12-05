@@ -18,9 +18,9 @@ Dreamers.autoContenido("vitta-bass", {
     "https://www.tiktok.com/@vittamusic/video/7707110087755681042"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=A_PhfZHM9W0": 566,
-    "https://www.youtube.com/watch?v=_anYn9RoWoE": 497,
-    "https://www.youtube.com/watch?v=nYxXK0jzV98": 522,
+    "https://www.youtube.com/watch?v=A_PhfZHM9W0": 567,
+    "https://www.youtube.com/watch?v=_anYn9RoWoE": 498,
+    "https://www.youtube.com/watch?v=nYxXK0jzV98": 523,
     "https://www.youtube.com/watch?v=-XmSWCewjE8": 1012,
     "https://www.youtube.com/watch?v=jwufJBJVf9k": 697,
     "https://www.youtube.com/watch?v=5NJLk0k2CN4": 825,
@@ -49,8 +49,7 @@ Dreamers.autoContenido("vitta-bass", {
     "https://www.youtube.com/watch?v=J_T1F_yUPUU": "VITTA - MOOD 3 ( video lírico)",
     "https://www.youtube.com/watch?v=KxenH6pkdGc": "VITTA - Ando 900 ( oficial video )",
     "https://www.youtube.com/watch?v=nihlfhMA2QI": "VITTA - Modo Cotto",
-    "https://www.youtube.com/watch?v=I26XSpb2HI8": "VITTA - LOLLIPOP",
-    "https://www.tiktok.com/@vittamusic/video/254036624928628736": ""
+    "https://www.youtube.com/watch?v=I26XSpb2HI8": "VITTA - LOLLIPOP"
   },
   "candidatas": [
     {
@@ -169,7 +168,7 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=A_PhfZHM9W0",
       "titulo": "SNAY & VITTA : Good Life",
-      "vistas": 566,
+      "vistas": 567,
       "fecha": 1783094740
     },
     {
@@ -197,14 +196,14 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_anYn9RoWoE",
       "titulo": "VITTA BASS - Old  School",
-      "vistas": 497,
+      "vistas": 498,
       "fecha": 1757907354
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=nYxXK0jzV98",
       "titulo": "VITTA - Grime Nic",
-      "vistas": 522,
+      "vistas": 523,
       "fecha": 1753301927
     },
     {
@@ -300,14 +299,14 @@ Dreamers.autoContenido("vitta-bass", {
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=6Zq9l4Owdos",
+      "url": "https://www.youtube.com/watch?v=kcXzelN6EnY",
       "titulo": "",
       "vistas": null,
       "fecha": null
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=kcXzelN6EnY",
+      "url": "https://www.youtube.com/watch?v=6Zq9l4Owdos",
       "titulo": "",
       "vistas": null,
       "fecha": null

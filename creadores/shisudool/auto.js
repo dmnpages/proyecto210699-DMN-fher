@@ -21,7 +21,7 @@ Dreamers.autoContenido("shisudool", {
     "https://x.com/sh1sudo0l_/status/2127879427304391126": 8,
     "https://x.com/sh1sudo0l_/status/2125756014175928777": 1102,
     "https://x.com/sh1sudo0l_/status/2117413590680445438": 1104,
-    "https://x.com/sh1sudo0l_/status/2112345476863307985": 10339,
+    "https://x.com/sh1sudo0l_/status/2112345476863307985": 10344,
     "https://x.com/sh1sudo0l_/status/2108727831706362049": 1,
     "https://x.com/sh1sudo0l_/status/2106173067940463060": 23,
     "https://x.com/sh1sudo0l_/status/2102132927987601480": 71
@@ -185,7 +185,7 @@ Dreamers.autoContenido("shisudool", {
       "red": "x",
       "url": "https://x.com/sh1sudo0l_/status/2112345476863307985",
       "titulo": "",
-      "vistas": 10339,
+      "vistas": 10344,
       "fecha": 1792457381
     },
     {

@@ -20,9 +20,6 @@ Dreamers.autoContenido("leslie-nova", {
   "vistas": {
     "https://www.tiktok.com/@xles_espinox/video/7698392248588832052": 891
   },
-  "titulos": {
-    "https://www.tiktok.com/@xles_espinox/video/6926693720864424966": ""
-  },
   "candidatas": [
     {
       "red": "tiktok",

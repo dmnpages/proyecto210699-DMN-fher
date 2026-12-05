@@ -17,9 +17,6 @@ Dreamers.autoContenido("darrell-gg", {
     "https://www.instagram.com/p/DRH3J1CEaIN/",
     "https://www.tiktok.com/@darrellig/video/7050216019399099398"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@darrellig/video/7050216019399099398": ""
-  },
   "candidatas": [
     {
       "red": "instagram",

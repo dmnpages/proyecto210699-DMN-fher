@@ -2,11 +2,15 @@ Dreamers.talento({
   "nombre": "Aritz cosplay",
   "ciudad": "Managua",
   "correo": "roroniko544@gmail.com",
-  "seguidores": "553",
+  "seguidores": "554",
   "descripcion": "Creadora de contenido y cosplayer enfocada en la cultura pop en Nicaragua, destacando por su constancia, participación en eventos y dominio en costura, maquillaje y fabricación de props. Con una audiencia propia ya consolidada, busca colaborar con otros creadores del medio, ampliar su presencia en convenciones y seguir elevando la calidad de su contenido para conectar con más personas.",
   "foto": "foto-admin.webp",
-  "posicionFoto": "50% 50%",
-  "fotoZoom": 1,
+  "seo": "",
+  "posicionFoto": "55% 45%",
+  "fotoZoom": 1.21,
+  "fotoPerfil": "foto-perfil.webp",
+  "posicionFotoPerfil": "64.16667938232422% 46%",
+  "fotoPerfilZoom": 1.3,
   "genero": "M",
   "categorias": [
     "Cosplayer",
@@ -21,13 +25,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/aritz_cosplay",
-      "clave": true,
-      "seguidores": "270"
+      "seguidores": "270",
+      "clave": true
     },
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/profile.php?id=61577870500142#",
-      "seguidores": "164"
+      "seguidores": "165"
     }
   ],
   "formatos": [
@@ -38,7 +42,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "454",
+    "valor": "455",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

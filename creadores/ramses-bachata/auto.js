@@ -17,9 +17,6 @@ Dreamers.autoContenido("ramses-bachata", {
     "https://www.tiktok.com/@ramses_lopez_1/video/7685233793199852821",
     "https://www.tiktok.com/@ramses_lopez_1/video/7685161501090417940"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@ramses_lopez_1/video/7334008533720007685": ""
-  },
   "candidatas": [
     {
       "red": "tiktok",

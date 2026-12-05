@@ -17,9 +17,6 @@ Dreamers.autoContenido("ashlys21", {
     "https://www.instagram.com/reel/DfWSl7fSsvc/",
     "https://www.instagram.com/reel/DfUwWTNSpaN/"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@ashlys21/video/6909940642237056006": ""
-  },
   "candidatas": [
     {
       "red": "instagram",

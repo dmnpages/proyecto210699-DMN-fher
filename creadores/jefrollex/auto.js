@@ -21,9 +21,9 @@ Dreamers.autoContenido("jefrollex", {
     "https://x.com/Jefrollexx/status/2125778211124478346": 9,
     "https://www.youtube.com/watch?v=xJeCniQq4qg": 265,
     "https://www.youtube.com/watch?v=leNYJHWCZkk": 564,
-    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1083,
+    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1085,
     "https://x.com/Jefrollexx/status/2121293113754800367": 104,
-    "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7256,
+    "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7262,
     "https://www.youtube.com/watch?v=7qOM-mm7mXU": 1727,
     "https://x.com/Jefrollexx/status/2113087693647163489": 23,
     "https://x.com/Jefrollexx/status/2113085547329491418": 19,
@@ -142,7 +142,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=X6vEDFYMgmc",
       "titulo": "¿Cómo ELIMINAR el RUIDO de FONDO de tu micrófono en OBS y TIKTOK LIVE STUDIO? #obs #tiktok",
-      "vistas": 1083,
+      "vistas": 1085,
       "fecha": 1794712640
     },
     {
@@ -177,7 +177,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=WlSL3yswZJQ",
       "titulo": "Naruto es mi infancia y mi todo 🍥 siempre será mi anime favorito 🍥🧡#naruto #narutoshadowri",
-      "vistas": 7256,
+      "vistas": 7262,
       "fecha": 1793482951
     },
     {
@@ -314,22 +314,22 @@ Dreamers.autoContenido("jefrollex", {
       "fecha": 1783546793
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=rdpehALVVEA",
+      "red": "facebook",
+      "url": "https://www.facebook.com/100064262915669/videos/1488154370125782/",
       "titulo": "",
       "vistas": null,
       "fecha": null
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=3Gy2Cs5V9CI",
+      "url": "https://www.youtube.com/watch?v=Fhg6ll4gZPc",
       "titulo": "",
       "vistas": null,
       "fecha": null
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=AuSMv3Qe1aI",
+      "red": "facebook",
+      "url": "https://www.facebook.com/jennifer.rizo.355/posts/pfbid02q3HVTU3YoNfMRp8RAnZH2f85LkWKiKJsmBYUUr2QDaWx2s9dEaef4E8D74mQt1Mzl",
       "titulo": "",
       "vistas": null,
       "fecha": null

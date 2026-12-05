@@ -17,9 +17,6 @@ Dreamers.autoContenido("rookie-lines", {
     "https://www.instagram.com/reel/DfzzDryhWjq/",
     "https://www.tiktok.com/@rookie.lines/video/7708807637084785938"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@rookie.lines/video/7472228204935152656": ""
-  },
   "candidatas": [
     {
       "red": "tiktok",

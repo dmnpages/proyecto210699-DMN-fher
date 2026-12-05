@@ -33,7 +33,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@indirapellas/",
-      "seguidores": "404"
+      "seguidores": "405"
     }
   ],
   "formatos": [
@@ -47,7 +47,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "274.8K",
+    "valor": "274.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

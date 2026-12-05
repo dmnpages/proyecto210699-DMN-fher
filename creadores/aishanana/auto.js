@@ -17,9 +17,6 @@ Dreamers.autoContenido("aishanana", {
     "https://www.tiktok.com/@aishananaaa/video/7703973531972930868",
     "https://www.tiktok.com/@aishananaaa/video/7700767326320332052"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@aishananaaa/video/6781164974908867590": ""
-  },
   "candidatas": [
     {
       "red": "tiktok",

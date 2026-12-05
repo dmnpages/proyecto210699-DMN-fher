@@ -17,9 +17,6 @@ Dreamers.autoContenido("bryam-contreras", {
   "fijados": [
     "https://kick.com/soybryam06c"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@soybryam06c/video/7203263976368571435": ""
-  },
   "candidatas": [
     {
       "red": "kick",

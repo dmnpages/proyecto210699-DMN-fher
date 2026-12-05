@@ -17,9 +17,6 @@ Dreamers.autoContenido("gmetall", {
     "https://www.tiktok.com/@gmetall/video/7687351041301450004",
     "https://www.tiktok.com/@gmetall/video/7686377124328017173"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@gmetall/video/6829760290486977541": ""
-  },
   "candidatas": [
     {
       "red": "tiktok",

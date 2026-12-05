@@ -32,13 +32,11 @@ Dreamers.autoContenido("karu", {
     "https://www.youtube.com/watch?v=ri5qpaWmbZM": 1257,
     "https://www.youtube.com/watch?v=u2moXxJb1qE": 1232,
     "https://www.youtube.com/watch?v=VAzAxJL9rJQ": 23,
-    "https://www.youtube.com/watch?v=RKwvqq5JYdQ": 984,
-    "https://www.facebook.com/reel/2244343023024224/": 10
+    "https://www.youtube.com/watch?v=RKwvqq5JYdQ": 984
   },
   "titulos": {
     "https://www.youtube.com/watch?v=82HbrVDE56Y": "Transmisión en vivo de Karu Z",
     "https://www.youtube.com/watch?v=Eofo_oQA27I": "Zelda Ocarina of time ONLINE",
-    "https://www.tiktok.com/@rvkaru/video/7641083360407766029": "",
     "https://www.youtube.com/watch?v=cw2HIyJkWzY": "Cocinando para mis mascotas #fyp #parati #cooking #pets #fypp",
     "https://www.youtube.com/watch?v=RTaNtGjzTik": "tunumetecabra #humor #parati #paratii #fyp",
     "https://www.youtube.com/watch?v=hx0LAbrfdHA": "El port de Twilight Princess es increíble",
@@ -51,8 +49,7 @@ Dreamers.autoContenido("karu", {
     "https://www.youtube.com/watch?v=ri5qpaWmbZM": "Extingan el internet por favor",
     "https://www.youtube.com/watch?v=u2moXxJb1qE": "suficiente internet por hoy 😓",
     "https://www.youtube.com/watch?v=VAzAxJL9rJQ": "Resident evil 9 Goddd",
-    "https://www.youtube.com/watch?v=RKwvqq5JYdQ": "Super Mario Bros en Live",
-    "https://www.tiktok.com/@karu_z/video/312176700908302336": ""
+    "https://www.youtube.com/watch?v=RKwvqq5JYdQ": "Super Mario Bros en Live"
   },
   "candidatas": [
     {
@@ -316,21 +313,21 @@ Dreamers.autoContenido("karu", {
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/reel/2244343023024224/",
-      "titulo": "",
-      "vistas": 10,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/reel/1134834719312899/",
+      "url": "https://www.facebook.com/100064262915669/videos/1488154370125782/",
       "titulo": "",
       "vistas": null,
       "fecha": null
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/roger.enrique.pravia.cruz.2025/posts/pfbid0FPFw9gDWxiniMFaKoDuNxjUzAcWKea9niwmVV9P6Vxo3oz8feguRWLkc29M34MwGl",
+      "url": "https://www.facebook.com/jennifer.rizo.355/posts/pfbid02q3HVTU3YoNfMRp8RAnZH2f85LkWKiKJsmBYUUr2QDaWx2s9dEaef4E8D74mQt1Mzl",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/yesling.tercero.33/posts/pfbid02fS6Vph2W6o7yfrdHnjuCLYzLdoLbwPBRcNRwCkqhzwGdDsx3rMp5gmrdqYFVK1t3l",
       "titulo": "",
       "vistas": null,
       "fecha": null

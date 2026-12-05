@@ -23,12 +23,12 @@ Dreamers.autoContenido("flamera", {
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": 1315,
+    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": 1320,
     "https://www.youtube.com/watch?v=as9H2wO0Mog": 1225,
     "https://www.youtube.com/watch?v=QDUHyiPKqqQ": 1095,
-    "https://www.youtube.com/watch?v=PtIV-nPYAgE": 1231,
+    "https://www.youtube.com/watch?v=PtIV-nPYAgE": 1233,
     "https://www.youtube.com/watch?v=UbiCzXAvXOs": 3022,
-    "https://www.youtube.com/watch?v=XvgqBCjKZmc": 4048
+    "https://www.youtube.com/watch?v=XvgqBCjKZmc": 4052
   },
   "titulos": {
     "https://www.youtube.com/watch?v=TI1jBZ_SPNA": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi",
@@ -85,7 +85,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=TI1jBZ_SPNA",
       "titulo": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi",
-      "vistas": 1315,
+      "vistas": 1320,
       "fecha": 1796264748
     },
     {
@@ -246,7 +246,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=PtIV-nPYAgE",
       "titulo": "Pro Controller zelda 40 aniversario  #zelda40thanniversary #procontroller #nintendoswitch2",
-      "vistas": 1231,
+      "vistas": 1233,
       "fecha": 1795228188
     },
     {
@@ -316,7 +316,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=XvgqBCjKZmc",
       "titulo": "cadena mejor cosplay Tsunamifest 2026 #cosplay #cosplayer #tsunamifest",
-      "vistas": 4048,
+      "vistas": 4052,
       "fecha": 1794968856
     }
   ]

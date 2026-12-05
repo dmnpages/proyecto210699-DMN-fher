@@ -23,9 +23,6 @@ Dreamers.autoContenido("nini", {
     "https://www.tiktok.com/@cherryjaneblossom/video/7668964273078537492",
     "https://www.tiktok.com/@cherryjaneblossom/video/7628153615370194197"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@cherryjaneblossom/video/7020469200327050246": ""
-  },
   "candidatas": [
     {
       "red": "tiktok",

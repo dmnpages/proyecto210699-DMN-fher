@@ -23,8 +23,7 @@ Dreamers.autoContenido("coleman", {
   "titulos": {
     "https://www.youtube.com/watch?v=kYIUGL4qs64": "Transmisión en vivo de colemann11",
     "https://www.youtube.com/watch?v=4R-bI1HBTCw": "ola bendiciones",
-    "https://www.youtube.com/watch?v=_ATm1GrzJ7M": "Se alejan cositas 🗣🔥🙏🏻 #asus #laptopgaming #fyp #setup #juegos",
-    "https://www.tiktok.com/@colemann_11/video/6952005389157008390": ""
+    "https://www.youtube.com/watch?v=_ATm1GrzJ7M": "Se alejan cositas 🗣🔥🙏🏻 #asus #laptopgaming #fyp #setup #juegos"
   },
   "candidatas": [
     {

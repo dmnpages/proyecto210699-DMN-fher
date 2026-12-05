@@ -1,30 +1,32 @@
 Dreamers.autoContenido("indira", {
   "actualizado": "2026-12-04",
   "elegidos": [
+    "https://www.youtube.com/watch?v=0JRAi1scCuU",
     "https://www.instagram.com/reel/Dgia9pKRCyw/",
     "https://www.instagram.com/reel/DggKyypxV9W/",
     "https://www.youtube.com/watch?v=CM3zqJjjh7I",
-    "https://www.instagram.com/reel/DgdzYcBRaeD/",
-    "https://www.instagram.com/reel/DgdVitrxRYC/"
+    "https://www.instagram.com/reel/DgdzYcBRaeD/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgdVitrxRYC/",
     "https://www.instagram.com/p/DgcLkqoB0WJ/",
     "https://www.instagram.com/p/DgbxWx1jQOR/",
     "https://www.instagram.com/reel/Dgat4omygx-/",
     "https://www.youtube.com/watch?v=wT3watiM2Uo",
     "https://www.instagram.com/reel/DgTEl9mxh3_/",
     "https://www.instagram.com/reel/DgIuNbyRq2V/",
-    "https://www.instagram.com/reel/DgGm73rs3rF/",
-    "https://www.youtube.com/watch?v=EJcj2ohZepA"
+    "https://www.instagram.com/reel/DgGm73rs3rF/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=CM3zqJjjh7I": 2781,
-    "https://www.youtube.com/watch?v=wT3watiM2Uo": 1937,
-    "https://www.youtube.com/watch?v=EJcj2ohZepA": 1229,
+    "https://www.youtube.com/watch?v=0JRAi1scCuU": 206,
+    "https://www.youtube.com/watch?v=CM3zqJjjh7I": 3346,
+    "https://www.youtube.com/watch?v=wT3watiM2Uo": 1976,
+    "https://www.youtube.com/watch?v=EJcj2ohZepA": 1230,
     "https://www.youtube.com/watch?v=Sym7Sy1VU00": 1180,
     "https://www.youtube.com/watch?v=-ec4MP_wzb0": 1570
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=0JRAi1scCuU": "te amo luck 😭 #blackclover #blackcloveredit #otaku #anime #crunchyroll #hinata #luckvoltia",
     "https://www.youtube.com/watch?v=CM3zqJjjh7I": "JAJAJA #blackclover #blackcloveredit #otaku #friki #anime #hinata #crunchyroll",
     "https://www.youtube.com/watch?v=wT3watiM2Uo": "parte 2 jaja #blackclover #blackcloveredit #anime #otaku #friki #crunchyroll",
     "https://www.youtube.com/watch?v=EJcj2ohZepA": "😀 #blackclover #blackcloveredit #astablackclover #anime #fyp #crunchyroll #otaku",
@@ -32,6 +34,13 @@ Dreamers.autoContenido("indira", {
     "https://www.youtube.com/watch?v=-ec4MP_wzb0": "¿Para vos cual es la mejor pareja?#nicaragua #anime #convenciones #otaku #friki #managua #"
   },
   "candidatas": [
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=0JRAi1scCuU",
+      "titulo": "te amo luck 😭 #blackclover #blackcloveredit #otaku #anime #crunchyroll #hinata #luckvoltia",
+      "vistas": 206,
+      "fecha": 1796435614
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dgia9pKRCyw/",
@@ -50,7 +59,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=CM3zqJjjh7I",
       "titulo": "JAJAJA #blackclover #blackcloveredit #otaku #friki #anime #hinata #crunchyroll",
-      "vistas": 2781,
+      "vistas": 3346,
       "fecha": 1796309469
     },
     {
@@ -92,7 +101,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=wT3watiM2Uo",
       "titulo": "parte 2 jaja #blackclover #blackcloveredit #anime #otaku #friki #crunchyroll",
-      "vistas": 1937,
+      "vistas": 1976,
       "fecha": 1796149575
     },
     {
@@ -120,7 +129,7 @@ Dreamers.autoContenido("indira", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=EJcj2ohZepA",
       "titulo": "😀 #blackclover #blackcloveredit #astablackclover #anime #fyp #crunchyroll #otaku",
-      "vistas": 1229,
+      "vistas": 1230,
       "fecha": 1795458530
     },
     {
@@ -304,13 +313,6 @@ Dreamers.autoContenido("indira", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794757158
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dfwz5AHRfUX/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794746693
     }
   ]
 });

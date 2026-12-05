@@ -1,10 +1,11 @@
 Dreamers.talento({
-  "nombre": "Tio_jesfry",
+  "nombre": "Tio Jesfry",
   "ciudad": "Jalapa",
   "correo": "cc7197252@gmail.com",
-  "seguidores": "2.5K",
+  "seguidores": "4.6K",
   "descripcion": "Creador de contenido que encontró en los videojuegos una forma de conectar con las personas. Es un gamer que busca entretener, compartir risas y construir una comunidad donde todos puedan sentirse parte de algo, con un estilo que combina videojuegos, personalidad y cercanía.",
   "foto": "foto-admin.webp",
+  "fundador": true,
   "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
@@ -27,17 +28,17 @@ Dreamers.talento({
     {
       "plataforma": "YouTube",
       "enlace": "https://youtube.com/@tio_jesfry?si=vbytM5v8TM2FRYmB",
-      "seguidores": "30"
+      "seguidores": "361"
     },
     {
       "plataforma": "Twitch",
       "enlace": "https://twitch.tv/tio_jesfry",
-      "seguidores": "47"
+      "seguidores": "126"
     },
     {
       "plataforma": "Kick",
       "enlace": "https://kick.com/jeffry42",
-      "seguidores": "43"
+      "seguidores": "1.7K"
     }
   ],
   "formatos": [

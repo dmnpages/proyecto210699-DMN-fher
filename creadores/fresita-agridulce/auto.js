@@ -17,9 +17,6 @@ Dreamers.autoContenido("fresita-agridulce", {
     "https://www.instagram.com/p/Dd-SALCDkng/",
     "https://www.tiktok.com/@samy.fresita/video/7691855857700670728"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@samy.fresita/video/7248271120648897541": ""
-  },
   "candidatas": [
     {
       "red": "tiktok",

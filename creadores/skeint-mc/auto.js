@@ -18,7 +18,7 @@ Dreamers.autoContenido("skeint-mc", {
     "https://www.youtube.com/watch?v=KeHa-V9TcZ4"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=wVexmndiU0k": 141,
+    "https://www.youtube.com/watch?v=wVexmndiU0k": 143,
     "https://www.youtube.com/watch?v=2Ypx2QKWAnY": 21,
     "https://www.youtube.com/watch?v=K3pmD9Lzv8c": 210,
     "https://www.youtube.com/watch?v=P7txP8LeTNg": 608,
@@ -40,7 +40,7 @@ Dreamers.autoContenido("skeint-mc", {
     "https://www.youtube.com/watch?v=XtzY9vfyScU": 1124,
     "https://www.youtube.com/watch?v=FoOdmXHuNP8": 935,
     "https://www.youtube.com/watch?v=opmE-j6JMwA": 486,
-    "https://www.youtube.com/watch?v=MxS7YPgfVMk": 1294,
+    "https://www.youtube.com/watch?v=MxS7YPgfVMk": 1310,
     "https://www.youtube.com/watch?v=cIK9BW2LJBA": 1289,
     "https://x.com/Skeint_MC/status/2070608592026337527": 16,
     "https://x.com/Skeint_MC/status/2070607500311724077": 19,
@@ -70,7 +70,7 @@ Dreamers.autoContenido("skeint-mc", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=wVexmndiU0k",
       "titulo": "Pin Gratis de Clash Royale en la Supercell Store",
-      "vistas": 141,
+      "vistas": 143,
       "fecha": 1795810897
     },
     {
@@ -280,7 +280,7 @@ Dreamers.autoContenido("skeint-mc", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=MxS7YPgfVMk",
       "titulo": "La Brawl Señal🗣️ #brawlstars",
-      "vistas": 1294,
+      "vistas": 1310,
       "fecha": 1783225019
     },
     {

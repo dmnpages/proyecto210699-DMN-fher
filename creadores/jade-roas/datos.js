@@ -1,6 +1,6 @@
 Dreamers.talento({
-  "nombre": "Jade Roas",
-  "ciudad": "Estelí, Estelí",
+  "nombre": "Jade Road",
+  "ciudad": "Estelí",
   "correo": "zjade1516@gmail.com",
   "seguidores": "1.7K",
   "descripcion": "Creadora de contenido y VTuber dedicada a las transmisiones en vivo en TikTok, enfocada principalmente en gameplays de Fortnite y Roblox.",

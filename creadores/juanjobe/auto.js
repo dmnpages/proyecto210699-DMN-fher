@@ -17,9 +17,6 @@ Dreamers.autoContenido("juanjobe", {
     "https://www.tiktok.com/@juanjobe_/video/7595673683964808459",
     "https://www.tiktok.com/@juanjobe_/video/7591691383287647499"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@juanjobe_/video/6958947686955369478": ""
-  },
   "candidatas": [
     {
       "red": "tiktok",

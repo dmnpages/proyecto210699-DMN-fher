@@ -6,8 +6,8 @@ Dreamers.talento({
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
-  "posicionFoto": "58.12498092651367% 64.0000228881836%",
-  "fotoZoom": 1.6,
+  "posicionFoto": "59.083320617675795% 67.00000000000001%",
+  "fotoZoom": 1.3200000000000003,
   "genero": "H",
   "categorias": [
     "Cosplayer"

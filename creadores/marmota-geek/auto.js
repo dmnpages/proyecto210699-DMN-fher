@@ -18,14 +18,14 @@ Dreamers.autoContenido("marmota-geek", {
     "https://www.instagram.com/reel/Dd4xeXZKWR-/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=T3zE3UZ7nvk": 1183,
+    "https://www.youtube.com/watch?v=T3zE3UZ7nvk": 1184,
     "https://www.youtube.com/watch?v=pg2DqVmnRbE": 1793,
-    "https://www.youtube.com/watch?v=zqC6HuSzaww": 147,
+    "https://www.youtube.com/watch?v=zqC6HuSzaww": 148,
     "https://www.youtube.com/watch?v=ryE1jAzjsM8": 347,
     "https://www.youtube.com/watch?v=MrTG6h3gRNw": 710,
     "https://www.youtube.com/watch?v=rFxteVW_ehU": 2019,
     "https://www.youtube.com/watch?v=3TK4paNYZaE": 1339,
-    "https://www.youtube.com/watch?v=1cbE_TCsi0I": 2171,
+    "https://www.youtube.com/watch?v=1cbE_TCsi0I": 2172,
     "https://www.youtube.com/watch?v=AaXds8_7c9o": 2060
   },
   "titulos": {
@@ -51,7 +51,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=T3zE3UZ7nvk",
       "titulo": "Ramayana: ¿la epopeya india que por fin compite con Hollywood?",
-      "vistas": 1183,
+      "vistas": 1184,
       "fecha": 1795811719
     },
     {
@@ -107,7 +107,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=zqC6HuSzaww",
       "titulo": "Cosplay Music Video - Tsunami Fest 2026",
-      "vistas": 147,
+      "vistas": 148,
       "fecha": 1794716319
     },
     {
@@ -268,7 +268,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1cbE_TCsi0I",
       "titulo": "¿Quién es Yamoshi, el primer Super Saiyajin Dios de Dragon Ball?",
-      "vistas": 2171,
+      "vistas": 2172,
       "fecha": 1786119375
     },
     {

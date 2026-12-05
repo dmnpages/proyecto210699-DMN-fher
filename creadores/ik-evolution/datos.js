@@ -5,6 +5,10 @@ Dreamers.talento({
   "seguidores": "16.5K",
   "descripcion": "Creador de contenido y pódcast enfocado en expandir su audiencia. Su objetivo principal es lograr que su trabajo llegue a más personas y dar a conocer sus proyectos a un público más amplio.",
   "foto": "foto-admin.webp",
+  "seo": {
+    "posicion": "73.5% 50.0%",
+    "zoom": 1
+  },
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "H",
@@ -16,8 +20,8 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@lkevolutionelchelelokera",
-      "clave": true,
-      "seguidores": "9.8K"
+      "seguidores": "9.8K",
+      "clave": true
     },
     {
       "plataforma": "Facebook",
@@ -36,9 +40,5 @@ Dreamers.talento({
     "valor": "19.5K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": [],
-  "seo": {
-    "posicion": "73.5% 50.0%",
-    "zoom": 1
-  }
+  "frames": []
 });

@@ -42,13 +42,13 @@ Dreamers.autoContenido("tanooki", {
     "https://www.youtube.com/watch?v=JazISX-sYQ0": "A las 3 de la mañana explorando el nether#minecraft #minecraftshorts #minecraftmemes #gami",
     "https://www.youtube.com/watch?v=7FoJHOFtl0s": "Ustedes tienen una skin rara? #minecraft Jugando con seguidores #minecraftshorts #minecraf",
     "https://www.youtube.com/watch?v=h2pn9WSojgc": "Mi primera vez en un Server de Minecraft #minecraft #minecraftshorts #minecraftjava #gamer",
-    "https://www.youtube.com/watch?v=Oz1IYMxYEG8": "Les gusta? Minecraft Prizma Visuals Minecraft Actions & stuff🌸#minecraft #minecraftshorts ",
+    "https://www.youtube.com/watch?v=Oz1IYMxYEG8": "Les gusta? Minecraft Prizma Visuals Minecraft Actions & stuff🌸#minecraft #minecraftshorts",
     "https://www.youtube.com/watch?v=_iwAZvPtB6o": "Mi primer día en un Server Privado de Minecraft👀| 🏡 Union Latina EP. 1",
     "https://www.youtube.com/watch?v=tKbVFrxhLFg": "Quedaron 👁👄👁 Son Bienvenidos al server de Minecraft 🌸 Union Latina 🌸 #minecraft  #minecraf",
     "https://www.youtube.com/watch?v=F45HCzL6TNs": "Mods de terror de Minecraft #minecraft #minecraftmemes #minecraftshorts #gamergirl #minecr",
     "https://www.youtube.com/watch?v=rAbR_is8_YA": "Mods de miedo en Minecraft Bedrock #minecraft #minecraftshorts #minecraftbuilding #gamergi",
     "https://www.youtube.com/watch?v=94LxZWVC43A": "Te puedes unir a la partida si estas en el live de minecraft! #minecraft #minecraftmemes #",
-    "https://www.youtube.com/watch?v=TGC3M78z8uU": "Iguanas en minecraft! Mod Naturalist 2.0 #minecraft #minecraftmod #minecraftbedrockediton ",
+    "https://www.youtube.com/watch?v=TGC3M78z8uU": "Iguanas en minecraft! Mod Naturalist 2.0 #minecraft #minecraftmod #minecraftbedrockediton",
     "https://www.youtube.com/watch?v=w-omg5JO6Uk": "Cual shader me recomiendan? para Java o Bedrock👀 #minecraft #minecraftshorts #minecraftsha"
   },
   "candidatas": [
@@ -251,7 +251,7 @@ Dreamers.autoContenido("tanooki", {
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Oz1IYMxYEG8",
-      "titulo": "Les gusta? Minecraft Prizma Visuals Minecraft Actions & stuff🌸#minecraft #minecraftshorts ",
+      "titulo": "Les gusta? Minecraft Prizma Visuals Minecraft Actions & stuff🌸#minecraft #minecraftshorts",
       "vistas": 1043,
       "fecha": 1783586195
     },
@@ -293,7 +293,7 @@ Dreamers.autoContenido("tanooki", {
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=TGC3M78z8uU",
-      "titulo": "Iguanas en minecraft! Mod Naturalist 2.0 #minecraft #minecraftmod #minecraftbedrockediton ",
+      "titulo": "Iguanas en minecraft! Mod Naturalist 2.0 #minecraft #minecraftmod #minecraftbedrockediton",
       "vistas": 40,
       "fecha": 1781930717
     },
@@ -320,7 +320,7 @@ Dreamers.autoContenido("tanooki", {
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/reel/967662525824421/",
+      "url": "https://www.facebook.com/100064262915669/videos/1488154370125782/",
       "titulo": "",
       "vistas": null,
       "fecha": null

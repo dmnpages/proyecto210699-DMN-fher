@@ -24,9 +24,6 @@ Dreamers.autoContenido("neylis", {
     "https://www.tiktok.com/@_neylis_0/video/7616926343439125778",
     "https://www.tiktok.com/@_neylis_0/video/7704852496937798919"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@_neylis_0/video/6559256275292438533": ""
-  },
   "candidatas": [
     {
       "red": "instagram",

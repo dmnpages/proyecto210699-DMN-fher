@@ -17,9 +17,6 @@ Dreamers.autoContenido("doggiman", {
     "https://www.instagram.com/reel/DfgGT4xAS5X/",
     "https://www.tiktok.com/@doggiman7/video/7705969324569267476"
   ],
-  "titulos": {
-    "https://www.tiktok.com/@doggiman7/video/6672050141291921414": ""
-  },
   "candidatas": [
     {
       "red": "instagram",

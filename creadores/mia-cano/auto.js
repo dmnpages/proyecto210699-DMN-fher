@@ -17,10 +17,6 @@ Dreamers.autoContenido("mia-cano", {
     "https://www.tiktok.com/@miacano0/video/7708311754945629460",
     "https://www.instagram.com/reel/Dfv2vRZtIMK/"
   ],
-  "vistas": {
-    "https://www.facebook.com/rini.cano/posts/pfbid0212rq7tvehFMwnnAFAQm7HuKeW6u3BQsB6t1UqjXm67JqX4eC3Ls7isUgXquDeH7nl": 1,
-    "https://www.facebook.com/rini.cano/posts/pfbid034aW234Z1YX2Zxg7yyiTKQ51PY7g9fmmTnWEutABCo8nejFJQGiRmv7qhteUk5pHbl": 23
-  },
   "candidatas": [
     {
       "red": "tiktok",
@@ -276,23 +272,30 @@ Dreamers.autoContenido("mia-cano", {
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/rini.cano/posts/pfbid0212rq7tvehFMwnnAFAQm7HuKeW6u3BQsB6t1UqjXm67JqX4eC3Ls7isUgXquDeH7nl",
-      "titulo": "",
-      "vistas": 1,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/reel/1134834719312899/",
+      "url": "https://www.facebook.com/100064262915669/videos/1488154370125782/",
       "titulo": "",
       "vistas": null,
       "fecha": null
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/rini.cano/posts/pfbid034aW234Z1YX2Zxg7yyiTKQ51PY7g9fmmTnWEutABCo8nejFJQGiRmv7qhteUk5pHbl",
+      "url": "https://www.facebook.com/jennifer.rizo.355/posts/pfbid02q3HVTU3YoNfMRp8RAnZH2f85LkWKiKJsmBYUUr2QDaWx2s9dEaef4E8D74mQt1Mzl",
       "titulo": "",
-      "vistas": 23,
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/yesling.tercero.33/posts/pfbid02fS6Vph2W6o7yfrdHnjuCLYzLdoLbwPBRcNRwCkqhzwGdDsx3rMp5gmrdqYFVK1t3l",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/kelly.belen/posts/pfbid02WXkSVEzxvwtSnDvFKdRLiq2U6CB43VCf6FCQ9b55MbpfLgTwJbHuvcjnb1riqWbhl",
+      "titulo": "",
+      "vistas": null,
       "fecha": null
     }
   ]
