@@ -597,6 +597,7 @@
   // La primera vez, FormSubmit manda un correo de activación a esa dirección: hay que abrirlo y confirmar.
   D.envio = D.envio || { correo: 'contacto@dreamersmedianicaragua.com', servicio: 'https://formsubmit.co/ajax/' };
   var _enviando = false, _ultimo = { clave: '', t: 0 };
+  try { var _g = JSON.parse(sessionStorage.getItem('dmn-ultimo-envio') || 'null'); if (_g && _g.clave) _ultimo = _g; } catch (_e) {}   // el anti-reenvío sobrevive a recargar la página
   // opciones: { para, asunto, texto, nombre, responderA, cc, archivos: [{blob, nombre}], minimo }
   // Devuelve una promesa: { ok: true, conArchivos: bool } o { ok: false, motivo: 'vacio' | 'repetido' | 'enviando' | 'red' | 'servicio' }.
   // Envía cada archivo como formulario multipart nativo dentro de un iframe invisible (sin salir de la página).
@@ -671,7 +672,7 @@
       return D.enviarArchivos({ para: o.para, asunto: o.asunto, nombre: o.nombre, responderA: o.responderA, archivos: archivos }).then(function (todos) { return { ok: true, conArchivos: todos }; });
     });
     return p.catch(function () { return { ok: false, motivo: 'red' }; }).then(function (r) {
-      _enviando = false; if (r.ok) _ultimo = { clave: clave, t: Date.now() }; return r;
+      _enviando = false; if (r.ok) { _ultimo = { clave: clave, t: Date.now() }; try { sessionStorage.setItem('dmn-ultimo-envio', JSON.stringify(_ultimo)); } catch (_e) {} } return r;
     });
   };
   D.cargarFormulario = function () {   // sin caché larga: el cambio se nota a los pocos segundos

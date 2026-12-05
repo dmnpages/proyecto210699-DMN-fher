@@ -18,7 +18,7 @@ Dreamers.autoContenido("doggiman", {
     "https://www.tiktok.com/@doggiman7/video/7705969324569267476"
   ],
   "titulos": {
-    "https://www.tiktok.com/@doggiman7/video/6672050141291921414": "@doggiman7 1623 seguidores, 906 siguiendo, 47.1k me gusta: no te pierdas los geniales víde"
+    "https://www.tiktok.com/@doggiman7/video/6672050141291921414": ""
   },
   "candidatas": [
     {
@@ -290,7 +290,7 @@ Dreamers.autoContenido("doggiman", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@doggiman7/video/6672050141291921414",
-      "titulo": "@doggiman7 1623 seguidores, 906 siguiendo, 47.1k me gusta: no te pierdas los geniales víde",
+      "titulo": "",
       "vistas": null,
       "fecha": 1553457728
     }

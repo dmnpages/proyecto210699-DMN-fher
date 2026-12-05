@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Pollino",
   "ciudad": "Ocotal",
   "correo": "ciprianochavarria@gmail.com",
-  "seguidores": "205.2K",
+  "seguidores": "205.6K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -28,7 +28,7 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/PollinoYouTube",
-      "seguidores": "27K"
+      "seguidores": "27.4K"
     },
     {
       "plataforma": "Instagram",

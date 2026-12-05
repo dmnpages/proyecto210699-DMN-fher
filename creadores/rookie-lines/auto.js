@@ -18,7 +18,7 @@ Dreamers.autoContenido("rookie-lines", {
     "https://www.tiktok.com/@rookie.lines/video/7708807637084785938"
   ],
   "titulos": {
-    "https://www.tiktok.com/@rookie.lines/video/7472228204935152656": "@rookie.lines 1238 seguidores, 157 siguiendo, 19.3k me gusta: no te pierdas los geniales v"
+    "https://www.tiktok.com/@rookie.lines/video/7472228204935152656": ""
   },
   "candidatas": [
     {
@@ -276,7 +276,7 @@ Dreamers.autoContenido("rookie-lines", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@rookie.lines/video/7472228204935152656",
-      "titulo": "@rookie.lines 1238 seguidores, 157 siguiendo, 19.3k me gusta: no te pierdas los geniales v",
+      "titulo": "",
       "vistas": null,
       "fecha": 1739763702
     }

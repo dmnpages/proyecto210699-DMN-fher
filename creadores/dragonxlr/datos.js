@@ -46,7 +46,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@dragonxlrgames",
-      "seguidores": "399"
+      "seguidores": "400"
     }
   ],
   "formatos": [

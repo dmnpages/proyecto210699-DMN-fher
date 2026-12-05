@@ -25,7 +25,7 @@ Dreamers.autoContenido("neylis", {
     "https://www.tiktok.com/@_neylis_0/video/7704852496937798919"
   ],
   "titulos": {
-    "https://www.tiktok.com/@_neylis_0/video/6559256275292438533": "@_neylis_0 1193 seguidores, 365 siguiendo, 49.7k me gusta: no te pierdas los geniales víde"
+    "https://www.tiktok.com/@_neylis_0/video/6559256275292438533": ""
   },
   "candidatas": [
     {
@@ -199,7 +199,7 @@ Dreamers.autoContenido("neylis", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@_neylis_0/video/6559256275292438533",
-      "titulo": "@_neylis_0 1193 seguidores, 365 siguiendo, 49.7k me gusta: no te pierdas los geniales víde",
+      "titulo": "",
       "vistas": null,
       "fecha": 1527195860
     }

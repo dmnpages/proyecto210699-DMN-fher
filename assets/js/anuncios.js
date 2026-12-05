@@ -1,12 +1,12 @@
 /* Anuncios de Google AdSense: se colocan donde lo indica el panel (admin → Anuncios, guardado en config/anuncios.js).
-   - Solo aparecen en inicio, creadores, perfiles, nosotros y contacto (nunca en /unete ni en el 404).
+   - Solo aparecen en la página de inicio. En cualquier otra página (creadores, perfiles, nosotros, contacto, /unete, 404) no se carga nada de publicidad.
    - En tu computadora (localhost) NO se carga AdSense: cada espacio sale como una caja de prueba con su nombre.
      Con ?anuncios=mapa se ven también los apagados. Así puedes ver dónde quedará cada uno sin riesgo de clics propios. */
 (function () {
   'use strict';
   var D = window.Dreamers;
   if (!D) return;
-  var PAGINAS = { inicio: 1, talentos: 1, perfil: 1, nosotros: 1, contacto: 1 };
+  var PAGINAS = { inicio: 1 };
   var ALTO = { auto: 120, horizontal: 90, rectangulo: 250, articulo: 160 };
   var local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) || location.protocol === 'file:';
   var verTodo = local && /[?&]anuncios=mapa(&|$)/.test(location.search);

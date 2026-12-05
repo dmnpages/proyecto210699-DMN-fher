@@ -20,13 +20,13 @@ Dreamers.autoContenido("ik-evolution", {
     "https://www.facebook.com/vladimirivan.calderalovo/posts/pfbid02fT57Jkas2Fn6go8hvijnzcPSoZYcSkVMDghwP1PLTLwcubZPQvakpnSdthjDLabhl": 2
   },
   "titulos": {
-    "https://www.tiktok.com/@lkevolutionelchelelokera/video/7196038003150898181": "@lkevolutionelchelelokera 9830 seguidores, 8568 siguiendo, 19.5k me gusta: no te pierdas l"
+    "https://www.tiktok.com/@lkevolutionelchelelokera/video/7196038003150898181": ""
   },
   "candidatas": [
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@lkevolutionelchelelokera/video/7196038003150898181",
-      "titulo": "@lkevolutionelchelelokera 9830 seguidores, 8568 siguiendo, 19.5k me gusta: no te pierdas l",
+      "titulo": "",
       "vistas": null,
       "fecha": 1675458160
     },

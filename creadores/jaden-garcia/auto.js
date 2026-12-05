@@ -50,7 +50,7 @@ Dreamers.autoContenido("jaden-garcia", {
     "https://www.youtube.com/watch?v=zVjvK6Nx6IM": "Future Trap Melody #Flstudio #Beat #Flume #IMANU",
     "https://www.youtube.com/watch?v=W-MuUy81_-A": "JadenGarcia, RDJMB - On Your Face",
     "https://www.youtube.com/watch?v=Prbyn174CBs": "Rodezel, JCBG, Saibu - BLOW (JadenGarcia Remix)",
-    "https://www.tiktok.com/@jadengarciaaaa/video/6643981825063813126": "@jadengarciaaaa 42.9k seguidores, 7012 siguiendo, 598.9k me gusta: no te pierdas los genia"
+    "https://www.tiktok.com/@jadengarciaaaa/video/6643981825063813126": ""
   },
   "candidatas": [
     {
@@ -329,7 +329,7 @@ Dreamers.autoContenido("jaden-garcia", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@jadengarciaaaa/video/6643981825063813126",
-      "titulo": "@jadengarciaaaa 42.9k seguidores, 7012 siguiendo, 598.9k me gusta: no te pierdas los genia",
+      "titulo": "",
       "vistas": null,
       "fecha": 1546922564
     }

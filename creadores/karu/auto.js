@@ -38,7 +38,7 @@ Dreamers.autoContenido("karu", {
   "titulos": {
     "https://www.youtube.com/watch?v=82HbrVDE56Y": "Transmisión en vivo de Karu Z",
     "https://www.youtube.com/watch?v=Eofo_oQA27I": "Zelda Ocarina of time ONLINE",
-    "https://www.tiktok.com/@rvkaru/video/7641083360407766029": "@rvkaru 639 seguidores, 114 siguiendo, 56.9k me gusta: no te pierdas los geniales vídeos c",
+    "https://www.tiktok.com/@rvkaru/video/7641083360407766029": "",
     "https://www.youtube.com/watch?v=cw2HIyJkWzY": "Cocinando para mis mascotas #fyp #parati #cooking #pets #fypp",
     "https://www.youtube.com/watch?v=RTaNtGjzTik": "tunumetecabra #humor #parati #paratii #fyp",
     "https://www.youtube.com/watch?v=hx0LAbrfdHA": "El port de Twilight Princess es increíble",
@@ -52,7 +52,7 @@ Dreamers.autoContenido("karu", {
     "https://www.youtube.com/watch?v=u2moXxJb1qE": "suficiente internet por hoy 😓",
     "https://www.youtube.com/watch?v=VAzAxJL9rJQ": "Resident evil 9 Goddd",
     "https://www.youtube.com/watch?v=RKwvqq5JYdQ": "Super Mario Bros en Live",
-    "https://www.tiktok.com/@karu_z/video/312176700908302336": "@karu_z 875 seguidores, 1144 siguiendo, 10.3k me gusta: no te pierdas los geniales vídeos "
+    "https://www.tiktok.com/@karu_z/video/312176700908302336": ""
   },
   "candidatas": [
     {
@@ -212,7 +212,7 @@ Dreamers.autoContenido("karu", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@rvkaru/video/7641083360407766029",
-      "titulo": "@rvkaru 639 seguidores, 114 siguiendo, 56.9k me gusta: no te pierdas los geniales vídeos c",
+      "titulo": "",
       "vistas": null,
       "fecha": 1779078357
     },
@@ -310,7 +310,7 @@ Dreamers.autoContenido("karu", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@karu_z/video/312176700908302336",
-      "titulo": "@karu_z 875 seguidores, 1144 siguiendo, 10.3k me gusta: no te pierdas los geniales vídeos ",
+      "titulo": "",
       "vistas": null,
       "fecha": null
     },

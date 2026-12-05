@@ -24,7 +24,7 @@ Dreamers.autoContenido("coleman", {
     "https://www.youtube.com/watch?v=kYIUGL4qs64": "Transmisión en vivo de colemann11",
     "https://www.youtube.com/watch?v=4R-bI1HBTCw": "ola bendiciones",
     "https://www.youtube.com/watch?v=_ATm1GrzJ7M": "Se alejan cositas 🗣🔥🙏🏻 #asus #laptopgaming #fyp #setup #juegos",
-    "https://www.tiktok.com/@colemann_11/video/6952005389157008390": "@colemann_11 2670 seguidores, 1676 siguiendo, 255.6k me gusta: no te pierdas los geniales "
+    "https://www.tiktok.com/@colemann_11/video/6952005389157008390": ""
   },
   "candidatas": [
     {
@@ -198,7 +198,7 @@ Dreamers.autoContenido("coleman", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@colemann_11/video/6952005389157008390",
-      "titulo": "@colemann_11 2670 seguidores, 1676 siguiendo, 255.6k me gusta: no te pierdas los geniales ",
+      "titulo": "",
       "vistas": null,
       "fecha": 1618639889
     }

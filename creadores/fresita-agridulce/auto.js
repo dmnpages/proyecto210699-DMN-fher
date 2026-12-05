@@ -18,7 +18,7 @@ Dreamers.autoContenido("fresita-agridulce", {
     "https://www.tiktok.com/@samy.fresita/video/7691855857700670728"
   ],
   "titulos": {
-    "https://www.tiktok.com/@samy.fresita/video/7248271120648897541": "@samy.fresita 566 seguidores, 5333 siguiendo, 1501 me gusta: no te pierdas los geniales ví"
+    "https://www.tiktok.com/@samy.fresita/video/7248271120648897541": ""
   },
   "candidatas": [
     {
@@ -220,7 +220,7 @@ Dreamers.autoContenido("fresita-agridulce", {
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@samy.fresita/video/7248271120648897541",
-      "titulo": "@samy.fresita 566 seguidores, 5333 siguiendo, 1501 me gusta: no te pierdas los geniales ví",
+      "titulo": "",
       "vistas": null,
       "fecha": 1687619630
     }

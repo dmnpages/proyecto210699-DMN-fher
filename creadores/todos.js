@@ -134,7 +134,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@indirapellas/",
-      "seguidores": "403"
+      "seguidores": "404"
     }
   ],
   "formatos": [
@@ -873,7 +873,7 @@ Dreamers._actual="vitta-bass";
 Dreamers.talento({
   "nombre": "Vitta Bass",
   "ciudad": "",
-  "seguidores": "142.1K",
+  "seguidores": "142.2K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -890,7 +890,7 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@vittamusic/",
       "clave": true,
-      "seguidores": "140.9K"
+      "seguidores": "141K"
     },
     {
       "plataforma": "Youtube",
@@ -1008,7 +1008,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@dragonxlrgames",
-      "seguidores": "399"
+      "seguidores": "400"
     }
   ],
   "formatos": [
@@ -1330,7 +1330,7 @@ Dreamers._actual="sniva";
 Dreamers.talento({
   "nombre": "Sniva",
   "ciudad": "Granada",
-  "seguidores": "15.4K",
+  "seguidores": "15.7K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -1355,7 +1355,7 @@ Dreamers.talento({
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/sniva1825",
       "clave": true,
-      "seguidores": "14K"
+      "seguidores": "14.3K"
     },
     {
       "plataforma": "Youtube",
@@ -1820,7 +1820,7 @@ Dreamers.talento({
   "nombre": "Liss Hana",
   "ciudad": "Managua",
   "correo": "colablisshana@gmail.com",
-  "seguidores": "28.8K",
+  "seguidores": "29.6K",
   "descripcion": "Creadora de contenido interesada en la cultura geek, asiática, el anime, el K-pop, los videojuegos y el mundo gaming. Busca contribuir a la difusión de actividades y eventos de la comunidad en Nicaragua, dando mayor visibilidad a estas iniciativas, conectando con nuevas comunidades y compartiendo contenido que informe, entretenga y motive a más personas a formar parte de este mundo.",
   "foto": "foto-admin.webp",
   "posicionFoto": "57.1875% 24.25%",
@@ -1844,7 +1844,7 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/lisshana#",
-      "seguidores": "11K"
+      "seguidores": "11.8K"
     }
   ],
   "formatos": [
@@ -2167,8 +2167,7 @@ Dreamers.talento({
     }
   ],
   "formatos": [
-    "Videos cortos",
-    "Streams"
+    "Videos cortos"
   ],
   "ideal": [
     "Gaming"
@@ -2533,7 +2532,7 @@ Dreamers.talento({
   "nombre": "Pollino",
   "ciudad": "Ocotal",
   "correo": "ciprianochavarria@gmail.com",
-  "seguidores": "205.2K",
+  "seguidores": "205.6K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -2559,7 +2558,7 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/PollinoYouTube",
-      "seguidores": "27K"
+      "seguidores": "27.4K"
     },
     {
       "plataforma": "Instagram",
@@ -3011,7 +3010,7 @@ Dreamers.talento({
   "nombre": "Jefrollex",
   "ciudad": "Managua",
   "correo": "jefryborge97@gmail.com",
-  "seguidores": "23.1K",
+  "seguidores": "23.5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -3027,7 +3026,7 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/Jefrollex",
-      "seguidores": "12K"
+      "seguidores": "12.4K"
     },
     {
       "plataforma": "X",
@@ -3075,6 +3074,89 @@ Dreamers.talento({
   ],
   "dato": {
     "valor": "73.8K",
+    "texto": "Likes totales en TikTok"
+  },
+  "frames": []
+});
+Dreamers._actual="jade-roas";
+Dreamers.talento({
+  "nombre": "Jade Roas",
+  "ciudad": "Estelí, Estelí",
+  "correo": "zjade1516@gmail.com",
+  "seguidores": "1.7K",
+  "descripcion": "Creadora de contenido y VTuber dedicada a las transmisiones en vivo en TikTok, enfocada principalmente en gameplays de Fortnite y Roblox.",
+  "foto": "foto-admin.webp",
+  "seo": "",
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
+  "genero": "M",
+  "nacimiento": "11-29",
+  "categorias": [
+    "Streamer",
+    "VTuber"
+  ],
+  "redes": [
+    {
+      "plataforma": "TikTok",
+      "enlace": "https://www.tiktok.com/@jaderoad?_r=1&_t=ZS-9BrBAtNL6c0",
+      "seguidores": "1.7K"
+    }
+  ],
+  "formatos": [],
+  "ideal": [],
+  "dato": {
+    "valor": "30K",
+    "texto": "Likes totales en TikTok"
+  },
+  "frames": []
+});
+Dreamers._actual="tio-jesfry";
+Dreamers.talento({
+  "nombre": "Tio_jesfry",
+  "ciudad": "Jalapa",
+  "correo": "cc7197252@gmail.com",
+  "seguidores": "2.5K",
+  "descripcion": "Creador de contenido que encontró en los videojuegos una forma de conectar con las personas. Es un gamer que busca entretener, compartir risas y construir una comunidad donde todos puedan sentirse parte de algo, con un estilo que combina videojuegos, personalidad y cercanía.",
+  "foto": "foto-admin.webp",
+  "seo": "",
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
+  "genero": "H",
+  "nacimiento": "05-24",
+  "categorias": [
+    "Streamer"
+  ],
+  "redes": [
+    {
+      "plataforma": "Instagram",
+      "enlace": "https://www.instagram.com/tio_jesfry?hvrq=MThiMnFlbDRpZnV5cw%3D%3D&utm_source=qr",
+      "seguidores": "116"
+    },
+    {
+      "plataforma": "TikTok",
+      "enlace": "https://www.tiktok.com/@jesfry42",
+      "seguidores": "2.3K"
+    },
+    {
+      "plataforma": "YouTube",
+      "enlace": "https://youtube.com/@tio_jesfry?si=vbytM5v8TM2FRYmB",
+      "seguidores": "30"
+    },
+    {
+      "plataforma": "Twitch",
+      "enlace": "https://twitch.tv/tio_jesfry",
+      "seguidores": "47"
+    },
+    {
+      "plataforma": "Kick",
+      "enlace": "https://kick.com/jeffry42",
+      "seguidores": "43"
+    }
+  ],
+  "formatos": [],
+  "ideal": [],
+  "dato": {
+    "valor": "7.7K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
