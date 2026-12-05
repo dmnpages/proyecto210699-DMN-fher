@@ -41,6 +41,14 @@ Dreamers.talento({
     "Anime y cultura pop",
     "Eventos"
   ],
+  "galeria": [
+    {
+      "foto": "galeria-55fcf38234.webp"
+    },
+    {
+      "foto": "galeria-4090dc9ab0.webp"
+    }
+  ],
   "dato": {
     "valor": "455",
     "texto": "Likes totales en TikTok"

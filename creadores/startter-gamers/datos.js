@@ -5,6 +5,7 @@ Dreamers.talento({
   "seguidores": "5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
+  "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "fotoPerfil": "foto-perfil.webp",
@@ -53,6 +54,29 @@ Dreamers.talento({
     "Gaming",
     "Tecnología",
     "Eventos"
+  ],
+  "galeria": [
+    {
+      "foto": "galeria-482d0acc2c.webp"
+    },
+    {
+      "foto": "galeria-802d107c9b.webp"
+    },
+    {
+      "foto": "galeria-2d4f74a376.webp"
+    },
+    {
+      "foto": "galeria-9a737c7b20.webp"
+    },
+    {
+      "foto": "galeria-3fa325cd1f.webp"
+    },
+    {
+      "foto": "galeria-8ff1d5fde3.webp"
+    },
+    {
+      "foto": "galeria-219b692eb6.webp"
+    }
   ],
   "dato": {
     "valor": "51.1K",

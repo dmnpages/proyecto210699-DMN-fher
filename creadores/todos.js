@@ -1493,6 +1493,7 @@ Dreamers.talento({
   "seguidores": "5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
+  "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "fotoPerfil": "foto-perfil.webp",
@@ -1541,6 +1542,29 @@ Dreamers.talento({
     "Gaming",
     "Tecnología",
     "Eventos"
+  ],
+  "galeria": [
+    {
+      "foto": "galeria-482d0acc2c.webp"
+    },
+    {
+      "foto": "galeria-802d107c9b.webp"
+    },
+    {
+      "foto": "galeria-2d4f74a376.webp"
+    },
+    {
+      "foto": "galeria-9a737c7b20.webp"
+    },
+    {
+      "foto": "galeria-3fa325cd1f.webp"
+    },
+    {
+      "foto": "galeria-8ff1d5fde3.webp"
+    },
+    {
+      "foto": "galeria-219b692eb6.webp"
+    }
   ],
   "dato": {
     "valor": "51.1K",
@@ -2373,6 +2397,14 @@ Dreamers.talento({
     "Anime y cultura pop",
     "Eventos"
   ],
+  "galeria": [
+    {
+      "foto": "galeria-55fcf38234.webp"
+    },
+    {
+      "foto": "galeria-4090dc9ab0.webp"
+    }
+  ],
   "dato": {
     "valor": "455",
     "texto": "Likes totales en TikTok"
@@ -3179,6 +3211,104 @@ Dreamers.talento({
   },
   "frames": []
 });
+Dreamers._actual="elmonshe";
+Dreamers.talento({
+  "nombre": "ElMonshe",
+  "ciudad": "León, León",
+  "correo": "rogerjazzilperezesquivel@gmail.com",
+  "seguidores": "2.4K",
+  "descripcion": "Creador de contenido enfocado en la cultura geek, se caracterizado por un humor irreverente, absurdo y ligeramente ácido. ",
+  "foto": "foto-redes.jpg",
+  "seo": "",
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
+  "genero": "H",
+  "nacimiento": "10-08",
+  "categorias": [
+    "Streamer",
+    "Comedia"
+  ],
+  "redes": [
+    {
+      "plataforma": "Facebook",
+      "enlace": "https://www.facebook.com/share/1Dm4ZnTMA8/",
+      "seguidores": "13"
+    },
+    {
+      "plataforma": "Instagram",
+      "enlace": "https://www.instagram.com/elmonshe203?evlk=cTBhcG92NzBhYnNu",
+      "seguidores": "522"
+    },
+    {
+      "plataforma": "TikTok",
+      "enlace": "https://www.tiktok.com/@elmonshe203?_r=1&_t=ZS-9Bxr6X8bn8L",
+      "seguidores": "1.7K"
+    },
+    {
+      "plataforma": "YouTube",
+      "enlace": "https://youtube.com/@elmonshe2?si=69e3NyyOX0zx8foF",
+      "seguidores": "100"
+    },
+    {
+      "plataforma": "Twitch",
+      "enlace": "https://m.twitch.tv/elmonshe",
+      "seguidores": "29"
+    }
+  ],
+  "formatos": [],
+  "ideal": [],
+  "dato": {
+    "valor": "16K",
+    "texto": "Likes totales en TikTok"
+  },
+  "frames": []
+});
+Dreamers._actual="ladelapar";
+Dreamers.talento({
+  "nombre": "Ladelapar (COO)",
+  "ciudad": "Managua",
+  "correo": "nahtnjca@gmail.com",
+  "seguidores": "2.3K",
+  "descripcion": "Diseñadora creativa y apasionada por el diseño gráfico y el marketing digital, con experiencia en creación de contenido visual, publicidad y gestión de redes sociales. Se destaca por su originalidad, atención al detalle y capacidad para transformar ideas en propuestas atractivas e innovadoras.",
+  "foto": "foto-admin.webp",
+  "fundador": true,
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
+  "genero": "M",
+  "categorias": [
+    "Streamer",
+    "Illustrator"
+  ],
+  "redes": [
+    {
+      "plataforma": "Instagram",
+      "enlace": "https://www.instagram.com/nathy.jca",
+      "seguidores": "371",
+      "clave": true
+    },
+    {
+      "plataforma": "Tiktok",
+      "enlace": "https://www.tiktok.com/@ladelpar",
+      "seguidores": "90"
+    },
+    {
+      "plataforma": "Facebook",
+      "enlace": "https://www.facebook.com/nathaly.jhosohary#",
+      "seguidores": "1.8K"
+    }
+  ],
+  "formatos": [
+    "Videos Cortos"
+  ],
+  "ideal": [
+    "Gaming"
+  ],
+  "dato": {
+    "valor": "1.1K",
+    "texto": "Likes totales en TikTok"
+  },
+  "frames": []
+});
 Dreamers._actual="fherrera14";
 Dreamers.talento({
   "nombre": "FHerrera14 (CEO)",
@@ -3247,52 +3377,6 @@ Dreamers.talento({
   ],
   "dato": {
     "valor": "4.6K",
-    "texto": "Likes totales en TikTok"
-  },
-  "frames": []
-});
-Dreamers._actual="ladelapar";
-Dreamers.talento({
-  "nombre": "Ladelapar (COO)",
-  "ciudad": "Managua",
-  "correo": "nahtnjca@gmail.com",
-  "seguidores": "2.3K",
-  "descripcion": "Diseñadora creativa y apasionada por el diseño gráfico y el marketing digital, con experiencia en creación de contenido visual, publicidad y gestión de redes sociales. Se destaca por su originalidad, atención al detalle y capacidad para transformar ideas en propuestas atractivas e innovadoras.",
-  "foto": "foto-admin.webp",
-  "fundador": true,
-  "posicionFoto": "50% 50%",
-  "fotoZoom": 1,
-  "genero": "M",
-  "categorias": [
-    "Streamer",
-    "Illustrator"
-  ],
-  "redes": [
-    {
-      "plataforma": "Instagram",
-      "enlace": "https://www.instagram.com/nathy.jca",
-      "seguidores": "371",
-      "clave": true
-    },
-    {
-      "plataforma": "Tiktok",
-      "enlace": "https://www.tiktok.com/@ladelpar",
-      "seguidores": "90"
-    },
-    {
-      "plataforma": "Facebook",
-      "enlace": "https://www.facebook.com/nathaly.jhosohary#",
-      "seguidores": "1.8K"
-    }
-  ],
-  "formatos": [
-    "Videos Cortos"
-  ],
-  "ideal": [
-    "Gaming"
-  ],
-  "dato": {
-    "valor": "1.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

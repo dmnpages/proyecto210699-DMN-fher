@@ -208,9 +208,84 @@
         '<div><h2>' + D.esc(c.tituloRedes) + '</h2><ul class="netlist">' + redes + '</ul></div>' +
         '<div><h2>' + D.esc(c.tituloFormatos) + '</h2>' + lista(t.formatos, 'pills') + '</div>' +
         '<div><h2>' + D.esc(c.tituloIdeal) + '</h2>' + lista(t.ideal, 'pills') + '</div></div>' +
-        crecimientoHtml(t) + mediosHtml + patrocinadoresHtml(t) +
+        crecimientoHtml(t) + mediosHtml + galeriaHtml(t) + patrocinadoresHtml(t) +
         '<div class="pager"><a href="' + D.rutaTalento(ant.carpeta) + '">&larr; ' + D.esc(ant.nombre) + '</a>' +
         '<a href="' + D.rutaTalento(sig.carpeta) + '">' + D.esc(sig.nombre) + ' &rarr;</a></div></div></section>';
+    }
+    // ---- Galería: las fotos propias de este creador (las que se hayan cargado, sin tope). Sin fotos no se dibuja nada.
+    function fotosGaleria(t) {
+      return (Array.isArray(t.galeria) ? t.galeria : []).map(function (g) {
+        if (typeof g === 'string') g = { foto: g };
+        if (!g || !String(g.foto || '').trim()) return null;
+        var f = String(g.foto).trim();
+        return { src: /^(data:|https?:)/i.test(f) ? f : D.raiz + 'creadores/' + encodeURIComponent(t.carpeta) + '/' + encodeURIComponent(f), pie: String(g.pie || '').trim() };
+      }).filter(Boolean);
+    }
+    function galeriaHtml(t) {
+      var fotos = fotosGaleria(t);
+      if (!fotos.length) return '';
+      var titulo = c.tituloGaleria || 'Galería', n = fotos.length;
+      var items = fotos.map(function (f, k) {
+        var alt = f.pie || (t.nombre + ' — ' + rellenarN(c.galeriaFotoDe || 'Foto {n} de {total}', k + 1, n));
+        return '<li><button type="button" class="gal-foto" data-gal-i="' + k + '" aria-label="' + D.esc(rellenarN(c.galeriaAbrir || 'Ver foto {n} de {total}', k + 1, n) + (f.pie ? ': ' + f.pie : '')) + '">' +
+          '<img src="' + D.esc(f.src) + '" alt="' + D.esc(alt) + '" loading="lazy" decoding="async"></button></li>';
+      }).join('');
+      return '<section class="galeria" aria-label="' + D.esc(titulo) + '"><h2>' + D.esc(titulo) + '</h2><ul class="gal-lista">' + items + '</ul></section>';
+    }
+    function rellenarN(txt, n, total) { return String(txt).replace('{n}', n).replace('{total}', total); }
+    // Visor de fotos a pantalla completa: flechas (botones, teclado o deslizando), Esc para cerrar y el foco queda dentro mientras está abierto.
+    function abrirVisor(t, indice, origen) {
+      var fotos = fotosGaleria(t), n = fotos.length, i = Math.max(0, Math.min(n - 1, indice));
+      if (!n) return;
+      var viejo = document.getElementById('visorGaleria'); if (viejo) viejo.remove();
+      var fondo = document.createElement('div');
+      fondo.id = 'visorGaleria'; fondo.className = 'lb';
+      fondo.setAttribute('role', 'dialog'); fondo.setAttribute('aria-modal', 'true'); fondo.setAttribute('aria-label', c.tituloGaleria || 'Galería');
+      fondo.innerHTML = '<button type="button" class="lb-x" aria-label="' + D.esc(c.galeriaCerrar || c.contactarCerrar || 'Cerrar') + '">&times;</button>' +
+        (n > 1 ? '<button type="button" class="lb-nav lb-prev" aria-label="' + D.esc(D.t('Anterior')) + '">&#8249;</button><button type="button" class="lb-nav lb-next" aria-label="' + D.esc(D.t('Siguiente')) + '">&#8250;</button>' : '') +
+        '<figure class="lb-fig"><img class="lb-img" alt=""><figcaption class="lb-pie"></figcaption></figure>';
+      document.body.appendChild(fondo); document.body.classList.add('dlg-abierto');
+      var img = fondo.querySelector('.lb-img'), pie = fondo.querySelector('.lb-pie');
+      function mostrar() {
+        var f = fotos[i];
+        img.src = f.src; img.alt = f.pie || t.nombre;
+        pie.textContent = (f.pie ? f.pie + ' · ' : '') + (i + 1) + ' / ' + n;
+        [fotos[(i + 1) % n], fotos[(i - 1 + n) % n]].forEach(function (v) { var pre = new Image(); pre.src = v.src; });   // las vecinas se van cargando
+      }
+      function ir(d) { i = (i + d + n) % n; mostrar(); }
+      function cerrar() {
+        fondo.remove(); document.body.classList.remove('dlg-abierto'); document.removeEventListener('keydown', teclas);
+        if (origen && origen.isConnected && origen.focus) origen.focus();
+      }
+      function teclas(e) {
+        if (e.key === 'Escape') { cerrar(); return; }
+        if (e.key === 'ArrowRight' && n > 1) { ir(1); e.preventDefault(); return; }
+        if (e.key === 'ArrowLeft' && n > 1) { ir(-1); e.preventDefault(); return; }
+        if (e.key !== 'Tab') return;
+        var f = fondo.querySelectorAll('button'); if (!f.length) return;
+        var a = f[0], z = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === a) { z.focus(); e.preventDefault(); } else if (!e.shiftKey && document.activeElement === z) { a.focus(); e.preventDefault(); }
+      }
+      document.addEventListener('keydown', teclas);
+      fondo.addEventListener('click', function (e) {
+        if (e.target.closest('.lb-x') || e.target === fondo || e.target.classList.contains('lb-fig')) cerrar();
+        else if (e.target.closest('.lb-prev')) ir(-1);
+        else if (e.target.closest('.lb-next')) ir(1);
+      });
+      var x0 = null;   // deslizar con el dedo
+      fondo.addEventListener('touchstart', function (e) { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+      fondo.addEventListener('touchend', function (e) {
+        if (x0 === null || n < 2) return;
+        var dx = e.changedTouches[0].clientX - x0; x0 = null;
+        if (Math.abs(dx) > 50) ir(dx < 0 ? 1 : -1);
+      }, { passive: true });
+      mostrar();
+      fondo.querySelector('.lb-x').focus();
+    }
+    function activarGaleria(raiz, t) {
+      raiz.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-gal-i]'); if (b) abrirVisor(t, +b.getAttribute('data-gal-i'), b);
+      });
     }
     // ---- «Trabaja con»: logos de los patrocinadores del creador. Si no tiene ninguno, no se dibuja nada.
     function patrocinadoresHtml(t) {
@@ -318,6 +393,7 @@
       if (!t) return;
       D.contarVisita(t.carpeta);          // suma 1 al contador de visitas (para «Creador Más Visitado»)
       activarCarrusel(el);
+      activarGaleria(el, t);
       D.corregirYouTube(el);
       sonidoCumple(el, t);
       if (D.esCumple(t)) D.cargarScript('secciones/perfil/cumple.js').then(function () { if (D.efectosCumple) D.efectosCumple(t, el); });
