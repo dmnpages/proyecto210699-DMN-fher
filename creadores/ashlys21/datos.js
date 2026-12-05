@@ -5,6 +5,7 @@ Dreamers.talento({
   "seguidores": "259",
   "descripcion": "Diseñadora gráfica y productora audiovisual que combina estética y narrativa para crear piezas de impacto, explorando además el cosplay y la caracterización para contar historias.",
   "foto": "foto-admin.webp",
+  "fundador": true,
   "seo": {
     "titulo": "Ashlys21 | Dreamers Media Nicaragua",
     "descripcion": "Diseñadora gráfica y productora audiovisual que combina estética y narrativa para crear piezas de impacto, explorando además el cosplay y la caracterización para contar historias.",

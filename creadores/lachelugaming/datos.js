@@ -9,7 +9,6 @@ Dreamers.talento({
   "fotoZoom": 1,
   "genero": "M",
   "nacimiento": "12-04",
-  "cumpleanos": true,
   "categorias": [
     "Streamer"
   ],
