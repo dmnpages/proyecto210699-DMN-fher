@@ -1,5 +1,5 @@
 Dreamers.autoContenido("lachelugaming", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.youtube.com/watch?v=oHE_XkyXtEQ",
     "https://www.instagram.com/reel/Dfs7IXGhDr-/",
@@ -39,7 +39,7 @@ Dreamers.autoContenido("lachelugaming", {
     "https://www.youtube.com/watch?v=wDMrKHG2hP0": 1253,
     "https://www.youtube.com/watch?v=joghQpJQ4Ro": 1281,
     "https://www.youtube.com/watch?v=GTyHbZuexdY": 1431,
-    "https://www.youtube.com/watch?v=2Wla9ZlOtWg": 1039,
+    "https://www.youtube.com/watch?v=2Wla9ZlOtWg": 1042,
     "https://x.com/LaCheluGaming/status/2088361821350621399": 34
   },
   "titulos": {
@@ -309,7 +309,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=2Wla9ZlOtWg",
       "titulo": "Simio Guardian, segundo encuentro",
-      "vistas": 1039,
+      "vistas": 1042,
       "fecha": 1786896214
     },
     {

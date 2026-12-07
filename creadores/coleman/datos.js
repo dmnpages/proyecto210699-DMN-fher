@@ -24,12 +24,12 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@colemann11",
-      "seguidores": "82"
+      "seguidores": "84"
     },
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/thecolemann777/",
-      "seguidores": "303"
+      "seguidores": "306"
     }
   ],
   "formatos": [

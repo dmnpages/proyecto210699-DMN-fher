@@ -1,30 +1,31 @@
 Dreamers.autoContenido("elmonshe", {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "elegidos": [
+    "https://www.youtube.com/watch?v=G8LsvLJjmFw",
+    "https://www.instagram.com/reel/DglpPxnuvQa/",
     "https://www.youtube.com/watch?v=RMpalIx4WNg",
     "https://www.instagram.com/reel/DgjS4_zuJcm/",
-    "https://www.instagram.com/reel/Dgijo9sObUo/",
-    "https://www.instagram.com/reel/DggTN_iOoAh/",
-    "https://www.youtube.com/watch?v=FLBd3KOKU8g"
+    "https://www.instagram.com/reel/Dgijo9sObUo/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DggTN_iOoAh/",
+    "https://www.youtube.com/watch?v=FLBd3KOKU8g",
     "https://www.youtube.com/watch?v=P_NtkW_KnSY",
     "https://www.instagram.com/reel/DgeAmWtOgIe/",
     "https://www.youtube.com/watch?v=oZz3HSTnfFs",
     "https://www.instagram.com/reel/Df_PeF9OWob/",
     "https://www.youtube.com/watch?v=p3ujxiYGp-Q",
-    "https://www.instagram.com/reel/Df8FC5MuO4N/",
-    "https://www.youtube.com/watch?v=0JAYUQJs1VA",
-    "https://www.instagram.com/reel/Df5zQi8udIE/"
+    "https://www.instagram.com/reel/Df8FC5MuO4N/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=RMpalIx4WNg": 885,
-    "https://www.youtube.com/watch?v=FLBd3KOKU8g": 808,
-    "https://www.youtube.com/watch?v=P_NtkW_KnSY": 1305,
-    "https://www.youtube.com/watch?v=oZz3HSTnfFs": 1347,
-    "https://www.youtube.com/watch?v=p3ujxiYGp-Q": 1808,
-    "https://www.youtube.com/watch?v=0JAYUQJs1VA": 1347,
-    "https://www.youtube.com/watch?v=bb5vnpCDSS4": 1200,
+    "https://www.youtube.com/watch?v=G8LsvLJjmFw": 994,
+    "https://www.youtube.com/watch?v=RMpalIx4WNg": 1271,
+    "https://www.youtube.com/watch?v=FLBd3KOKU8g": 938,
+    "https://www.youtube.com/watch?v=P_NtkW_KnSY": 1385,
+    "https://www.youtube.com/watch?v=oZz3HSTnfFs": 1349,
+    "https://www.youtube.com/watch?v=p3ujxiYGp-Q": 1822,
+    "https://www.youtube.com/watch?v=0JAYUQJs1VA": 1353,
+    "https://www.youtube.com/watch?v=bb5vnpCDSS4": 1202,
     "https://www.youtube.com/watch?v=Q7rJwvN7ToU": 278,
     "https://www.youtube.com/watch?v=bqRzJCvfSZ8": 1232,
     "https://www.youtube.com/watch?v=C-rhYkOZQWk": 1220,
@@ -35,6 +36,7 @@ Dreamers.autoContenido("elmonshe", {
     "https://www.youtube.com/watch?v=wzcrTDDQcAs": 1267
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=G8LsvLJjmFw": "EL NUEVO TRAILER DE SPIDERMAN ACROSS THE SPIDERVER PARTE 2 ESTA EN BRAND NEW DAY??? 😱🔥 #sp",
     "https://www.youtube.com/watch?v=RMpalIx4WNg": "SIN DUDA EL NUEVO JUEGO DE IRONMAN SE VE EPICO #ironman #videojuegos #humor #baile #avenge",
     "https://www.youtube.com/watch?v=FLBd3KOKU8g": "MEJORES MOMENTOS JUGANDO ZELDA OCARINA OF TIME REMAKE EN VIVO #envivo #mejoresmomentos #ze",
     "https://www.youtube.com/watch?v=P_NtkW_KnSY": "NO, SAL DE MI CABEZA YA ME HABIA LIBRADO TE TI AAAAAH 😭#anime #viral #humor #otaku #memes",
@@ -54,9 +56,23 @@ Dreamers.autoContenido("elmonshe", {
   "candidatas": [
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=G8LsvLJjmFw",
+      "titulo": "EL NUEVO TRAILER DE SPIDERMAN ACROSS THE SPIDERVER PARTE 2 ESTA EN BRAND NEW DAY??? 😱🔥 #sp",
+      "vistas": 994,
+      "fecha": 1796520421
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DglpPxnuvQa/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796519497
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=RMpalIx4WNg",
       "titulo": "SIN DUDA EL NUEVO JUEGO DE IRONMAN SE VE EPICO #ironman #videojuegos #humor #baile #avenge",
-      "vistas": 885,
+      "vistas": 1271,
       "fecha": 1796442916
     },
     {
@@ -84,14 +100,14 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=FLBd3KOKU8g",
       "titulo": "MEJORES MOMENTOS JUGANDO ZELDA OCARINA OF TIME REMAKE EN VIVO #envivo #mejoresmomentos #ze",
-      "vistas": 808,
+      "vistas": 938,
       "fecha": 1796331350
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=P_NtkW_KnSY",
       "titulo": "NO, SAL DE MI CABEZA YA ME HABIA LIBRADO TE TI AAAAAH 😭#anime #viral #humor #otaku #memes",
-      "vistas": 1305,
+      "vistas": 1385,
       "fecha": 1796287271
     },
     {
@@ -105,7 +121,7 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=oZz3HSTnfFs",
       "titulo": "LE METIERON MAGIA A MI NINTENDO 3DS😱 #nintendo #nintendo3ds #3ds #humor #gracioso",
-      "vistas": 1347,
+      "vistas": 1349,
       "fecha": 1795385368
     },
     {
@@ -119,7 +135,7 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=p3ujxiYGp-Q",
       "titulo": "HAN VISTO CANTAR A GOJO CANTAR LA GATA BAJO LA LLUVIA GENTE?😭🔥🔥 #gojo #anime #jujutsukaise",
-      "vistas": 1808,
+      "vistas": 1822,
       "fecha": 1795125147
     },
     {
@@ -133,7 +149,7 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=0JAYUQJs1VA",
       "titulo": "MI EXPERIENCIA EN LA TSUNAMI FEST 2026 #doblaje #anime #convencion #expo",
-      "vistas": 1347,
+      "vistas": 1353,
       "fecha": 1795048742
     },
     {
@@ -147,7 +163,7 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=bb5vnpCDSS4",
       "titulo": "GTA6 NOMINADO A GOTY ANTES DE QUE HAYA SALIDO??? 😱 #humor #gta6 #zelda #goty #2026 #gracio",
-      "vistas": 1200,
+      "vistas": 1202,
       "fecha": 1794977412
     },
     {
@@ -240,6 +256,13 @@ Dreamers.autoContenido("elmonshe", {
       "titulo": "",
       "vistas": null,
       "fecha": 1787890120
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/1962882458025435/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     },
     {
       "red": "facebook",

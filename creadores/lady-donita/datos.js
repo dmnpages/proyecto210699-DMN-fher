@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Lady Donita",
   "ciudad": "Managua",
-  "seguidores": "17.2K",
+  "seguidores": "17.3K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 49.6875%",
@@ -26,7 +26,7 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/LadyDonita.Nic/",
-      "seguidores": "1.5K"
+      "seguidores": "1.6K"
     },
     {
       "plataforma": "Youtube",
@@ -46,7 +46,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "408.6K",
+    "valor": "408.7K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

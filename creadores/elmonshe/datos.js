@@ -23,7 +23,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/elmonshe203?evlk=cTBhcG92NzBhYnNu",
-      "seguidores": "522"
+      "seguidores": "599"
     },
     {
       "plataforma": "TikTok",
@@ -33,12 +33,12 @@ Dreamers.talento({
     {
       "plataforma": "YouTube",
       "enlace": "https://youtube.com/@elmonshe2?si=69e3NyyOX0zx8foF",
-      "seguidores": "100"
+      "seguidores": "102"
     },
     {
       "plataforma": "Twitch",
       "enlace": "https://m.twitch.tv/elmonshe",
-      "seguidores": "29"
+      "seguidores": "31"
     }
   ],
   "formatos": [

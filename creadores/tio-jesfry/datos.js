@@ -5,7 +5,6 @@ Dreamers.talento({
   "seguidores": "4.6K",
   "descripcion": "Creador de contenido que encontró en los videojuegos una forma de conectar con las personas. Es un gamer que busca entretener, compartir risas y construir una comunidad donde todos puedan sentirse parte de algo, con un estilo que combina videojuegos, personalidad y cercanía.",
   "foto": "foto-admin.webp",
-  "fundador": true,
   "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
@@ -49,7 +48,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "7.7K",
+    "valor": "7.8K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

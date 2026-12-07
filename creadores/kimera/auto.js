@@ -1,5 +1,5 @@
 Dreamers.autoContenido("kimera", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.instagram.com/reel/DghEuEMP7s1/",
     "https://www.instagram.com/p/DgdWOsyEYdi/",
@@ -20,7 +20,7 @@ Dreamers.autoContenido("kimera", {
   "vistas": {
     "https://www.youtube.com/watch?v=ivLugKZK8Dk": 15,
     "https://www.youtube.com/watch?v=-JGiNhICdXI": 45,
-    "https://www.youtube.com/watch?v=lBpkpvIf0kE": 1483,
+    "https://www.youtube.com/watch?v=lBpkpvIf0kE": 1485,
     "https://www.youtube.com/watch?v=LPF0wzaw4_A": 1516,
     "https://www.youtube.com/watch?v=lr5B8XBi8Os": 2324
   },
@@ -274,7 +274,7 @@ Dreamers.autoContenido("kimera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=lBpkpvIf0kE",
       "titulo": "Steam deck ¿vale la pena? #steamdeck #steam #pcgaming #gaming",
-      "vistas": 1483,
+      "vistas": 1485,
       "fecha": 1793464155
     },
     {

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("skeint-mc", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.youtube.com/watch?v=wVexmndiU0k",
     "https://www.youtube.com/watch?v=2Ypx2QKWAnY",
@@ -18,8 +18,8 @@ Dreamers.autoContenido("skeint-mc", {
     "https://www.youtube.com/watch?v=KeHa-V9TcZ4"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=wVexmndiU0k": 143,
-    "https://www.youtube.com/watch?v=2Ypx2QKWAnY": 21,
+    "https://www.youtube.com/watch?v=wVexmndiU0k": 144,
+    "https://www.youtube.com/watch?v=2Ypx2QKWAnY": 22,
     "https://www.youtube.com/watch?v=K3pmD9Lzv8c": 210,
     "https://www.youtube.com/watch?v=P7txP8LeTNg": 608,
     "https://www.youtube.com/watch?v=pZJhK3HaZdg": 482,
@@ -39,7 +39,7 @@ Dreamers.autoContenido("skeint-mc", {
     "https://x.com/Skeint_MC/status/2076317546731499567": 16,
     "https://www.youtube.com/watch?v=XtzY9vfyScU": 1124,
     "https://www.youtube.com/watch?v=FoOdmXHuNP8": 935,
-    "https://www.youtube.com/watch?v=opmE-j6JMwA": 486,
+    "https://www.youtube.com/watch?v=opmE-j6JMwA": 487,
     "https://www.youtube.com/watch?v=MxS7YPgfVMk": 1310,
     "https://www.youtube.com/watch?v=cIK9BW2LJBA": 1289,
     "https://x.com/Skeint_MC/status/2070608592026337527": 16,
@@ -70,14 +70,14 @@ Dreamers.autoContenido("skeint-mc", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=wVexmndiU0k",
       "titulo": "Pin Gratis de Clash Royale en la Supercell Store",
-      "vistas": 143,
+      "vistas": 144,
       "fecha": 1795810897
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=2Ypx2QKWAnY",
       "titulo": "Pin Gratis en la Supercell Store",
-      "vistas": 21,
+      "vistas": 22,
       "fecha": 1795810834
     },
     {
@@ -252,7 +252,7 @@ Dreamers.autoContenido("skeint-mc", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=opmE-j6JMwA",
       "titulo": "Torneo PVP por un Brawl Pass en Live por TikTok #brawlstars #torneo  #GiftedBySupercell",
-      "vistas": 486,
+      "vistas": 487,
       "fecha": 1783552217
     },
     {

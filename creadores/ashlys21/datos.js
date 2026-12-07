@@ -2,10 +2,9 @@ Dreamers.talento({
   "nombre": "Ashlys21",
   "ciudad": "Managua",
   "correo": "araicaashlys@gmail.com",
-  "seguidores": "259",
+  "seguidores": "269",
   "descripcion": "Diseñadora gráfica y productora audiovisual que combina estética y narrativa para crear piezas de impacto, explorando además el cosplay y la caracterización para contar historias.",
   "foto": "foto-admin.webp",
-  "fundador": true,
   "seo": {
     "titulo": "Ashlys21 | Dreamers Media Nicaragua",
     "descripcion": "Diseñadora gráfica y productora audiovisual que combina estética y narrativa para crear piezas de impacto, explorando además el cosplay y la caracterización para contar historias.",
@@ -14,6 +13,9 @@ Dreamers.talento({
   },
   "posicionFoto": "50% 51%",
   "fotoZoom": 1,
+  "fotoPerfil": "foto-perfil.webp",
+  "posicionFotoPerfil": "50% 50%",
+  "fotoPerfilZoom": 1,
   "genero": "M",
   "nacimiento": "01-20",
   "categorias": [
@@ -29,7 +31,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@ashlys21",
-      "seguidores": "164",
+      "seguidores": "174",
       "clave": true
     }
   ],
@@ -43,6 +45,11 @@ Dreamers.talento({
     "Anime y cultura pop",
     "Musicales",
     "Eventos"
+  ],
+  "galeria": [
+    {
+      "foto": "galeria-f45375c8d5.webp"
+    }
   ],
   "dato": {
     "valor": "7.8K",

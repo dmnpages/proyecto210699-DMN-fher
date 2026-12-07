@@ -1,5 +1,5 @@
 Dreamers.autoContenido("chinelaplay", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.instagram.com/reel/DggLRnZBNty/",
     "https://www.instagram.com/reel/Dga8f8jhkSS/",

@@ -27,7 +27,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@la_cabra_geek?_r=1&_t=ZS-9BiAmFC32sa",
-      "seguidores": "746"
+      "seguidores": "747"
     }
   ],
   "formatos": [],

@@ -1,21 +1,21 @@
 Dreamers.autoContenido("flamera", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
     "https://www.tiktok.com/@_flamera_/video/7682579946350316820",
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401",
-    "https://www.instagram.com/reel/DggnQ-4tev_/",
-    "https://www.instagram.com/p/DggJ-IwMf_n/"
+    "https://www.instagram.com/reel/Dgly56tJout/",
+    "https://www.instagram.com/reel/DggnQ-4tev_/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DggJ-IwMf_n/",
     "https://www.instagram.com/reel/DgeH3attWC9/",
     "https://www.youtube.com/watch?v=TI1jBZ_SPNA",
     "https://www.instagram.com/reel/DgeBlACt91d/",
     "https://www.instagram.com/reel/DgblRkQJqY3/",
     "https://www.instagram.com/reel/DgY-UWlJEZb/",
     "https://www.instagram.com/reel/DgWZ_ZNp8pF/",
-    "https://www.instagram.com/reel/DgVh4kRpdUx/",
-    "https://www.instagram.com/reel/DgTo7aOJMJ2/"
+    "https://www.instagram.com/reel/DgVh4kRpdUx/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
@@ -23,20 +23,18 @@ Dreamers.autoContenido("flamera", {
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": 1320,
-    "https://www.youtube.com/watch?v=as9H2wO0Mog": 1225,
+    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": 1304,
+    "https://www.youtube.com/watch?v=as9H2wO0Mog": 1226,
     "https://www.youtube.com/watch?v=QDUHyiPKqqQ": 1095,
     "https://www.youtube.com/watch?v=PtIV-nPYAgE": 1233,
-    "https://www.youtube.com/watch?v=UbiCzXAvXOs": 3022,
-    "https://www.youtube.com/watch?v=XvgqBCjKZmc": 4052
+    "https://www.youtube.com/watch?v=UbiCzXAvXOs": 3022
   },
   "titulos": {
     "https://www.youtube.com/watch?v=TI1jBZ_SPNA": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi",
     "https://www.youtube.com/watch?v=as9H2wO0Mog": "gustos finos #animes #vinlandsaga #codegeass  #monster #anime",
     "https://www.youtube.com/watch?v=QDUHyiPKqqQ": "farmeando aura #darklink #ocarinaoftime #farmearaura",
     "https://www.youtube.com/watch?v=PtIV-nPYAgE": "Pro Controller zelda 40 aniversario  #zelda40thanniversary #procontroller #nintendoswitch2",
-    "https://www.youtube.com/watch?v=UbiCzXAvXOs": "¿ cual es la mejor batalla del anime ??  #batallaanime #anime #peleasanime",
-    "https://www.youtube.com/watch?v=XvgqBCjKZmc": "cadena mejor cosplay Tsunamifest 2026 #cosplay #cosplayer #tsunamifest"
+    "https://www.youtube.com/watch?v=UbiCzXAvXOs": "¿ cual es la mejor batalla del anime ??  #batallaanime #anime #peleasanime"
   },
   "candidatas": [
     {
@@ -59,6 +57,13 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794019082
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgly56tJout/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796524561
     },
     {
       "red": "instagram",
@@ -85,7 +90,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=TI1jBZ_SPNA",
       "titulo": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi",
-      "vistas": 1320,
+      "vistas": 1304,
       "fecha": 1796264748
     },
     {
@@ -155,7 +160,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=as9H2wO0Mog",
       "titulo": "gustos finos #animes #vinlandsaga #codegeass  #monster #anime",
-      "vistas": 1225,
+      "vistas": 1226,
       "fecha": 1795711179
     },
     {
@@ -311,13 +316,6 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794970044
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=XvgqBCjKZmc",
-      "titulo": "cadena mejor cosplay Tsunamifest 2026 #cosplay #cosplayer #tsunamifest",
-      "vistas": 4052,
-      "fecha": 1794968856
     }
   ]
 });

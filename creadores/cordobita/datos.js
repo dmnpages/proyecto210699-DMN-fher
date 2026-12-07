@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Cordobita",
   "ciudad": "",
-  "seguidores": "7.2K",
+  "seguidores": "7.1K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -20,7 +20,7 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@cordobita21",
       "clave": true,
-      "seguidores": "6.1K"
+      "seguidores": "6K"
     },
     {
       "plataforma": "Twitch",
@@ -36,7 +36,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "165K",
+    "valor": "165.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

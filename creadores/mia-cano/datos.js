@@ -25,7 +25,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/miacano202005",
-      "seguidores": "509"
+      "seguidores": "511"
     },
     {
       "plataforma": "Facebook",

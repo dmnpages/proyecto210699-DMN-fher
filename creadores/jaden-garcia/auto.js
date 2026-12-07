@@ -1,5 +1,5 @@
 Dreamers.autoContenido("jaden-garcia", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.instagram.com/p/DgXyQM_kfCX/",
     "https://www.instagram.com/reel/DgVRrOkxwjS/",
@@ -20,11 +20,11 @@ Dreamers.autoContenido("jaden-garcia", {
   "vistas": {
     "https://www.youtube.com/watch?v=IryHia3wK9w": 1236,
     "https://www.youtube.com/watch?v=VMlqsQxQNQU": 1212,
-    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1317,
+    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1323,
     "https://www.youtube.com/watch?v=H4uQDfjepuM": 448,
-    "https://www.youtube.com/watch?v=hO8fiDP-kxk": 426,
+    "https://www.youtube.com/watch?v=hO8fiDP-kxk": 427,
     "https://www.youtube.com/watch?v=PjKdf1wHyE0": 728,
-    "https://www.youtube.com/watch?v=INjKLWVNL1Y": 3802,
+    "https://www.youtube.com/watch?v=INjKLWVNL1Y": 3807,
     "https://www.youtube.com/watch?v=ThwzyLjqxfQ": 660,
     "https://www.youtube.com/watch?v=olF99A5kKVU": 1515,
     "https://www.youtube.com/watch?v=HCYTieoTsuE": 199,
@@ -32,7 +32,7 @@ Dreamers.autoContenido("jaden-garcia", {
     "https://www.youtube.com/watch?v=iDsHd2X5huk": 2508,
     "https://www.youtube.com/watch?v=zVjvK6Nx6IM": 135,
     "https://www.youtube.com/watch?v=W-MuUy81_-A": 3718,
-    "https://www.youtube.com/watch?v=Prbyn174CBs": 1293
+    "https://www.youtube.com/watch?v=Prbyn174CBs": 1332
   },
   "titulos": {
     "https://www.youtube.com/watch?v=IryHia3wK9w": "Esta canción sale el 16 de octubre!!",
@@ -224,7 +224,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=GfEocWeRYU0",
       "titulo": "que hice mal – JadenGarcia (Official Video) | XXV",
-      "vistas": 1317,
+      "vistas": 1323,
       "fecha": 1770769946
     },
     {
@@ -252,7 +252,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=hO8fiDP-kxk",
       "titulo": "THANK YOU SKRILLEX SET | BTS",
-      "vistas": 426,
+      "vistas": 427,
       "fecha": 1745086344
     },
     {
@@ -266,7 +266,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=INjKLWVNL1Y",
       "titulo": "ALEXA",
-      "vistas": 3802,
+      "vistas": 3807,
       "fecha": 1741716915
     },
     {
@@ -322,7 +322,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Prbyn174CBs",
       "titulo": "Rodezel, JCBG, Saibu - BLOW (JadenGarcia Remix)",
-      "vistas": 1293,
+      "vistas": 1332,
       "fecha": 1682290312
     },
     {

@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Shisudool",
   "ciudad": "Chinandega",
   "correo": "shisudoolcontacto@gmail.com",
-  "seguidores": "4.3K",
+  "seguidores": "4.4K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -22,7 +22,7 @@ Dreamers.talento({
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/shisudool",
       "clave": true,
-      "seguidores": "4.1K"
+      "seguidores": "4.2K"
     },
     {
       "plataforma": "X",

@@ -1,21 +1,21 @@
 Dreamers.autoContenido("cherry", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.instagram.com/p/DbxIv2-B1g6/",
     "https://www.instagram.com/p/DZgftELBqkM/",
     "https://www.tiktok.com/@thecherrypiex/video/7531665674788244742",
     "https://www.tiktok.com/@thecherrypiex/video/7695534743269412114",
-    "https://www.instagram.com/reel/DgWUbVuBW6H/"
+    "https://www.instagram.com/reel/DgnxkyQpqbN/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgWUbVuBW6H/",
     "https://www.instagram.com/reel/DgVgVg7hIAR/",
     "https://www.youtube.com/watch?v=7jUQ7obtt0w",
     "https://www.instagram.com/reel/DgOG4tkBjWM/",
     "https://www.instagram.com/reel/Df-su2PBI-U/",
     "https://www.tiktok.com/@thecherrypiex/video/7710379445630061876",
     "https://www.instagram.com/reel/Df3QGO8Mg9M/",
-    "https://www.instagram.com/reel/Df2qaYMB-Ke/",
-    "https://www.tiktok.com/@thecherrypiex/video/7709218874788416789"
+    "https://www.instagram.com/reel/Df2qaYMB-Ke/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DbxIv2-B1g6/",
@@ -24,14 +24,12 @@ Dreamers.autoContenido("cherry", {
     "https://www.tiktok.com/@thecherrypiex/video/7695534743269412114"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=7jUQ7obtt0w": 753,
-    "https://www.youtube.com/watch?v=RFpfR2hXaKM": 21,
-    "https://www.youtube.com/watch?v=IkbPCaW0SFk": 1237
+    "https://www.youtube.com/watch?v=7jUQ7obtt0w": 755,
+    "https://www.youtube.com/watch?v=RFpfR2hXaKM": 21
   },
   "titulos": {
     "https://www.youtube.com/watch?v=7jUQ7obtt0w": "La increíble conexión entre GTA Vice City y Scarface 🤯🌴 #GTA6 #ViceCity #shorts",
-    "https://www.youtube.com/watch?v=RFpfR2hXaKM": "Aún así quede segundona en las siguientes partidas✨ #clips #apexlegends",
-    "https://www.youtube.com/watch?v=IkbPCaW0SFk": "Easter Eggs de miedo en videojuegos parte 1 #gamer #gaming #eastereggs #gtav #gamerlatino"
+    "https://www.youtube.com/watch?v=RFpfR2hXaKM": "Aún así quede segundona en las siguientes partidas✨ #clips #apexlegends"
   },
   "candidatas": [
     {
@@ -64,6 +62,13 @@ Dreamers.autoContenido("cherry", {
     },
     {
       "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgnxkyQpqbN/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796590973
+    },
+    {
+      "red": "instagram",
       "url": "https://www.instagram.com/reel/DgWUbVuBW6H/",
       "titulo": "",
       "vistas": null,
@@ -80,7 +85,7 @@ Dreamers.autoContenido("cherry", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=7jUQ7obtt0w",
       "titulo": "La increíble conexión entre GTA Vice City y Scarface 🤯🌴 #GTA6 #ViceCity #shorts",
-      "vistas": 753,
+      "vistas": 755,
       "fecha": 1795730484
     },
     {
@@ -306,13 +311,6 @@ Dreamers.autoContenido("cherry", {
       "titulo": "",
       "vistas": null,
       "fecha": 1791756419
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=IkbPCaW0SFk",
-      "titulo": "Easter Eggs de miedo en videojuegos parte 1 #gamer #gaming #eastereggs #gtav #gamerlatino",
-      "vistas": 1237,
-      "fecha": 1791754670
     }
   ]
 });

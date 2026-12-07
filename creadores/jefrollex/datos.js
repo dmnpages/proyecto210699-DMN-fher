@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Jefrollex",
   "ciudad": "Managua",
   "correo": "jefryborge97@gmail.com",
-  "seguidores": "25.3K",
+  "seguidores": "22.8K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -21,19 +21,9 @@ Dreamers.talento({
       "seguidores": "12K"
     },
     {
-      "plataforma": "X",
-      "enlace": "https://x.com/Jefrollexx",
-      "seguidores": "2.3K"
-    },
-    {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/jefrollex/",
       "seguidores": "1.2K"
-    },
-    {
-      "plataforma": "Threads",
-      "enlace": "https://www.threads.com/@jefrollex",
-      "seguidores": "198"
     },
     {
       "plataforma": "Tiktok",
@@ -48,12 +38,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/jefrollexx",
-      "seguidores": "283"
-    },
-    {
-      "plataforma": "Kick",
-      "enlace": "https://kick.com/jefrollex",
-      "seguidores": "38"
+      "seguidores": "284"
     }
   ],
   "formatos": [

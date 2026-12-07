@@ -1,5 +1,5 @@
 Dreamers.autoContenido("gmetall", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.tiktok.com/@gmetall/video/7710491527344131348",
     "https://www.tiktok.com/@gmetall/video/7709668300736761108",
@@ -143,6 +143,20 @@ Dreamers.autoContenido("gmetall", {
       "titulo": "",
       "vistas": null,
       "fecha": 1783303700
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DXamiKDDfVXGNyfePMxaj3IGl2WFNM5nOd5LNI0/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1776821624
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DWplC7gjYv6yiQVOehZ1gtjwAY8QEjaUD_9JF00/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1775176676
     },
     {
       "red": "instagram",

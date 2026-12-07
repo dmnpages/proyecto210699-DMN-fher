@@ -1,5 +1,5 @@
 Dreamers.autoContenido("fherrera14", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.youtube.com/watch?v=sdCMiS-8AQ8",
     "https://www.instagram.com/reel/Da8zJGWSQL3/",
@@ -25,7 +25,7 @@ Dreamers.autoContenido("fherrera14", {
     "https://www.youtube.com/watch?v=7TvUMYuP7uU": 52,
     "https://www.youtube.com/watch?v=WWJKMAbIEpA": 53,
     "https://www.youtube.com/watch?v=-dFAgxlp-0Y": 1435,
-    "https://www.youtube.com/watch?v=ROUeooRPrVk": 17025,
+    "https://www.youtube.com/watch?v=ROUeooRPrVk": 17033,
     "https://www.youtube.com/watch?v=s9d8RKIIuAA": 2828
   },
   "titulos": {
@@ -114,7 +114,7 @@ Dreamers.autoContenido("fherrera14", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ROUeooRPrVk",
       "titulo": "Ben 10 Opening completo | FanMade",
-      "vistas": 17025,
+      "vistas": 17033,
       "fecha": 1746200841
     },
     {
@@ -137,6 +137,20 @@ Dreamers.autoContenido("fherrera14", {
       "titulo": "",
       "vistas": null,
       "fecha": 1712683202
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/1962882458025435/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/1722982072764353/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     },
     {
       "red": "facebook",
@@ -169,13 +183,6 @@ Dreamers.autoContenido("fherrera14", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/karla.mercedes.186/posts/pfbid02ScNfVHeC4kjN54e69oU6BQrK3LnhYbkyjSLVaq2dJzG8CUqxeZBr6zHnY7EnNSa9l",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/reel/1722982072764353/",
       "titulo": "",
       "vistas": null,
       "fecha": null

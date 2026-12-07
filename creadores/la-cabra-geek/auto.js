@@ -1,5 +1,5 @@
 Dreamers.autoContenido("la-cabra-geek", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://vt.tiktok.com/ZSsUwyrh1/",
     "https://vt.tiktok.com/ZSsUwY8MX/",
@@ -143,6 +143,13 @@ Dreamers.autoContenido("la-cabra-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1783124191
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/1962882458025435/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     },
     {
       "red": "facebook",

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("fresita-agridulce", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.tiktok.com/@samy.fresita/video/7702438189063015688",
     "https://www.instagram.com/reel/DfEI7S9ugBi/",

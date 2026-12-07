@@ -1,21 +1,21 @@
 Dreamers.autoContenido("ik-evolution", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.tiktok.com/@lkevolutionelchelelokera/video/7196038003150898181",
+    "https://www.facebook.com/reel/1962882458025435/",
     "https://www.facebook.com/100064262915669/videos/1488154370125782/",
     "https://www.facebook.com/jennifer.rizo.355/posts/pfbid02q3HVTU3YoNfMRp8RAnZH2f85LkWKiKJsmBYUUr2QDaWx2s9dEaef4E8D74mQt1Mzl",
-    "https://www.facebook.com/yesling.tercero.33/posts/pfbid02fS6Vph2W6o7yfrdHnjuCLYzLdoLbwPBRcNRwCkqhzwGdDsx3rMp5gmrdqYFVK1t3l",
-    "https://www.facebook.com/kelly.belen/posts/pfbid02WXkSVEzxvwtSnDvFKdRLiq2U6CB43VCf6FCQ9b55MbpfLgTwJbHuvcjnb1riqWbhl"
+    "https://www.facebook.com/yesling.tercero.33/posts/pfbid02fS6Vph2W6o7yfrdHnjuCLYzLdoLbwPBRcNRwCkqhzwGdDsx3rMp5gmrdqYFVK1t3l"
   ],
   "reserva": [
+    "https://www.facebook.com/kelly.belen/posts/pfbid02WXkSVEzxvwtSnDvFKdRLiq2U6CB43VCf6FCQ9b55MbpfLgTwJbHuvcjnb1riqWbhl",
     "https://www.facebook.com/karla.mercedes.186/posts/pfbid02ScNfVHeC4kjN54e69oU6BQrK3LnhYbkyjSLVaq2dJzG8CUqxeZBr6zHnY7EnNSa9l",
     "https://www.facebook.com/reel/1790208169311765/",
     "https://www.facebook.com/reel/1134834719312899/",
     "https://www.facebook.com/reel/1174539078290819/",
     "https://www.facebook.com/vladimirivan.calderalovo/posts/pfbid026jL1BTqNRZfxXLs21QKBWi5Msoq9awEDG1Ghe4bS8YtsVfzs59Hr3K212C1Mymm4l",
     "https://www.facebook.com/100094782385205/videos/4653691084887476/",
-    "https://www.facebook.com/roger.enrique.pravia.cruz.2025/posts/pfbid0FPFw9gDWxiniMFaKoDuNxjUzAcWKea9niwmVV9P6Vxo3oz8feguRWLkc29M34MwGl",
-    "https://www.facebook.com/massiel.figueroa.18/posts/pfbid028vmvcGh4K487cRFPGRfvPrPUHapC4Pqq7yJbT6BWaDcfXbYKNdHgfmgFtM3Dwzzgl"
+    "https://www.facebook.com/roger.enrique.pravia.cruz.2025/posts/pfbid0FPFw9gDWxiniMFaKoDuNxjUzAcWKea9niwmVV9P6Vxo3oz8feguRWLkc29M34MwGl"
   ],
   "vistas": {
     "https://www.facebook.com/vladimirivan.calderalovo/posts/pfbid026jL1BTqNRZfxXLs21QKBWi5Msoq9awEDG1Ghe4bS8YtsVfzs59Hr3K212C1Mymm4l": 22,
@@ -28,6 +28,13 @@ Dreamers.autoContenido("ik-evolution", {
       "titulo": "",
       "vistas": null,
       "fecha": 1675458160
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/1962882458025435/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     },
     {
       "red": "facebook",

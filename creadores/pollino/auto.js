@@ -1,43 +1,57 @@
 Dreamers.autoContenido("pollino", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
+    "https://www.youtube.com/watch?v=64htcOAYD18",
+    "https://www.youtube.com/watch?v=-VOkatMNWAM",
     "https://www.youtube.com/watch?v=1DJ4GJYlSzc",
     "https://www.youtube.com/watch?v=VFKIyXwTxRU",
-    "https://www.youtube.com/watch?v=LtJF7nZPYM8",
-    "https://www.youtube.com/watch?v=JVs9P9Bkod0",
-    "https://www.youtube.com/watch?v=6fK8CdnJ3wg"
+    "https://www.youtube.com/watch?v=LtJF7nZPYM8"
   ],
   "reserva": [
+    "https://www.youtube.com/watch?v=JVs9P9Bkod0",
+    "https://www.youtube.com/watch?v=6fK8CdnJ3wg",
     "https://www.youtube.com/watch?v=lMrFmWdES9s",
-    "https://www.youtube.com/watch?v=0MrTaNlUa6E",
-    "https://www.youtube.com/watch?v=DMSrr3P01Uk",
-    "https://www.youtube.com/watch?v=4aoKXNwGrOI",
-    "https://www.youtube.com/watch?v=qHdnHBV8Wbg",
-    "https://www.youtube.com/watch?v=37s_L2KNrrk",
-    "https://www.youtube.com/watch?v=1bCvJJoqft8",
-    "https://www.tiktok.com/@pollinot/video/7711959369499413781"
+    "https://www.youtube.com/watch?v=_khQ36-fs1I",
+    "https://www.youtube.com/watch?v=6Z0u6G2ZC_4",
+    "https://www.youtube.com/watch?v=LaWH8eK_Zro",
+    "https://www.youtube.com/watch?v=fxYh0CDEg0E",
+    "https://www.youtube.com/watch?v=jjiRVACYN90"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=1DJ4GJYlSzc": 658,
-    "https://www.youtube.com/watch?v=VFKIyXwTxRU": 326,
-    "https://www.youtube.com/watch?v=LtJF7nZPYM8": 1232,
-    "https://www.youtube.com/watch?v=JVs9P9Bkod0": 474,
-    "https://www.youtube.com/watch?v=6fK8CdnJ3wg": 323,
-    "https://www.youtube.com/watch?v=lMrFmWdES9s": 609,
-    "https://www.youtube.com/watch?v=0MrTaNlUa6E": 14009,
-    "https://www.youtube.com/watch?v=DMSrr3P01Uk": 206,
+    "https://www.youtube.com/watch?v=64htcOAYD18": 681,
+    "https://www.youtube.com/watch?v=-VOkatMNWAM": 617,
+    "https://www.youtube.com/watch?v=1DJ4GJYlSzc": 1480,
+    "https://www.youtube.com/watch?v=VFKIyXwTxRU": 549,
+    "https://www.youtube.com/watch?v=LtJF7nZPYM8": 1350,
+    "https://www.youtube.com/watch?v=JVs9P9Bkod0": 544,
+    "https://www.youtube.com/watch?v=6fK8CdnJ3wg": 374,
+    "https://www.youtube.com/watch?v=lMrFmWdES9s": 734,
+    "https://www.youtube.com/watch?v=_khQ36-fs1I": 355,
+    "https://www.youtube.com/watch?v=6Z0u6G2ZC_4": 232,
+    "https://www.youtube.com/watch?v=LaWH8eK_Zro": 375,
+    "https://www.youtube.com/watch?v=fxYh0CDEg0E": 1283,
+    "https://www.youtube.com/watch?v=jjiRVACYN90": 484,
+    "https://www.youtube.com/watch?v=0MrTaNlUa6E": 14532,
+    "https://www.youtube.com/watch?v=DMSrr3P01Uk": 252,
     "https://www.youtube.com/watch?v=4aoKXNwGrOI": 349,
     "https://www.youtube.com/watch?v=qHdnHBV8Wbg": 502,
     "https://www.youtube.com/watch?v=37s_L2KNrrk": 1221,
     "https://www.youtube.com/watch?v=1bCvJJoqft8": 217
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=64htcOAYD18": "Estas 3 cosas dañan las baterías recargables",
+    "https://www.youtube.com/watch?v=-VOkatMNWAM": "Cuáles son las baterías recomendadas para un control remoto casero ?",
     "https://www.youtube.com/watch?v=1DJ4GJYlSzc": "Monitor LG UltraGear G5 / 200Hz",
     "https://www.youtube.com/watch?v=VFKIyXwTxRU": "Cómo se usa este puerto USB del Nintendo Switch?",
     "https://www.youtube.com/watch?v=LtJF7nZPYM8": "Regleta CDP / Cuidado al comprar su regleta multicontacto",
     "https://www.youtube.com/watch?v=JVs9P9Bkod0": "Cómo cambiar un código de juego Global en Ubisoft Conect?",
     "https://www.youtube.com/watch?v=6fK8CdnJ3wg": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX / Parte 5",
     "https://www.youtube.com/watch?v=lMrFmWdES9s": "Un Suscriptor me regaló Silent Hill 2 en código digital / Cómo reclamarlo en Steam ?",
+    "https://www.youtube.com/watch?v=_khQ36-fs1I": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX  Parte 3.2",
+    "https://www.youtube.com/watch?v=6Z0u6G2ZC_4": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX  / Parte 4",
+    "https://www.youtube.com/watch?v=LaWH8eK_Zro": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX  / Parte 3",
+    "https://www.youtube.com/watch?v=fxYh0CDEg0E": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX / Parte 2",
+    "https://www.youtube.com/watch?v=jjiRVACYN90": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX  / Parte 1",
     "https://www.youtube.com/watch?v=0MrTaNlUa6E": "Es cierto que GTA VI se juega mejor en Xbox?  -Vamos a probar",
     "https://www.youtube.com/watch?v=DMSrr3P01Uk": "Halo 3: ODST",
     "https://www.youtube.com/watch?v=4aoKXNwGrOI": "Halo 3: ODST (Portrait)",
@@ -48,58 +62,107 @@ Dreamers.autoContenido("pollino", {
   "candidatas": [
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=64htcOAYD18",
+      "titulo": "Estas 3 cosas dañan las baterías recargables",
+      "vistas": 681,
+      "fecha": 1796569336
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=-VOkatMNWAM",
+      "titulo": "Cuáles son las baterías recomendadas para un control remoto casero ?",
+      "vistas": 617,
+      "fecha": 1796482805
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1DJ4GJYlSzc",
       "titulo": "Monitor LG UltraGear G5 / 200Hz",
-      "vistas": 658,
+      "vistas": 1480,
       "fecha": 1796396418
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=VFKIyXwTxRU",
       "titulo": "Cómo se usa este puerto USB del Nintendo Switch?",
-      "vistas": 326,
+      "vistas": 549,
       "fecha": 1796310003
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=LtJF7nZPYM8",
       "titulo": "Regleta CDP / Cuidado al comprar su regleta multicontacto",
-      "vistas": 1232,
+      "vistas": 1350,
       "fecha": 1796223601
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=JVs9P9Bkod0",
       "titulo": "Cómo cambiar un código de juego Global en Ubisoft Conect?",
-      "vistas": 474,
+      "vistas": 544,
       "fecha": 1796179425
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=6fK8CdnJ3wg",
       "titulo": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX / Parte 5",
-      "vistas": 323,
+      "vistas": 374,
       "fecha": 1796083235
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=lMrFmWdES9s",
       "titulo": "Un Suscriptor me regaló Silent Hill 2 en código digital / Cómo reclamarlo en Steam ?",
-      "vistas": 609,
+      "vistas": 734,
       "fecha": 1796058025
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=_khQ36-fs1I",
+      "titulo": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX  Parte 3.2",
+      "vistas": 355,
+      "fecha": 1796054410
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=6Z0u6G2ZC_4",
+      "titulo": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX  / Parte 4",
+      "vistas": 232,
+      "fecha": 1796050838
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=LaWH8eK_Zro",
+      "titulo": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX  / Parte 3",
+      "vistas": 375,
+      "fecha": 1795963175
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=fxYh0CDEg0E",
+      "titulo": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX / Parte 2",
+      "vistas": 1283,
+      "fecha": 1795963058
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=jjiRVACYN90",
+      "titulo": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX  / Parte 1",
+      "vistas": 484,
+      "fecha": 1795962888
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=0MrTaNlUa6E",
       "titulo": "Es cierto que GTA VI se juega mejor en Xbox?  -Vamos a probar",
-      "vistas": 14009,
+      "vistas": 14532,
       "fecha": 1795710021
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=DMSrr3P01Uk",
       "titulo": "Halo 3: ODST",
-      "vistas": 206,
+      "vistas": 252,
       "fecha": 1795683565
     },
     {
@@ -276,55 +339,6 @@ Dreamers.autoContenido("pollino", {
       "titulo": "",
       "vistas": null,
       "fecha": 1790791598
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dd67tX2Pmlc/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790791369
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dd0Hz5RvNWQ/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790562833
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dd0Hlrav-o4/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790562717
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dd0HXCwv8N6/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790562597
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/Dcl6vM6v4zu/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1787938733
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DcgjSmBvIZl/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1787758668
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DcgjO9fPYH3/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1787758638
     }
   ]
 });

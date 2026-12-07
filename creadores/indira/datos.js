@@ -1,14 +1,14 @@
 Dreamers.talento({
   "nombre": "Indira Pellas",
   "ciudad": "Managua",
-  "seguidores": "23.6K",
+  "seguidores": "23.7K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "58.0000114440918% 51.866676330566406%",
   "fotoZoom": 1.18,
   "genero": "M",
   "nacimiento": "01-06",
-  "ambiente": true,
+  "ambiente": false,
   "categorias": [
     "Streamer",
     "Cosplayer"
@@ -17,7 +17,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/_indirapellas/",
-      "seguidores": "3.7K"
+      "seguidores": "3.8K"
     },
     {
       "plataforma": "Tiktok",
@@ -33,7 +33,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@indirapellas/",
-      "seguidores": "405"
+      "seguidores": "407"
     }
   ],
   "formatos": [
@@ -47,7 +47,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "274.9K",
+    "valor": "275.8K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

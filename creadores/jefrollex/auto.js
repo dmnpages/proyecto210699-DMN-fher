@@ -1,5 +1,5 @@
 Dreamers.autoContenido("jefrollex", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.instagram.com/reel/DgbsaykOzCQ/",
     "https://www.instagram.com/reel/DgWDEWoxbRZ/",
@@ -18,15 +18,15 @@ Dreamers.autoContenido("jefrollex", {
     "https://www.youtube.com/watch?v=X6vEDFYMgmc"
   ],
   "vistas": {
-    "https://x.com/Jefrollexx/status/2125778211124478346": 9,
-    "https://www.youtube.com/watch?v=xJeCniQq4qg": 265,
-    "https://www.youtube.com/watch?v=leNYJHWCZkk": 564,
-    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1085,
-    "https://x.com/Jefrollexx/status/2121293113754800367": 104,
-    "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7262,
+    "https://x.com/Jefrollexx/status/2125778211124478346": 10,
+    "https://www.youtube.com/watch?v=xJeCniQq4qg": 264,
+    "https://www.youtube.com/watch?v=leNYJHWCZkk": 566,
+    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1103,
+    "https://x.com/Jefrollexx/status/2121293113754800367": 105,
+    "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7307,
     "https://www.youtube.com/watch?v=7qOM-mm7mXU": 1727,
-    "https://x.com/Jefrollexx/status/2113087693647163489": 23,
-    "https://x.com/Jefrollexx/status/2113085547329491418": 19,
+    "https://x.com/Jefrollexx/status/2113087693647163489": 24,
+    "https://x.com/Jefrollexx/status/2113085547329491418": 20,
     "https://www.youtube.com/watch?v=326wxLtBKEw": 1309,
     "https://www.youtube.com/watch?v=v_xPXEPDGU8": 1134,
     "https://www.youtube.com/watch?v=wR7qnmOU2sE": 191,
@@ -35,8 +35,10 @@ Dreamers.autoContenido("jefrollex", {
     "https://www.youtube.com/watch?v=f2FYacmoeAM": 1322,
     "https://www.youtube.com/watch?v=22hrwYgkhbs": 1269,
     "https://www.youtube.com/watch?v=__S6BAuGgSk": 995,
-    "https://x.com/Jefrollexx/status/2080726354480218369": 39,
-    "https://x.com/Jefrollexx/status/2074971761385607609": 31
+    "https://www.youtube.com/watch?v=PbMu_exwPS4": 190,
+    "https://www.youtube.com/watch?v=tfg-lbk5bVM": 431,
+    "https://x.com/Jefrollexx/status/2080726354480218369": 40,
+    "https://x.com/Jefrollexx/status/2074971761385607609": 32
   },
   "titulos": {
     "https://www.youtube.com/watch?v=xJeCniQq4qg": "Meet & Food! Conoce a tus actores de doblaje favoritos este 11 de diciembre en Crowne Plaz",
@@ -51,7 +53,9 @@ Dreamers.autoContenido("jefrollex", {
     "https://www.youtube.com/watch?v=_PmL0hlLvKw": "¿Cómo así que se hacen Competencias de Farmear Aura? 🤨#aura #farmearaura #parati #viral #t",
     "https://www.youtube.com/watch?v=f2FYacmoeAM": "🔥 ¡YUUKAAI 2026 llega con invitados de lujo! 🎙️ Lalo Garza🎙️ Patricia Acevedo🎙️ Gerardo Re",
     "https://www.youtube.com/watch?v=22hrwYgkhbs": "Si JUGASTE esto, JUEGA esto... Versión ROBLOX 🤩 ##roblox #parati #robloxgames",
-    "https://www.youtube.com/watch?v=__S6BAuGgSk": "TOP 5 Juegos de TERROR en Roblox  #roblox #parati #robloxhorror #ophelia #theintruder"
+    "https://www.youtube.com/watch?v=__S6BAuGgSk": "TOP 5 Juegos de TERROR en Roblox  #roblox #parati #robloxhorror #ophelia #theintruder",
+    "https://www.youtube.com/watch?v=PbMu_exwPS4": "Ya empezaron con las bromitas en Stream 😤😅 #nicaragua #humor",
+    "https://www.youtube.com/watch?v=tfg-lbk5bVM": "Así se la MONTARON a Mi TÍO 😂🤣 #animalhospital #roblox #hospitaldeanimales #viral"
   },
   "candidatas": [
     {
@@ -79,7 +83,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2125778211124478346",
       "titulo": "",
-      "vistas": 9,
+      "vistas": 10,
       "fecha": 1795659995
     },
     {
@@ -114,7 +118,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=xJeCniQq4qg",
       "titulo": "Meet & Food! Conoce a tus actores de doblaje favoritos este 11 de diciembre en Crowne Plaz",
-      "vistas": 265,
+      "vistas": 264,
       "fecha": 1795224996
     },
     {
@@ -128,7 +132,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=leNYJHWCZkk",
       "titulo": "🔥 ¡VIVÍ UNA EXPERIENCIA EXCLUSIVA CON GERARDO REYERO EN EL MEET & FOOD | CONVENCIÓN YUUKAI",
-      "vistas": 564,
+      "vistas": 566,
       "fecha": 1794796421
     },
     {
@@ -142,7 +146,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=X6vEDFYMgmc",
       "titulo": "¿Cómo ELIMINAR el RUIDO de FONDO de tu micrófono en OBS y TIKTOK LIVE STUDIO? #obs #tiktok",
-      "vistas": 1085,
+      "vistas": 1103,
       "fecha": 1794712640
     },
     {
@@ -156,7 +160,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2121293113754800367",
       "titulo": "",
-      "vistas": 104,
+      "vistas": 105,
       "fecha": 1794590664
     },
     {
@@ -177,7 +181,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=WlSL3yswZJQ",
       "titulo": "Naruto es mi infancia y mi todo 🍥 siempre será mi anime favorito 🍥🧡#naruto #narutoshadowri",
-      "vistas": 7262,
+      "vistas": 7307,
       "fecha": 1793482951
     },
     {
@@ -198,14 +202,14 @@ Dreamers.autoContenido("jefrollex", {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2113087693647163489",
       "titulo": "",
-      "vistas": 23,
+      "vistas": 24,
       "fecha": 1792634340
     },
     {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2113085547329491418",
       "titulo": "",
-      "vistas": 19,
+      "vistas": 20,
       "fecha": 1792633828
     },
     {
@@ -286,10 +290,24 @@ Dreamers.autoContenido("jefrollex", {
       "fecha": 1786418573
     },
     {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=PbMu_exwPS4",
+      "titulo": "Ya empezaron con las bromitas en Stream 😤😅 #nicaragua #humor",
+      "vistas": 190,
+      "fecha": 1786312199
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=tfg-lbk5bVM",
+      "titulo": "Así se la MONTARON a Mi TÍO 😂🤣 #animalhospital #roblox #hospitaldeanimales #viral",
+      "vistas": 431,
+      "fecha": 1785625008
+    },
+    {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2080726354480218369",
       "titulo": "",
-      "vistas": 39,
+      "vistas": 40,
       "fecha": 1784918795
     },
     {
@@ -310,26 +328,12 @@ Dreamers.autoContenido("jefrollex", {
       "red": "x",
       "url": "https://x.com/Jefrollexx/status/2074971761385607609",
       "titulo": "",
-      "vistas": 31,
+      "vistas": 32,
       "fecha": 1783546793
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/100064262915669/videos/1488154370125782/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Fhg6ll4gZPc",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/jennifer.rizo.355/posts/pfbid02q3HVTU3YoNfMRp8RAnZH2f85LkWKiKJsmBYUUr2QDaWx2s9dEaef4E8D74mQt1Mzl",
+      "url": "https://www.facebook.com/reel/1962882458025435/",
       "titulo": "",
       "vistas": null,
       "fecha": null

@@ -1,21 +1,21 @@
 Dreamers.autoContenido("mery-rivas", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.instagram.com/p/DfsleLoM7wI/",
     "https://www.instagram.com/p/DfYnDDBvFnv/",
     "https://www.tiktok.com/@meryrivas18/video/7691159848779599122",
     "https://www.tiktok.com/@meryrivas18/video/7685183394539506951",
-    "https://www.instagram.com/reel/DggesRGBpkt/"
+    "https://www.instagram.com/reel/Dgl_QOuAfHp/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DggesRGBpkt/",
     "https://www.instagram.com/reel/DgeTfjRhNQ5/",
     "https://www.instagram.com/reel/DgbuV0ghc3c/",
     "https://www.instagram.com/reel/DgZDfqghHQh/",
     "https://www.instagram.com/reel/DgT8t9DhoLa/",
     "https://www.instagram.com/p/DgSc8KuhI3P/",
     "https://www.instagram.com/reel/DgRbHqLhwhR/",
-    "https://www.instagram.com/reel/DgO3kGXhRpL/",
-    "https://www.instagram.com/reel/DgOp2ScBlp_/"
+    "https://www.instagram.com/reel/DgO3kGXhRpL/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfsleLoM7wI/",
@@ -51,6 +51,13 @@ Dreamers.autoContenido("mery-rivas", {
       "titulo": "",
       "vistas": null,
       "fecha": 1789346196
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgl_QOuAfHp/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796531035
     },
     {
       "red": "instagram",
@@ -296,13 +303,6 @@ Dreamers.autoContenido("mery-rivas", {
       "titulo": "",
       "vistas": null,
       "fecha": 1759532395
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DPXVA96jebU/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1759531906
     }
   ]
 });

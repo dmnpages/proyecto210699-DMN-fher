@@ -1,23 +1,58 @@
 Dreamers.autoContenido("tate-kc", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
+    "https://www.instagram.com/reel/DgnXbPHuHfc/",
+    "https://www.instagram.com/reel/DgmPYBZOLWB/",
+    "https://www.instagram.com/reel/DgmNC0puFq-/",
+    "https://www.instagram.com/reel/DgmDXknOU-b/",
+    "https://www.instagram.com/reel/DgmAPcruOQi/"
+  ],
+  "reserva": [
     "https://www.instagram.com/p/DggL01fEdeA/",
     "https://www.instagram.com/reel/DgQo0orOqmZ/",
     "https://www.instagram.com/reel/DgLagJ8hdnu/",
     "https://www.tiktok.com/@tate_kc/video/7712200276718914836",
-    "https://www.instagram.com/reel/DgJSmijxW7j/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/reel/DgJSmijxW7j/",
     "https://www.tiktok.com/@tate_kc/video/7711762516107365652",
     "https://www.instagram.com/reel/DgHYgumxyPP/",
-    "https://www.instagram.com/reel/DgHSymMRhR8/",
-    "https://www.instagram.com/reel/DgBtpeaxnSu/",
-    "https://www.instagram.com/reel/DgBonQKxvju/",
-    "https://www.instagram.com/reel/Df-7t3DxWeF/",
-    "https://www.instagram.com/reel/Df-7E5mRAOY/",
-    "https://www.tiktok.com/@tate_kc/video/7710409943375039745"
+    "https://www.instagram.com/reel/DgHSymMRhR8/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgnXbPHuHfc/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796577263
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgmPYBZOLWB/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796539488
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgmNC0puFq-/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796538266
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgmDXknOU-b/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796533193
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgmAPcruOQi/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796531553
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DggL01fEdeA/",
@@ -262,41 +297,6 @@ Dreamers.autoContenido("tate-kc", {
       "titulo": "",
       "vistas": null,
       "fecha": 1786511378
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@tate_kc/video/7672210173485731093",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786325632
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DXvkOLttXy9/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1777525054
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DSs9I-ugTym/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1766700037
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DRn1k3gEeYr/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1764380816
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@tate_kc/video/7309224234566323462",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1701811383
     }
   ]
 });

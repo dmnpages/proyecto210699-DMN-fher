@@ -1,5 +1,5 @@
 Dreamers.autoContenido("neylis", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.instagram.com/p/DHKbXaAsaRc/",
     "https://www.instagram.com/p/DegFjN8FdA0/",

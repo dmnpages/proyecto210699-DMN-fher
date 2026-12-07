@@ -1,5 +1,5 @@
 Dreamers.autoContenido("marmota-geek", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.instagram.com/reel/DgeSwtVxID0/",
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk",
@@ -24,8 +24,8 @@ Dreamers.autoContenido("marmota-geek", {
     "https://www.youtube.com/watch?v=ryE1jAzjsM8": 347,
     "https://www.youtube.com/watch?v=MrTG6h3gRNw": 710,
     "https://www.youtube.com/watch?v=rFxteVW_ehU": 2019,
-    "https://www.youtube.com/watch?v=3TK4paNYZaE": 1339,
-    "https://www.youtube.com/watch?v=1cbE_TCsi0I": 2172,
+    "https://www.youtube.com/watch?v=3TK4paNYZaE": 1341,
+    "https://www.youtube.com/watch?v=1cbE_TCsi0I": 2187,
     "https://www.youtube.com/watch?v=AaXds8_7c9o": 2060
   },
   "titulos": {
@@ -247,7 +247,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=3TK4paNYZaE",
       "titulo": "¿Sabías que Dragon Ball se llamó “Zero y el Dragón Mágico”?",
-      "vistas": 1339,
+      "vistas": 1341,
       "fecha": 1786404607
     },
     {
@@ -268,7 +268,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1cbE_TCsi0I",
       "titulo": "¿Quién es Yamoshi, el primer Super Saiyajin Dios de Dragon Ball?",
-      "vistas": 2172,
+      "vistas": 2187,
       "fecha": 1786119375
     },
     {

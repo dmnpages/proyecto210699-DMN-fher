@@ -1,5 +1,5 @@
 Dreamers.autoContenido("sniva", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.instagram.com/reel/DgVg847oKV-/",
     "https://www.instagram.com/reel/DgN-o-QIFAT/",

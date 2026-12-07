@@ -1,5 +1,5 @@
 Dreamers.autoContenido("karu", {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-06",
   "elegidos": [
     "https://www.tiktok.com/@rvkaru/video/7706700370709449997",
     "https://www.tiktok.com/@rvkaru/video/7706280040689863950",
@@ -24,7 +24,7 @@ Dreamers.autoContenido("karu", {
     "https://www.youtube.com/watch?v=RTaNtGjzTik": 520,
     "https://www.youtube.com/watch?v=hx0LAbrfdHA": 301,
     "https://www.youtube.com/watch?v=BCE13ObOFyM": 183,
-    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 318,
+    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 322,
     "https://www.youtube.com/watch?v=0auwJvemmZQ": 794,
     "https://www.youtube.com/watch?v=DA_xUxRt9Ls": 1284,
     "https://www.youtube.com/watch?v=tZhu66CLu8E": 1106,
@@ -245,7 +245,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Ntv_KVJCN3E",
       "titulo": "Tutorial de como descargar el port de Twilight Princess!",
-      "vistas": 318,
+      "vistas": 322,
       "fecha": 1778421721
     },
     {
@@ -313,6 +313,13 @@ Dreamers.autoContenido("karu", {
     },
     {
       "red": "facebook",
+      "url": "https://www.facebook.com/reel/1962882458025435/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
       "url": "https://www.facebook.com/100064262915669/videos/1488154370125782/",
       "titulo": "",
       "vistas": null,
@@ -321,13 +328,6 @@ Dreamers.autoContenido("karu", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/jennifer.rizo.355/posts/pfbid02q3HVTU3YoNfMRp8RAnZH2f85LkWKiKJsmBYUUr2QDaWx2s9dEaef4E8D74mQt1Mzl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/yesling.tercero.33/posts/pfbid02fS6Vph2W6o7yfrdHnjuCLYzLdoLbwPBRcNRwCkqhzwGdDsx3rMp5gmrdqYFVK1t3l",
       "titulo": "",
       "vistas": null,
       "fecha": null

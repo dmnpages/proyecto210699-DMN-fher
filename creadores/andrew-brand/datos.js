@@ -5,7 +5,6 @@ Dreamers.talento({
   "seguidores": "4.3K",
   "descripcion": "",
   "foto": "foto-admin.webp",
-  "fundador": true,
   "seo": "",
   "posicionFoto": "59.083320617675795% 67.00000000000001%",
   "fotoZoom": 1.3200000000000003,
