@@ -1,23 +1,37 @@
 Dreamers.autoContenido("darrell-gg", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
+    "https://www.instagram.com/reel/Dgo6C3ztV5D/",
+    "https://www.instagram.com/reel/Dgo0BqqxB1L/",
     "https://www.instagram.com/reel/DgKAlPDBk6G/",
     "https://www.instagram.com/p/DgGJMOlNdi_/",
-    "https://www.instagram.com/p/DgEewSVNVwc/",
-    "https://www.instagram.com/reel/DgBVCmttTe-/",
-    "https://www.instagram.com/reel/Df_sd-dBVXM/"
+    "https://www.instagram.com/p/DgEewSVNVwc/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgBVCmttTe-/",
+    "https://www.instagram.com/reel/Df_sd-dBVXM/",
     "https://www.instagram.com/reel/DeXWsxHtimx/",
     "https://www.instagram.com/p/DdjXEQoFVkT/",
     "https://www.instagram.com/p/DcgxyVVFAxl/",
     "https://www.instagram.com/p/DWqHPksjcoS/",
     "https://www.instagram.com/p/DUHqqwmDUjg/",
-    "https://www.instagram.com/p/DTesTKDDStZ/",
-    "https://www.instagram.com/p/DRH3J1CEaIN/",
-    "https://www.tiktok.com/@darrellig/video/7050216019399099398"
+    "https://www.instagram.com/p/DTesTKDDStZ/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgo6C3ztV5D/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796628968
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgo0BqqxB1L/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796625812
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgKAlPDBk6G/",

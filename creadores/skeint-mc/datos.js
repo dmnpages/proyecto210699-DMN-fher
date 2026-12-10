@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Skeint MC",
   "ciudad": "Matagalpa",
   "correo": "iskeintplayer@gmail.com",
-  "seguidores": "785",
+  "seguidores": "788",
   "descripcion": "Creador de contenido con el objetivo de crecer y aprender en comunidad. Desea aportar sus habilidades, colaborar y compartir ideas para crear contenido de alta calidad y alcanzar nuevas metas junto a un equipo de trabajo.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50.390625% 50%",
@@ -20,23 +20,23 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/skeint_mc",
-      "seguidores": "62"
+      "seguidores": "63"
     },
     {
       "plataforma": "X",
       "enlace": "https://x.com/Skeint_MC",
-      "seguidores": "11"
+      "seguidores": "10"
     },
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/skeint_mc",
       "clave": true,
-      "seguidores": "416"
+      "seguidores": "420"
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@skeint_mc",
-      "seguidores": "171"
+      "seguidores": "170"
     }
   ],
   "formatos": [

@@ -17,7 +17,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/tio_jesfry?hvrq=MThiMnFlbDRpZnV5cw%3D%3D&utm_source=qr",
-      "seguidores": "116"
+      "seguidores": "114"
     },
     {
       "plataforma": "TikTok",
@@ -32,7 +32,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://twitch.tv/tio_jesfry",
-      "seguidores": "126"
+      "seguidores": "116"
     },
     {
       "plataforma": "Kick",
@@ -48,7 +48,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "7.8K",
+    "valor": "7.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

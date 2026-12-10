@@ -1,5 +1,5 @@
 Dreamers.autoContenido("nuevo-creador", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
     "https://www.instagram.com/reel/DgaoU6qCtEQ/",
     "https://www.instagram.com/reel/DgVay5qJEVr/",

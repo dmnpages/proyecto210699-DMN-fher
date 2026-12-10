@@ -1,5 +1,5 @@
 Dreamers.autoContenido("fer-ciech", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
     "https://www.instagram.com/reel/DgdIb9NhK7i/",
     "https://www.instagram.com/reel/DgbJG1jMDOp/",

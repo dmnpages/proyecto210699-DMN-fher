@@ -22,7 +22,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@PollinoX",
-      "seguidores": "126k",
+      "seguidores": "126K",
       "clave": true
     },
     {
@@ -33,7 +33,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/ciprianoaventura",
-      "seguidores": "84"
+      "seguidores": "85"
     }
   ],
   "formatos": [
@@ -48,7 +48,7 @@ Dreamers.talento({
     "Tecnología"
   ],
   "dato": {
-    "valor": "913.5K",
+    "valor": "915.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

@@ -1,21 +1,21 @@
 Dreamers.autoContenido("netsu", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
+    "https://www.instagram.com/reel/DgttsYcAHUy/",
     "https://www.instagram.com/reel/DgiZMX3Bujy/",
     "https://www.instagram.com/p/Dgd6nIXDehl/",
     "https://www.instagram.com/reel/Dgde-auBqKL/",
-    "https://www.instagram.com/reel/DgbgbtON3c-/",
-    "https://www.instagram.com/p/DgZHkW0ggPz/"
+    "https://www.instagram.com/reel/DgbgbtON3c-/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DgZHkW0ggPz/",
     "https://www.instagram.com/reel/DgWmxKQhsO2/",
     "https://www.instagram.com/reel/DgV865gBOjf/",
     "https://www.instagram.com/reel/DgQp24jB59S/",
     "https://www.instagram.com/reel/DgQO29oSQ_d/",
     "https://www.instagram.com/reel/DgOxM0mNBcw/",
     "https://www.instagram.com/p/DgOBpXdOKOL/",
-    "https://www.instagram.com/p/DgHHD1KlYDW/",
-    "https://www.instagram.com/reel/DgHEZioNa2L/"
+    "https://www.instagram.com/p/DgHHD1KlYDW/"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=hGxf1zdAPm4": 567,
@@ -24,9 +24,8 @@ Dreamers.autoContenido("netsu", {
     "https://www.youtube.com/watch?v=uVPjF2L2CTw": 39,
     "https://www.youtube.com/watch?v=nLOG6_0MSPo": 673,
     "https://www.youtube.com/watch?v=zbteM1uksXY": 404,
-    "https://www.youtube.com/watch?v=AOO2AetCylQ": 357,
-    "https://www.youtube.com/watch?v=EWqkieI9iO0": 81,
-    "https://www.youtube.com/watch?v=ioF0wyJFKRs": 645
+    "https://www.youtube.com/watch?v=AOO2AetCylQ": 359,
+    "https://www.youtube.com/watch?v=EWqkieI9iO0": 81
   },
   "titulos": {
     "https://www.youtube.com/watch?v=hGxf1zdAPm4": "Lanzamientos mas importantes de Nintendo Switch en 2025. #nintedoswitch #2025 #juegos",
@@ -36,10 +35,16 @@ Dreamers.autoContenido("netsu", {
     "https://www.youtube.com/watch?v=nLOG6_0MSPo": "¿Por qué Lakitu fue importante en el desarrollo de Súper Mario 64? #nintendo #mario64 #sho",
     "https://www.youtube.com/watch?v=zbteM1uksXY": "¿SABIAS QUE el menú del Gamecube tiene este secreto? #nintendo #gaming #nintendoconsole #g",
     "https://www.youtube.com/watch?v=AOO2AetCylQ": "GameCube Menu Intro. ¿Qué juegos se te recordaste al ver esta nostalgia? #nintendo #gamecu",
-    "https://www.youtube.com/watch?v=EWqkieI9iO0": "Nintendo finalmente tendrá un Directo ¡MAÑANA! #nintendo #nintendoswitch #nintendodirect",
-    "https://www.youtube.com/watch?v=ioF0wyJFKRs": "Lanzamientos de VIDEOJUEGOS más RELEVANTES en Mayo 2023. #shorts #gaming #zelda #nintendo"
+    "https://www.youtube.com/watch?v=EWqkieI9iO0": "Nintendo finalmente tendrá un Directo ¡MAÑANA! #nintendo #nintendoswitch #nintendodirect"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgttsYcAHUy/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796790264
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgiZMX3Bujy/",
@@ -303,7 +308,7 @@ Dreamers.autoContenido("netsu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=AOO2AetCylQ",
       "titulo": "GameCube Menu Intro. ¿Qué juegos se te recordaste al ver esta nostalgia? #nintendo #gamecu",
-      "vistas": 357,
+      "vistas": 359,
       "fecha": 1689551885
     },
     {
@@ -312,13 +317,6 @@ Dreamers.autoContenido("netsu", {
       "titulo": "Nintendo finalmente tendrá un Directo ¡MAÑANA! #nintendo #nintendoswitch #nintendodirect",
       "vistas": 81,
       "fecha": 1687321303
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=ioF0wyJFKRs",
-      "titulo": "Lanzamientos de VIDEOJUEGOS más RELEVANTES en Mayo 2023. #shorts #gaming #zelda #nintendo",
-      "vistas": 645,
-      "fecha": 1683004736
     }
   ]
 });

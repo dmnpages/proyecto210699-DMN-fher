@@ -1,21 +1,21 @@
 Dreamers.autoContenido("sniva", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
+    "https://www.instagram.com/reel/Dgp5ZlvIKFc/",
     "https://www.instagram.com/reel/DgVg847oKV-/",
     "https://www.instagram.com/reel/DgN-o-QIFAT/",
     "https://www.instagram.com/p/DgISwyJo322/",
-    "https://www.tiktok.com/@sniva2509/video/7711431005600648469",
-    "https://www.tiktok.com/@sniva2509/video/7710285493736312085"
+    "https://www.tiktok.com/@sniva2509/video/7711431005600648469"
   ],
   "reserva": [
+    "https://www.tiktok.com/@sniva2509/video/7710285493736312085",
     "https://www.tiktok.com/@sniva2509/video/7709945354648603925",
     "https://www.instagram.com/reel/Df7rLRzo4AF/",
     "https://www.instagram.com/p/Df3r5lBunZd/",
     "https://www.tiktok.com/@sniva2509/video/7707513353068989716",
     "https://www.tiktok.com/@sniva2509/video/7707088278821932309",
     "https://www.instagram.com/p/DflGtQ0udsk/",
-    "https://www.tiktok.com/@sniva2509/video/7706690768768961793",
-    "https://www.tiktok.com/@sniva2509/video/7704727132085194005"
+    "https://www.tiktok.com/@sniva2509/video/7706690768768961793"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=mYWDlcTpgFc": 3,
@@ -26,6 +26,13 @@ Dreamers.autoContenido("sniva", {
     "https://www.youtube.com/watch?v=dzItNLE_IbA": "tu terremoto no es mas fuerte que el mio #pokemonnintendo #pokemonchampions"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgp5ZlvIKFc/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796662184
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgVg847oKV-/",
@@ -298,13 +305,6 @@ Dreamers.autoContenido("sniva", {
       "titulo": "tu terremoto no es mas fuerte que el mio #pokemonnintendo #pokemonchampions",
       "vistas": 1175,
       "fecha": 1785433712
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DaCIreiOXoS/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1782443116
     }
   ]
 });

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("ik-evolution", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
     "https://www.tiktok.com/@lkevolutionelchelelokera/video/7196038003150898181",
     "https://www.facebook.com/reel/1962882458025435/",

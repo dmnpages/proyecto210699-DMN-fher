@@ -1,5 +1,5 @@
 Dreamers.autoContenido("lachelugaming", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
     "https://www.youtube.com/watch?v=oHE_XkyXtEQ",
     "https://www.instagram.com/reel/Dfs7IXGhDr-/",
@@ -20,16 +20,16 @@ Dreamers.autoContenido("lachelugaming", {
   "vistas": {
     "https://www.youtube.com/watch?v=oHE_XkyXtEQ": 1286,
     "https://www.youtube.com/watch?v=rJc9XXxCUYA": 3455,
-    "https://www.youtube.com/watch?v=NIAZFeqcvQs": 1877,
-    "https://x.com/LaCheluGaming/status/2117388978856792294": 249,
-    "https://www.youtube.com/watch?v=5Y3X3xkaW58": 2320,
-    "https://x.com/LaCheluGaming/status/2100949017068699836": 148,
+    "https://www.youtube.com/watch?v=NIAZFeqcvQs": 1879,
+    "https://x.com/LaCheluGaming/status/2117388978856792294": 250,
+    "https://www.youtube.com/watch?v=5Y3X3xkaW58": 2321,
+    "https://x.com/LaCheluGaming/status/2100949017068699836": 149,
     "https://www.youtube.com/watch?v=er4k2aHaV-k": 1463,
     "https://www.youtube.com/watch?v=rKk_1J_VE1g": 1265,
     "https://www.youtube.com/watch?v=xcLUZnydScI": 1413,
     "https://www.youtube.com/watch?v=TVwVrBxb5-U": 1204,
-    "https://x.com/LaCheluGaming/status/2094150461662142881": 253,
-    "https://x.com/LaCheluGaming/status/2093444698430194118": 150,
+    "https://x.com/LaCheluGaming/status/2094150461662142881": 254,
+    "https://x.com/LaCheluGaming/status/2093444698430194118": 151,
     "https://www.youtube.com/watch?v=lxmMD3Irka0": 1136,
     "https://x.com/LaCheluGaming/status/2092365391997673614": 131,
     "https://x.com/LaCheluGaming/status/2091911682251424233": 33,
@@ -39,8 +39,8 @@ Dreamers.autoContenido("lachelugaming", {
     "https://www.youtube.com/watch?v=wDMrKHG2hP0": 1253,
     "https://www.youtube.com/watch?v=joghQpJQ4Ro": 1281,
     "https://www.youtube.com/watch?v=GTyHbZuexdY": 1431,
-    "https://www.youtube.com/watch?v=2Wla9ZlOtWg": 1042,
-    "https://x.com/LaCheluGaming/status/2088361821350621399": 34
+    "https://www.youtube.com/watch?v=2Wla9ZlOtWg": 1043,
+    "https://x.com/LaCheluGaming/status/2088361821350621399": 35
   },
   "titulos": {
     "https://www.youtube.com/watch?v=oHE_XkyXtEQ": "Feliz Pumpe",
@@ -92,7 +92,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=NIAZFeqcvQs",
       "titulo": "No soporté la voz de Navi 😂",
-      "vistas": 1877,
+      "vistas": 1879,
       "fecha": 1794009928
     },
     {
@@ -106,14 +106,14 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2117388978856792294",
       "titulo": "",
-      "vistas": 249,
+      "vistas": 250,
       "fecha": 1793659846
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=5Y3X3xkaW58",
       "titulo": "Manca vs Mario",
-      "vistas": 2320,
+      "vistas": 2321,
       "fecha": 1793289867
     },
     {
@@ -127,7 +127,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2100949017068699836",
       "titulo": "",
-      "vistas": 148,
+      "vistas": 149,
       "fecha": 1789740254
     },
     {
@@ -190,14 +190,14 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2094150461662142881",
       "titulo": "",
-      "vistas": 253,
+      "vistas": 254,
       "fecha": 1788119352
     },
     {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2093444698430194118",
       "titulo": "",
-      "vistas": 150,
+      "vistas": 151,
       "fecha": 1787951085
     },
     {
@@ -309,7 +309,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=2Wla9ZlOtWg",
       "titulo": "Simio Guardian, segundo encuentro",
-      "vistas": 1042,
+      "vistas": 1043,
       "fecha": 1786896214
     },
     {
@@ -323,7 +323,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "x",
       "url": "https://x.com/LaCheluGaming/status/2088361821350621399",
       "titulo": "",
-      "vistas": 34,
+      "vistas": 35,
       "fecha": 1786739232
     },
     {

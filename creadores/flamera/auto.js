@@ -1,21 +1,21 @@
 Dreamers.autoContenido("flamera", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
     "https://www.tiktok.com/@_flamera_/video/7682579946350316820",
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401",
-    "https://www.instagram.com/reel/Dgly56tJout/",
-    "https://www.instagram.com/reel/DggnQ-4tev_/"
+    "https://www.instagram.com/reel/Dgtbb4fN7Od/",
+    "https://www.instagram.com/p/Dgsl9kLkvgT/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dgq49u7JGD7/",
+    "https://www.youtube.com/watch?v=U1NlmfEWKHs",
+    "https://www.instagram.com/reel/DgoKFwaJP-7/",
+    "https://www.instagram.com/reel/Dgly56tJout/",
+    "https://www.instagram.com/reel/DggnQ-4tev_/",
     "https://www.instagram.com/p/DggJ-IwMf_n/",
     "https://www.instagram.com/reel/DgeH3attWC9/",
-    "https://www.youtube.com/watch?v=TI1jBZ_SPNA",
-    "https://www.instagram.com/reel/DgeBlACt91d/",
-    "https://www.instagram.com/reel/DgblRkQJqY3/",
-    "https://www.instagram.com/reel/DgY-UWlJEZb/",
-    "https://www.instagram.com/reel/DgWZ_ZNp8pF/",
-    "https://www.instagram.com/reel/DgVh4kRpdUx/"
+    "https://www.youtube.com/watch?v=TI1jBZ_SPNA"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
@@ -23,13 +23,15 @@ Dreamers.autoContenido("flamera", {
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": 1304,
-    "https://www.youtube.com/watch?v=as9H2wO0Mog": 1226,
-    "https://www.youtube.com/watch?v=QDUHyiPKqqQ": 1095,
+    "https://www.youtube.com/watch?v=U1NlmfEWKHs": 1659,
+    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": 1305,
+    "https://www.youtube.com/watch?v=as9H2wO0Mog": 1228,
+    "https://www.youtube.com/watch?v=QDUHyiPKqqQ": 1097,
     "https://www.youtube.com/watch?v=PtIV-nPYAgE": 1233,
-    "https://www.youtube.com/watch?v=UbiCzXAvXOs": 3022
+    "https://www.youtube.com/watch?v=UbiCzXAvXOs": 3023
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=U1NlmfEWKHs": "7 recomendaciones de Anime para ver en Netflix Latinoamérica #netflix #animerecommendation",
     "https://www.youtube.com/watch?v=TI1jBZ_SPNA": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi",
     "https://www.youtube.com/watch?v=as9H2wO0Mog": "gustos finos #animes #vinlandsaga #codegeass  #monster #anime",
     "https://www.youtube.com/watch?v=QDUHyiPKqqQ": "farmeando aura #darklink #ocarinaoftime #farmearaura",
@@ -57,6 +59,41 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794019082
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgtbb4fN7Od/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796780692
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dgsl9kLkvgT/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796752656
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgq49u7JGD7/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796695510
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=U1NlmfEWKHs",
+      "titulo": "7 recomendaciones de Anime para ver en Netflix Latinoamérica #netflix #animerecommendation",
+      "vistas": 1659,
+      "fecha": 1796612966
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgoKFwaJP-7/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796603826
     },
     {
       "red": "instagram",
@@ -90,7 +127,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=TI1jBZ_SPNA",
       "titulo": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi",
-      "vistas": 1304,
+      "vistas": 1305,
       "fecha": 1796264748
     },
     {
@@ -160,7 +197,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=as9H2wO0Mog",
       "titulo": "gustos finos #animes #vinlandsaga #codegeass  #monster #anime",
-      "vistas": 1226,
+      "vistas": 1228,
       "fecha": 1795711179
     },
     {
@@ -237,7 +274,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=QDUHyiPKqqQ",
       "titulo": "farmeando aura #darklink #ocarinaoftime #farmearaura",
-      "vistas": 1095,
+      "vistas": 1097,
       "fecha": 1795290468
     },
     {
@@ -258,7 +295,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=UbiCzXAvXOs",
       "titulo": "¿ cual es la mejor batalla del anime ??  #batallaanime #anime #peleasanime",
-      "vistas": 3022,
+      "vistas": 3023,
       "fecha": 1795228172
     },
     {
@@ -281,41 +318,6 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795142692
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df6CicmJ5yq/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795056363
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@_flamera_/video/7709707301397056769",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795056113
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df53FsXpZdQ/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795050360
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@_flamera_/video/7709681730973633798",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795050159
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@_flamera_/video/7709337638829870337",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794970044
     }
   ]
 });

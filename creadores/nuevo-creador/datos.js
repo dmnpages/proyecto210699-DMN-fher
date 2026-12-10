@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Guadalupe",
   "ciudad": "",
   "correo": "Guadalupep14@gmail.com",
-  "seguidores": "56.1K",
+  "seguidores": "56K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -21,7 +21,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@chibimegane14",
-      "seguidores": "50.2K",
+      "seguidores": "50.1K",
       "clave": true
     }
   ],

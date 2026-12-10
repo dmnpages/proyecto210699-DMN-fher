@@ -1,5 +1,5 @@
 Dreamers.autoContenido("karu", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
     "https://www.tiktok.com/@rvkaru/video/7706700370709449997",
     "https://www.tiktok.com/@rvkaru/video/7706280040689863950",
@@ -22,9 +22,9 @@ Dreamers.autoContenido("karu", {
     "https://www.youtube.com/watch?v=Eofo_oQA27I": 25,
     "https://www.youtube.com/watch?v=cw2HIyJkWzY": 782,
     "https://www.youtube.com/watch?v=RTaNtGjzTik": 520,
-    "https://www.youtube.com/watch?v=hx0LAbrfdHA": 301,
+    "https://www.youtube.com/watch?v=hx0LAbrfdHA": 302,
     "https://www.youtube.com/watch?v=BCE13ObOFyM": 183,
-    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 322,
+    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 327,
     "https://www.youtube.com/watch?v=0auwJvemmZQ": 794,
     "https://www.youtube.com/watch?v=DA_xUxRt9Ls": 1284,
     "https://www.youtube.com/watch?v=tZhu66CLu8E": 1106,
@@ -231,7 +231,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=hx0LAbrfdHA",
       "titulo": "El port de Twilight Princess es increíble",
-      "vistas": 301,
+      "vistas": 302,
       "fecha": 1778427234
     },
     {
@@ -245,7 +245,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Ntv_KVJCN3E",
       "titulo": "Tutorial de como descargar el port de Twilight Princess!",
-      "vistas": 322,
+      "vistas": 327,
       "fecha": 1778421721
     },
     {

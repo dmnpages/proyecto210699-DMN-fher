@@ -1,23 +1,27 @@
 Dreamers.autoContenido("pollino", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
-    "https://www.youtube.com/watch?v=64htcOAYD18",
+    "https://www.youtube.com/watch?v=evDuNYR6Iis",
+    "https://www.youtube.com/watch?v=ar140n8EjxM",
+    "https://www.youtube.com/watch?v=K89QJDZ-_Kg",
+    "https://www.youtube.com/watch?v=iKsbIRFUrMg",
+    "https://www.youtube.com/watch?v=64htcOAYD18"
+  ],
+  "reserva": [
     "https://www.youtube.com/watch?v=-VOkatMNWAM",
     "https://www.youtube.com/watch?v=1DJ4GJYlSzc",
     "https://www.youtube.com/watch?v=VFKIyXwTxRU",
-    "https://www.youtube.com/watch?v=LtJF7nZPYM8"
-  ],
-  "reserva": [
+    "https://www.youtube.com/watch?v=LtJF7nZPYM8",
     "https://www.youtube.com/watch?v=JVs9P9Bkod0",
     "https://www.youtube.com/watch?v=6fK8CdnJ3wg",
     "https://www.youtube.com/watch?v=lMrFmWdES9s",
-    "https://www.youtube.com/watch?v=_khQ36-fs1I",
-    "https://www.youtube.com/watch?v=6Z0u6G2ZC_4",
-    "https://www.youtube.com/watch?v=LaWH8eK_Zro",
-    "https://www.youtube.com/watch?v=fxYh0CDEg0E",
-    "https://www.youtube.com/watch?v=jjiRVACYN90"
+    "https://www.youtube.com/watch?v=_khQ36-fs1I"
   ],
   "vistas": {
+    "https://www.youtube.com/watch?v=evDuNYR6Iis": 459,
+    "https://www.youtube.com/watch?v=ar140n8EjxM": 291,
+    "https://www.youtube.com/watch?v=K89QJDZ-_Kg": 1098,
+    "https://www.youtube.com/watch?v=iKsbIRFUrMg": 988,
     "https://www.youtube.com/watch?v=64htcOAYD18": 681,
     "https://www.youtube.com/watch?v=-VOkatMNWAM": 617,
     "https://www.youtube.com/watch?v=1DJ4GJYlSzc": 1480,
@@ -31,7 +35,6 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=LaWH8eK_Zro": 375,
     "https://www.youtube.com/watch?v=fxYh0CDEg0E": 1283,
     "https://www.youtube.com/watch?v=jjiRVACYN90": 484,
-    "https://www.youtube.com/watch?v=0MrTaNlUa6E": 14532,
     "https://www.youtube.com/watch?v=DMSrr3P01Uk": 252,
     "https://www.youtube.com/watch?v=4aoKXNwGrOI": 349,
     "https://www.youtube.com/watch?v=qHdnHBV8Wbg": 502,
@@ -39,6 +42,10 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=1bCvJJoqft8": 217
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=evDuNYR6Iis": "Cómo se usan los diferentes puertos de un Dock de Nintendo Switch?",
+    "https://www.youtube.com/watch?v=ar140n8EjxM": "Estas 3 cosas dañan las baterías recargables / Parte 3",
+    "https://www.youtube.com/watch?v=K89QJDZ-_Kg": "Mi monitor no tiene altavoces para Conectar mi Nintendo Switch/ Resuelto",
+    "https://www.youtube.com/watch?v=iKsbIRFUrMg": "Estas 3 cosas dañan las baterías recargables / Parte 4",
     "https://www.youtube.com/watch?v=64htcOAYD18": "Estas 3 cosas dañan las baterías recargables",
     "https://www.youtube.com/watch?v=-VOkatMNWAM": "Cuáles son las baterías recomendadas para un control remoto casero ?",
     "https://www.youtube.com/watch?v=1DJ4GJYlSzc": "Monitor LG UltraGear G5 / 200Hz",
@@ -52,7 +59,6 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=LaWH8eK_Zro": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX  / Parte 3",
     "https://www.youtube.com/watch?v=fxYh0CDEg0E": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX / Parte 2",
     "https://www.youtube.com/watch?v=jjiRVACYN90": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX  / Parte 1",
-    "https://www.youtube.com/watch?v=0MrTaNlUa6E": "Es cierto que GTA VI se juega mejor en Xbox?  -Vamos a probar",
     "https://www.youtube.com/watch?v=DMSrr3P01Uk": "Halo 3: ODST",
     "https://www.youtube.com/watch?v=4aoKXNwGrOI": "Halo 3: ODST (Portrait)",
     "https://www.youtube.com/watch?v=qHdnHBV8Wbg": "Mi Xbox Series X NO da Sonido ni permite 4k ni 1440p / Resuelto",
@@ -60,6 +66,34 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=1bCvJJoqft8": "Estas 3 cosas debería tener el nuevo Xbox Helix para que lo compren en masa / Parte 4"
   },
   "candidatas": [
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=evDuNYR6Iis",
+      "titulo": "Cómo se usan los diferentes puertos de un Dock de Nintendo Switch?",
+      "vistas": 459,
+      "fecha": 1796742001
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=ar140n8EjxM",
+      "titulo": "Estas 3 cosas dañan las baterías recargables / Parte 3",
+      "vistas": 291,
+      "fecha": 1796734832
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=K89QJDZ-_Kg",
+      "titulo": "Mi monitor no tiene altavoces para Conectar mi Nintendo Switch/ Resuelto",
+      "vistas": 1098,
+      "fecha": 1796657249
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=iKsbIRFUrMg",
+      "titulo": "Estas 3 cosas dañan las baterías recargables / Parte 4",
+      "vistas": 988,
+      "fecha": 1796652009
+    },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=64htcOAYD18",
@@ -150,13 +184,6 @@ Dreamers.autoContenido("pollino", {
       "titulo": "Los Streamers queremos estas 3 cosas en el nuevo Xbox HELIX  / Parte 1",
       "vistas": 484,
       "fecha": 1795962888
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=0MrTaNlUa6E",
-      "titulo": "Es cierto que GTA VI se juega mejor en Xbox?  -Vamos a probar",
-      "vistas": 14532,
-      "fecha": 1795710021
     },
     {
       "red": "youtube",
@@ -318,27 +345,6 @@ Dreamers.autoContenido("pollino", {
       "titulo": "",
       "vistas": null,
       "fecha": 1791991911
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7695897176358047028",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1791840693
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7695061016333258036",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1791646009
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dd68JUpvo44/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790791598
     }
   ]
 });

@@ -61,9 +61,9 @@ Dreamers.listaTalentos = [
   "dani",
   "jefrollex",
   "ashlys21",
-  "tio-jesfry",
-  "jade-roas",
   "elmonshe",
+  "jade-roas",
+  "tio-jesfry",
   "ladelapar",
   "fherrera14"
 ];

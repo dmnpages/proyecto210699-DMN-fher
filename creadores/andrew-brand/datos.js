@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Andrew Brand",
   "ciudad": "Managua",
   "correo": "andrewyaoi14@gmail.com",
-  "seguidores": "4.3K",
+  "seguidores": "4.5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -21,13 +21,13 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@marka_nerd2.0",
-      "seguidores": "2K",
+      "seguidores": "2.1K",
       "clave": true
     },
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/andrew_yaoi?dmpr=Nmt2OWpqdDQyZmJy",
-      "seguidores": "1.3K"
+      "seguidores": "1.4K"
     }
   ],
   "formatos": [
@@ -40,7 +40,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "75.5K",
+    "valor": "76.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

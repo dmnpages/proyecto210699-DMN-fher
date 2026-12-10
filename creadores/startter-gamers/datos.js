@@ -36,12 +36,12 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/StartterGamers",
-      "seguidores": "479"
+      "seguidores": "496"
     },
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@starttergamers",
-      "seguidores": "702"
+      "seguidores": "703"
     }
   ],
   "formatos": [
@@ -79,7 +79,7 @@ Dreamers.talento({
     }
   ],
   "dato": {
-    "valor": "51.2K",
+    "valor": "51.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

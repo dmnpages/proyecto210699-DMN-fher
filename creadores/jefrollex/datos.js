@@ -33,7 +33,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@Jefrollex",
-      "seguidores": "3.8k"
+      "seguidores": "3.8K"
     },
     {
       "plataforma": "Twitch",
@@ -50,7 +50,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "73.8K",
+    "valor": "73.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

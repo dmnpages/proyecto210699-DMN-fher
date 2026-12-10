@@ -1,5 +1,5 @@
 Dreamers.autoContenido("dragonxlr", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
     "https://www.twitch.tv/dragonxlrgames",
     "https://www.instagram.com/p/Dgf69OXNICb/",

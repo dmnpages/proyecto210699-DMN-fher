@@ -32,7 +32,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/marmotageek/",
-      "seguidores": "788"
+      "seguidores": "789"
     },
     {
       "plataforma": "Facebook",

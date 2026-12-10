@@ -1,23 +1,30 @@
 Dreamers.autoContenido("itssomau", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
+    "https://www.instagram.com/reel/DgqspfwIxPF/",
     "https://www.instagram.com/reel/Dgd0GSEgypr/",
     "https://www.instagram.com/reel/DgaQl6CAYMV/",
     "https://www.instagram.com/reel/DgV6u62A0FB/",
-    "https://www.instagram.com/reel/DgMVnDRS7qD/",
-    "https://www.tiktok.com/@springtrap1584/video/7712169569137282312"
+    "https://www.instagram.com/reel/DgMVnDRS7qD/"
   ],
   "reserva": [
+    "https://www.tiktok.com/@springtrap1584/video/7712169569137282312",
     "https://www.tiktok.com/@springtrap1584/video/7711599690118139154",
     "https://www.instagram.com/reel/DgEfaxbALf6/",
     "https://www.tiktok.com/@springtrap1584/video/7711173811680398599",
     "https://www.tiktok.com/@springtrap1584/video/7710800925891628306",
     "https://www.tiktok.com/@springtrap1584/video/7710403912448183559",
     "https://www.instagram.com/reel/Df947skA7kt/",
-    "https://www.tiktok.com/@springtrap1584/video/7710104693250231559",
-    "https://www.tiktok.com/@springtrap1584/video/7710091494551489800"
+    "https://www.tiktok.com/@springtrap1584/video/7710104693250231559"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgqspfwIxPF/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796689053
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dgd0GSEgypr/",
@@ -290,13 +297,6 @@ Dreamers.autoContenido("itssomau", {
       "titulo": "",
       "vistas": null,
       "fecha": 1792559502
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DeYYI-HuvJe/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1791779354
     }
   ]
 });

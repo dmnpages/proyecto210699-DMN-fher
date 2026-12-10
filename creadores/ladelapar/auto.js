@@ -1,23 +1,44 @@
 Dreamers.autoContenido("ladelapar", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
+    "https://www.instagram.com/p/DgqVJ9OmmUM/",
+    "https://www.instagram.com/p/DgqUnU3GieX/",
+    "https://www.instagram.com/p/Dgo3k3FI2_t/",
     "https://www.instagram.com/reel/DglLZqoocFD/",
-    "https://www.instagram.com/reel/Dgg9D8YxBsm/",
-    "https://www.instagram.com/reel/DgWUdGkNRYK/",
-    "https://www.instagram.com/reel/DgNZRW4tJh8/",
-    "https://www.instagram.com/p/DgJUwqHjTg6/"
+    "https://www.instagram.com/reel/Dgg9D8YxBsm/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgWUdGkNRYK/",
+    "https://www.instagram.com/reel/DgNZRW4tJh8/",
+    "https://www.instagram.com/p/DgJUwqHjTg6/",
     "https://www.instagram.com/reel/DgIbzNHI7XR/",
     "https://www.instagram.com/p/DfTZN7jtmsl/",
     "https://www.instagram.com/p/Dch-2wxjdLE/",
     "https://www.instagram.com/p/DOiKWCTjWio/",
-    "https://www.instagram.com/p/DM_0wHrt9KR/",
-    "https://www.instagram.com/p/DL6whNhM9GW/",
-    "https://www.instagram.com/p/DL6rlzEMG7K/",
-    "https://www.instagram.com/p/DLMJHrON3Mf/"
+    "https://www.instagram.com/p/DM_0wHrt9KR/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgqVJ9OmmUM/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796676736
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgqUnU3GieX/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796676452
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dgo3k3FI2_t/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796627673
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DglLZqoocFD/",

@@ -1,28 +1,38 @@
 Dreamers.autoContenido("startter-gamers", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
     "https://www.twitch.tv/starttergamers",
     "https://www.facebook.com/reel/2324700334988065/",
-    "https://www.instagram.com/reel/DgkztpAxExt/",
-    "https://www.instagram.com/reel/DgiSm5jhL6W/",
-    "https://www.instagram.com/reel/DggBCncBDh7/"
+    "https://www.instagram.com/reel/Dgu71qdR-if/",
+    "https://www.youtube.com/watch?v=iL6eqWLA4XU",
+    "https://www.youtube.com/watch?v=Q1eFThuJVmk"
   ],
   "reserva": [
-    "https://www.instagram.com/reel/Dgd8CwyR25Q/",
-    "https://www.instagram.com/reel/DgaARNfhtAk/",
-    "https://www.instagram.com/reel/DgXbpBdhBkg/",
-    "https://www.instagram.com/p/DgV6fqalJpl/",
-    "https://www.instagram.com/reel/DgQfOiKuz8K/",
-    "https://www.instagram.com/reel/DgLomFRNmyE/",
-    "https://www.tiktok.com/@starttergamers/video/7712242005434305812",
-    "https://www.instagram.com/reel/DgDiVzny191/"
+    "https://www.youtube.com/watch?v=4ajLbtFwqaU",
+    "https://www.youtube.com/watch?v=Ei8Z5WPJtf0",
+    "https://www.instagram.com/reel/Dgs0NlOhkMp/",
+    "https://www.instagram.com/reel/Dgsg1-zhpCH/",
+    "https://www.instagram.com/reel/Dgq0Zr5Ruq7/",
+    "https://www.instagram.com/reel/DgoKxuXRo95/",
+    "https://www.instagram.com/reel/DgkztpAxExt/",
+    "https://www.instagram.com/reel/DgiSm5jhL6W/"
   ],
   "fijados": [
     "https://www.twitch.tv/starttergamers",
     "https://www.facebook.com/reel/2324700334988065/"
   ],
   "vistas": {
-    "https://www.facebook.com/reel/2324700334988065/": 5
+    "https://www.facebook.com/reel/2324700334988065/": 5,
+    "https://www.youtube.com/watch?v=iL6eqWLA4XU": 129,
+    "https://www.youtube.com/watch?v=Q1eFThuJVmk": 650,
+    "https://www.youtube.com/watch?v=4ajLbtFwqaU": 473,
+    "https://www.youtube.com/watch?v=Ei8Z5WPJtf0": 400
+  },
+  "titulos": {
+    "https://www.youtube.com/watch?v=iL6eqWLA4XU": "La Cueva Secreta en la region de los Zora. #nintendo #starttergamers",
+    "https://www.youtube.com/watch?v=Q1eFThuJVmk": "Link Vs Dark Link #nintendo #starttergamers #gamer",
+    "https://www.youtube.com/watch?v=4ajLbtFwqaU": "Ocarina Of Time es Hermoso #nintendo #gamer #starttergamers",
+    "https://www.youtube.com/watch?v=Ei8Z5WPJtf0": "Eres Hermoso Coraje. 😍 #nintendo #gamer #starttergamers"
   },
   "candidatas": [
     {
@@ -38,6 +48,69 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": 5,
       "fecha": null
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgu71qdR-if/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796831235
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=iL6eqWLA4XU",
+      "titulo": "La Cueva Secreta en la region de los Zora. #nintendo #starttergamers",
+      "vistas": 129,
+      "fecha": 1796763959
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Q1eFThuJVmk",
+      "titulo": "Link Vs Dark Link #nintendo #starttergamers #gamer",
+      "vistas": 650,
+      "fecha": 1796763880
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=4ajLbtFwqaU",
+      "titulo": "Ocarina Of Time es Hermoso #nintendo #gamer #starttergamers",
+      "vistas": 473,
+      "fecha": 1796763813
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ei8Z5WPJtf0",
+      "titulo": "Eres Hermoso Coraje. 😍 #nintendo #gamer #starttergamers",
+      "vistas": 400,
+      "fecha": 1796763744
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgs0NlOhkMp/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796760128
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgsg1-zhpCH/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796749973
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgq0Zr5Ruq7/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796693118
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgoKxuXRo95/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796604186
     },
     {
       "red": "instagram",
@@ -241,69 +314,6 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794420364
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DfluMQdgVip/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794374606
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7706728501348601109",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794362557
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DflV5m6BZRn/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794361871
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfkNf9tNiVV/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794323912
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7706513176879303957",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794312423
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/Dfi1PdmjrHD/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794277639
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfihOXlNa1R/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794267145
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7706317943411330324",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794266966
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DffwlX0B1VQ/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794174534
     }
   ]
 });

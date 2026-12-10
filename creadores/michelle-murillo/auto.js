@@ -1,21 +1,21 @@
 Dreamers.autoContenido("michelle-murillo", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
+    "https://www.instagram.com/reel/DgtRLi7JtNZ/",
+    "https://www.instagram.com/reel/DgrCdqDvxrL/",
+    "https://www.instagram.com/reel/DgqO3IaJNRW/",
     "https://www.instagram.com/reel/DgnfBuYpGbV/",
-    "https://www.instagram.com/p/DglaD4uo8he/",
-    "https://www.instagram.com/reel/DglROqfJsF1/",
-    "https://www.instagram.com/reel/Dgjk57ku0ys/",
-    "https://www.instagram.com/reel/DgijZboJZ6w/"
+    "https://www.instagram.com/p/DglaD4uo8he/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DglROqfJsF1/",
+    "https://www.instagram.com/reel/Dgjk57ku0ys/",
+    "https://www.instagram.com/reel/DgijZboJZ6w/",
     "https://www.instagram.com/reel/Dgggne4JBrM/",
     "https://www.instagram.com/reel/DgdH_McpwHO/",
     "https://www.instagram.com/reel/DgbtkJuRCM7/",
     "https://www.instagram.com/reel/DgVjRp4PfE9/",
-    "https://www.instagram.com/reel/DgVjAPVvVD7/",
-    "https://www.instagram.com/reel/DgVi4enPYq5/",
-    "https://www.instagram.com/reel/DgN2o0Uzq81/",
-    "https://www.instagram.com/reel/DgN0kuhvZfz/"
+    "https://www.instagram.com/reel/DgVjAPVvVD7/"
   ],
   "vistas": {
     "https://www.tiktok.com/@micheladamiaw/video/7711795213500452104": 335,
@@ -31,6 +31,27 @@ Dreamers.autoContenido("michelle-murillo", {
     "https://www.tiktok.com/@micheladamiaw/video/7705508453015473426": 272
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgtRLi7JtNZ/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796775315
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgrCdqDvxrL/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796700490
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgqO3IaJNRW/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796673436
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgnfBuYpGbV/",
@@ -289,27 +310,6 @@ Dreamers.autoContenido("michelle-murillo", {
       "titulo": "",
       "vistas": 272,
       "fecha": 1794078492
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfbIU1oRUAO/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794019209
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dfanvn_Pj-e/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794002127
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfMPpt8PveD/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793519734
     }
   ]
 });

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("mia-cano", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
     "https://www.instagram.com/reel/DgjQh7sRtRr/",
     "https://www.tiktok.com/@miacano0/video/7711929145374100757",

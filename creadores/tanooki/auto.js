@@ -1,5 +1,5 @@
 Dreamers.autoContenido("tanooki", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
     "https://www.instagram.com/reel/Dgndkh1PYkc/",
     "https://www.instagram.com/reel/DgTkNedg7yU/",
@@ -19,8 +19,8 @@ Dreamers.autoContenido("tanooki", {
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=z9vqpZsKdNY": 1302,
-    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1178,
-    "https://www.youtube.com/watch?v=n5VQxdiDjX8": 521,
+    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1202,
+    "https://www.youtube.com/watch?v=n5VQxdiDjX8": 522,
     "https://www.youtube.com/watch?v=RPNDBNK4Nl4": 863,
     "https://www.youtube.com/watch?v=JazISX-sYQ0": 1587,
     "https://www.youtube.com/watch?v=7FoJHOFtl0s": 926,
@@ -32,7 +32,7 @@ Dreamers.autoContenido("tanooki", {
     "https://www.youtube.com/watch?v=rAbR_is8_YA": 1384,
     "https://www.youtube.com/watch?v=94LxZWVC43A": 1656,
     "https://www.youtube.com/watch?v=TGC3M78z8uU": 41,
-    "https://www.youtube.com/watch?v=w-omg5JO6Uk": 779
+    "https://www.youtube.com/watch?v=w-omg5JO6Uk": 781
   },
   "titulos": {
     "https://www.youtube.com/watch?v=z9vqpZsKdNY": "Estoy cansado jefeee, que hagooo😭😭😭 Ustedes ya lo tienen? 😔🌸#fortnite   #onepiece   #fortn",
@@ -217,14 +217,14 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Oh0fRk6mfQk",
       "titulo": "Creen que Just Animations es mejor que Actions & Stuff? Cuentenme en los comentarios👀 #min",
-      "vistas": 1178,
+      "vistas": 1202,
       "fecha": 1791349887
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=n5VQxdiDjX8",
       "titulo": "Un pequeño edit de Union Latina❤️ #minecraft #minecraftedit #minecraftshorts #minecraftsmp",
-      "vistas": 521,
+      "vistas": 522,
       "fecha": 1785012902
     },
     {
@@ -308,7 +308,7 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=w-omg5JO6Uk",
       "titulo": "Cual shader me recomiendan? para Java o Bedrock👀 #minecraft #minecraftshorts #minecraftsha",
-      "vistas": 779,
+      "vistas": 781,
       "fecha": 1780848836
     },
     {

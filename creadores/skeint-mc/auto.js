@@ -1,5 +1,5 @@
 Dreamers.autoContenido("skeint-mc", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
     "https://www.youtube.com/watch?v=wVexmndiU0k",
     "https://www.youtube.com/watch?v=2Ypx2QKWAnY",
@@ -23,10 +23,10 @@ Dreamers.autoContenido("skeint-mc", {
     "https://www.youtube.com/watch?v=K3pmD9Lzv8c": 210,
     "https://www.youtube.com/watch?v=P7txP8LeTNg": 608,
     "https://www.youtube.com/watch?v=pZJhK3HaZdg": 482,
-    "https://x.com/Skeint_MC/status/2125566643556192530": 30,
-    "https://x.com/Skeint_MC/status/2096031490312126948": 11,
+    "https://x.com/Skeint_MC/status/2125566643556192530": 33,
+    "https://x.com/Skeint_MC/status/2096031490312126948": 12,
     "https://www.youtube.com/watch?v=W9_kjVclHyM": 1229,
-    "https://x.com/Skeint_MC/status/2090312157556506818": 150,
+    "https://x.com/Skeint_MC/status/2090312157556506818": 151,
     "https://www.youtube.com/watch?v=MvBo6lM1pw4": 371,
     "https://www.youtube.com/watch?v=KeHa-V9TcZ4": 912,
     "https://x.com/Skeint_MC/status/2082685215034449992": 1,
@@ -45,7 +45,7 @@ Dreamers.autoContenido("skeint-mc", {
     "https://x.com/Skeint_MC/status/2070608592026337527": 16,
     "https://x.com/Skeint_MC/status/2070607500311724077": 19,
     "https://x.com/Skeint_MC/status/2070605406397944174": 13,
-    "https://x.com/Skeint_MC/status/2057509196703158389": 157
+    "https://x.com/Skeint_MC/status/2057509196703158389": 163
   },
   "titulos": {
     "https://www.youtube.com/watch?v=wVexmndiU0k": "Pin Gratis de Clash Royale en la Supercell Store",
@@ -112,14 +112,14 @@ Dreamers.autoContenido("skeint-mc", {
       "red": "x",
       "url": "https://x.com/Skeint_MC/status/2125566643556192530",
       "titulo": "",
-      "vistas": 30,
+      "vistas": 33,
       "fecha": 1795609553
     },
     {
       "red": "x",
       "url": "https://x.com/Skeint_MC/status/2096031490312126948",
       "titulo": "",
-      "vistas": 11,
+      "vistas": 12,
       "fecha": 1788567824
     },
     {
@@ -133,7 +133,7 @@ Dreamers.autoContenido("skeint-mc", {
       "red": "x",
       "url": "https://x.com/Skeint_MC/status/2090312157556506818",
       "titulo": "",
-      "vistas": 150,
+      "vistas": 151,
       "fecha": 1787204229
     },
     {
@@ -343,7 +343,7 @@ Dreamers.autoContenido("skeint-mc", {
       "red": "x",
       "url": "https://x.com/Skeint_MC/status/2057509196703158389",
       "titulo": "",
-      "vistas": 157,
+      "vistas": 163,
       "fecha": 1779383393
     }
   ]

@@ -1,21 +1,21 @@
 Dreamers.autoContenido("kimera", {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "elegidos": [
+    "https://www.instagram.com/reel/DgrMNDPMKyN/",
+    "https://www.instagram.com/p/DgqON8NiVxt/",
     "https://www.instagram.com/reel/DghEuEMP7s1/",
     "https://www.instagram.com/p/DgdWOsyEYdi/",
-    "https://www.instagram.com/p/DgakI2InX9g/",
-    "https://www.instagram.com/reel/DgQdq2YvDnZ/",
-    "https://www.youtube.com/watch?v=ivLugKZK8Dk"
+    "https://www.instagram.com/p/DgakI2InX9g/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgQdq2YvDnZ/",
+    "https://www.youtube.com/watch?v=ivLugKZK8Dk",
     "https://www.instagram.com/reel/DgLpJFFvZ_j/",
     "https://www.tiktok.com/@kimerasm/video/7711879654684069127",
     "https://www.tiktok.com/@kimerasm/video/7711513714188504338",
     "https://www.tiktok.com/@kimerasm/video/7711477824737103111",
     "https://www.youtube.com/watch?v=-JGiNhICdXI",
-    "https://www.tiktok.com/@kimerasm/video/7711234739323112711",
-    "https://www.tiktok.com/@kimerasm/video/7711159207248153864",
-    "https://www.tiktok.com/@kimerasm/video/7711099770529484050"
+    "https://www.tiktok.com/@kimerasm/video/7711234739323112711"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=ivLugKZK8Dk": 15,
@@ -32,6 +32,20 @@ Dreamers.autoContenido("kimera", {
     "https://www.youtube.com/watch?v=lr5B8XBi8Os": "El GRAN PROBLEMA de switch 2 #nintendo #nintendoswitch2 #switch2 #gaming"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgrMNDPMKyN/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796705597
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DgqON8NiVxt/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796673099
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DghEuEMP7s1/",
@@ -297,20 +311,6 @@ Dreamers.autoContenido("kimera", {
       "titulo": "El GRAN PROBLEMA de switch 2 #nintendo #nintendoswitch2 #switch2 #gaming",
       "vistas": 2324,
       "fecha": 1792961217
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/De7cROCvpBL/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792955924
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/De4uul5vbxa/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792864938
     }
   ]
 });
