@@ -1,4 +1,4 @@
 Dreamers.formulario = {
-  "activo": true,
+  "activo": false,
   "patrocinadores": false
 };
