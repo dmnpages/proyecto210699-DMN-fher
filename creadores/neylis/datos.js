@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Neylis",
   "ciudad": "Matagalpa",
-  "seguidores": "2.6K",
+  "seguidores": "2.7K",
   "descripcion": "Cosplayer y creadora de contenido enfocada en el entorno de la cultura pop asiática, el anime y videojuegos.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -14,7 +14,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/_neylis_/",
-      "seguidores": "1.4K"
+      "seguidores": "1.5K"
     },
     {
       "plataforma": "Tiktok",
@@ -36,7 +36,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "49.8K",
+    "valor": "50.4K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "El Profe",
   "ciudad": "Managua",
   "correo": "alvinmartingomezrivera@gmail.com",
-  "seguidores": "3.2K",
+  "seguidores": "3.3K",
   "descripcion": "Creador de contenido creativo disciplinado, enfocado en impulsar eventos con pasión y trabajo duro. Con presencia constante en redes y una comunidad fiel que respalda su trabajo, aporta compromiso total en equipo y genera confianza en cada proyecto.",
   "foto": "foto-admin.webp",
   "seo": {
@@ -23,7 +23,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@figuraelprofe?_r=1&_t=ZS-9Bqm7TQdJ5g",
-      "seguidores": "3.2K"
+      "seguidores": "3.3K"
     }
   ],
   "formatos": [
@@ -33,7 +33,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "54K",
+    "valor": "54.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

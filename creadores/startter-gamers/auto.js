@@ -1,21 +1,21 @@
 Dreamers.autoContenido("startter-gamers", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.twitch.tv/starttergamers",
     "https://www.facebook.com/reel/2324700334988065/",
-    "https://www.instagram.com/reel/Dgu71qdR-if/",
-    "https://www.youtube.com/watch?v=iL6eqWLA4XU",
-    "https://www.youtube.com/watch?v=Q1eFThuJVmk"
+    "https://www.youtube.com/watch?v=jOBdtMDs26s",
+    "https://www.youtube.com/watch?v=r_VDXWiwKKY",
+    "https://www.instagram.com/reel/Dgu71qdR-if/"
   ],
   "reserva": [
+    "https://www.youtube.com/watch?v=iL6eqWLA4XU",
+    "https://www.youtube.com/watch?v=Q1eFThuJVmk",
     "https://www.youtube.com/watch?v=4ajLbtFwqaU",
     "https://www.youtube.com/watch?v=Ei8Z5WPJtf0",
     "https://www.instagram.com/reel/Dgs0NlOhkMp/",
     "https://www.instagram.com/reel/Dgsg1-zhpCH/",
     "https://www.instagram.com/reel/Dgq0Zr5Ruq7/",
-    "https://www.instagram.com/reel/DgoKxuXRo95/",
-    "https://www.instagram.com/reel/DgkztpAxExt/",
-    "https://www.instagram.com/reel/DgiSm5jhL6W/"
+    "https://www.instagram.com/reel/DgoKxuXRo95/"
   ],
   "fijados": [
     "https://www.twitch.tv/starttergamers",
@@ -23,12 +23,16 @@ Dreamers.autoContenido("startter-gamers", {
   ],
   "vistas": {
     "https://www.facebook.com/reel/2324700334988065/": 5,
-    "https://www.youtube.com/watch?v=iL6eqWLA4XU": 129,
-    "https://www.youtube.com/watch?v=Q1eFThuJVmk": 650,
-    "https://www.youtube.com/watch?v=4ajLbtFwqaU": 473,
-    "https://www.youtube.com/watch?v=Ei8Z5WPJtf0": 400
+    "https://www.youtube.com/watch?v=jOBdtMDs26s": 1207,
+    "https://www.youtube.com/watch?v=r_VDXWiwKKY": 1312,
+    "https://www.youtube.com/watch?v=iL6eqWLA4XU": 368,
+    "https://www.youtube.com/watch?v=Q1eFThuJVmk": 659,
+    "https://www.youtube.com/watch?v=4ajLbtFwqaU": 477,
+    "https://www.youtube.com/watch?v=Ei8Z5WPJtf0": 402
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=jOBdtMDs26s": "No hay mayor aventura, que la travesia del héroe. #nintendo #starttergamers",
+    "https://www.youtube.com/watch?v=r_VDXWiwKKY": "Death Mountain - Ocarina Of Time #starttergamers #nintendo",
     "https://www.youtube.com/watch?v=iL6eqWLA4XU": "La Cueva Secreta en la region de los Zora. #nintendo #starttergamers",
     "https://www.youtube.com/watch?v=Q1eFThuJVmk": "Link Vs Dark Link #nintendo #starttergamers #gamer",
     "https://www.youtube.com/watch?v=4ajLbtFwqaU": "Ocarina Of Time es Hermoso #nintendo #gamer #starttergamers",
@@ -50,6 +54,20 @@ Dreamers.autoContenido("startter-gamers", {
       "fecha": null
     },
     {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=jOBdtMDs26s",
+      "titulo": "No hay mayor aventura, que la travesia del héroe. #nintendo #starttergamers",
+      "vistas": 1207,
+      "fecha": 1797102719
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=r_VDXWiwKKY",
+      "titulo": "Death Mountain - Ocarina Of Time #starttergamers #nintendo",
+      "vistas": 1312,
+      "fecha": 1796912204
+    },
+    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dgu71qdR-if/",
       "titulo": "",
@@ -60,28 +78,28 @@ Dreamers.autoContenido("startter-gamers", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=iL6eqWLA4XU",
       "titulo": "La Cueva Secreta en la region de los Zora. #nintendo #starttergamers",
-      "vistas": 129,
+      "vistas": 368,
       "fecha": 1796763959
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Q1eFThuJVmk",
       "titulo": "Link Vs Dark Link #nintendo #starttergamers #gamer",
-      "vistas": 650,
+      "vistas": 659,
       "fecha": 1796763880
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=4ajLbtFwqaU",
       "titulo": "Ocarina Of Time es Hermoso #nintendo #gamer #starttergamers",
-      "vistas": 473,
+      "vistas": 477,
       "fecha": 1796763813
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Ei8Z5WPJtf0",
       "titulo": "Eres Hermoso Coraje. 😍 #nintendo #gamer #starttergamers",
-      "vistas": 400,
+      "vistas": 402,
       "fecha": 1796763744
     },
     {
@@ -300,20 +318,6 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794666136
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DfsaMy2S2ZF/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794599006
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DfnFd7rFJE2/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794420364
     }
   ]
 });

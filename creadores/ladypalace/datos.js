@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": " Ladypalace",
   "ciudad": "Managua",
   "correo": "nadrealaopa@gmail.com",
-  "seguidores": "5.4K",
+  "seguidores": "5.5K",
   "descripcion": "Creadora de contenido y cosplayer. Busca que sus conocimientos sobre la realización de cosplay lleguen a más personas, ayudando a la comunidad a aprender a hacer sus propios trajes y motivándolos a seguir con este bonito hobby.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -17,7 +17,7 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@ladypalacecosplay",
       "clave": true,
-      "seguidores": "4K"
+      "seguidores": "4.1K"
     },
     {
       "plataforma": "Instagram",
@@ -37,7 +37,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "222.7K",
+    "valor": "223.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

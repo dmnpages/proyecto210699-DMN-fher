@@ -1,5 +1,5 @@
 Dreamers.autoContenido("sniva", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.instagram.com/reel/Dgp5ZlvIKFc/",
     "https://www.instagram.com/reel/DgVg847oKV-/",
@@ -17,14 +17,6 @@ Dreamers.autoContenido("sniva", {
     "https://www.instagram.com/p/DflGtQ0udsk/",
     "https://www.tiktok.com/@sniva2509/video/7706690768768961793"
   ],
-  "vistas": {
-    "https://www.youtube.com/watch?v=mYWDlcTpgFc": 3,
-    "https://www.youtube.com/watch?v=dzItNLE_IbA": 1175
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=mYWDlcTpgFc": "Otro Cinderace Classic",
-    "https://www.youtube.com/watch?v=dzItNLE_IbA": "tu terremoto no es mas fuerte que el mio #pokemonnintendo #pokemonchampions"
-  },
   "candidatas": [
     {
       "red": "instagram",
@@ -293,18 +285,18 @@ Dreamers.autoContenido("sniva", {
       "fecha": 1789244279
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=mYWDlcTpgFc",
-      "titulo": "Otro Cinderace Classic",
-      "vistas": 3,
-      "fecha": 1787450976
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@sniva2509/video/7332846653345055750",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1707311406
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=dzItNLE_IbA",
-      "titulo": "tu terremoto no es mas fuerte que el mio #pokemonnintendo #pokemonchampions",
-      "vistas": 1175,
-      "fecha": 1785433712
+      "url": "https://www.youtube.com/watch?v=w-vcdY7nD2c",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

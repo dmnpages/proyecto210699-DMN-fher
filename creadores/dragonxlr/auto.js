@@ -1,26 +1,27 @@
 Dreamers.autoContenido("dragonxlr", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.twitch.tv/dragonxlrgames",
+    "https://www.youtube.com/watch?v=dwBDV9G7Ey8",
     "https://www.instagram.com/p/Dgf69OXNICb/",
     "https://www.instagram.com/p/DgdbhvqtVHS/",
-    "https://www.instagram.com/p/DgajHAEtf_L/",
-    "https://www.youtube.com/watch?v=1HhK0nV_MZ8"
+    "https://www.instagram.com/p/DgajHAEtf_L/"
   ],
   "reserva": [
+    "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
     "https://www.instagram.com/reel/DgXLQc0tGEp/",
     "https://www.instagram.com/reel/DgPWpo2Nfj2/",
     "https://www.instagram.com/p/DgOhxojGMd0/",
     "https://www.instagram.com/reel/DgLeX2ktGU3/",
     "https://www.youtube.com/watch?v=z9jiOFx5qfA",
     "https://www.tiktok.com/@dragonxlr/video/7712207112109182216",
-    "https://www.instagram.com/reel/DgI78w1N8iv/",
-    "https://www.instagram.com/reel/DgIG0NaR-vc/"
+    "https://www.instagram.com/reel/DgI78w1N8iv/"
   ],
   "fijados": [
     "https://www.twitch.tv/dragonxlrgames"
   ],
   "vistas": {
+    "https://www.youtube.com/watch?v=dwBDV9G7Ey8": 10,
     "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 37,
     "https://www.youtube.com/watch?v=z9jiOFx5qfA": 1167,
     "https://www.youtube.com/watch?v=sAM4NgS3JZo": 917,
@@ -30,6 +31,7 @@ Dreamers.autoContenido("dragonxlr", {
     "https://www.youtube.com/watch?v=mW3Vwoxma6M": 7
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=dwBDV9G7Ey8": "Five night at Freddy's parte 1 #fivenightsatfreddys  #suscribete #like",
     "https://www.youtube.com/watch?v=1HhK0nV_MZ8": "¡Mike Leal nos cuenta qué piensa de Nicaragua y cuál ha sido su personaje más difícil! #Mi",
     "https://www.youtube.com/watch?v=z9jiOFx5qfA": "Juego favorito y personaje favorito bega fest 2026 #geek #gaming #nicaragua",
     "https://www.youtube.com/watch?v=sAM4NgS3JZo": "Nacatamaland Nostalgia #minecraft #nicandzoe #nostalgia #Dragonxlr #sérieminecraft",
@@ -45,6 +47,13 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "",
       "vistas": null,
       "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=dwBDV9G7Ey8",
+      "titulo": "Five night at Freddy's parte 1 #fivenightsatfreddys  #suscribete #like",
+      "vistas": 10,
+      "fecha": 1797222029
     },
     {
       "red": "instagram",
@@ -311,13 +320,6 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "",
       "vistas": null,
       "fecha": 1790626784
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@dragonxlr/video/7689552884945521928",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790363547
     }
   ]
 });

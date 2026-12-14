@@ -15,7 +15,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/_lesliezr_",
-      "seguidores": "265"
+      "seguidores": "266"
     },
     {
       "plataforma": "Tiktok",

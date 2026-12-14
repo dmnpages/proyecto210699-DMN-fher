@@ -1,5 +1,5 @@
 Dreamers.autoContenido("lady-donita", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.instagram.com/reel/Dgt0HojBxkT/",
     "https://www.instagram.com/reel/DgttsYcAHUy/",
@@ -9,49 +9,31 @@ Dreamers.autoContenido("lady-donita", {
   ],
   "reserva": [
     "https://www.instagram.com/reel/DglssWnB6BE/",
-    "https://www.youtube.com/watch?v=HKzLZDKOZ48",
     "https://www.youtube.com/watch?v=CNaQReg1msg",
     "https://www.youtube.com/watch?v=-rfgJGo-Dg4",
     "https://www.youtube.com/watch?v=vgqpg9kWXLQ",
     "https://www.instagram.com/reel/DgjN7Q3Ba2B/",
     "https://www.youtube.com/watch?v=xBJpS79yZZw",
-    "https://www.youtube.com/watch?v=jSk5j7znY6k"
+    "https://www.youtube.com/watch?v=jSk5j7znY6k",
+    "https://www.instagram.com/p/Dggofx-gKl5/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=HKzLZDKOZ48": 1349,
     "https://www.youtube.com/watch?v=CNaQReg1msg": 172,
     "https://www.youtube.com/watch?v=-rfgJGo-Dg4": 1123,
     "https://www.youtube.com/watch?v=vgqpg9kWXLQ": 17,
     "https://www.youtube.com/watch?v=xBJpS79yZZw": 1081,
     "https://www.youtube.com/watch?v=jSk5j7znY6k": 3,
-    "https://www.youtube.com/watch?v=KzVji1wR3ew": 1475,
     "https://www.youtube.com/watch?v=AephNdU69tI": 263,
-    "https://www.youtube.com/watch?v=Vh4h8KE6xB4": 1686,
-    "https://www.youtube.com/watch?v=AcAoVECFwO8": 541,
-    "https://www.youtube.com/watch?v=_Gy6XvjP-zU": 1352,
-    "https://www.youtube.com/watch?v=74ZYPp1UfOk": 266,
-    "https://www.youtube.com/watch?v=JRxJ2zyNv_Q": 1079,
-    "https://www.youtube.com/watch?v=DQ0XoGyOTK4": 1377,
-    "https://www.youtube.com/watch?v=szZpSxa1V44": 1814,
-    "https://www.youtube.com/watch?v=vZdqYL2_hJA": 98
+    "https://www.youtube.com/watch?v=AcAoVECFwO8": 541
   },
   "titulos": {
-    "https://www.youtube.com/watch?v=HKzLZDKOZ48": "¡TODAS las recompensas de WoW Relatos!",
     "https://www.youtube.com/watch?v=CNaQReg1msg": "TODAS las recompensas de WOW:Relatos| Monedas, mejoras, monturas y más",
     "https://www.youtube.com/watch?v=-rfgJGo-Dg4": "Continuando con las flipantes aventuras del niño elfo",
     "https://www.youtube.com/watch?v=vgqpg9kWXLQ": "Continuando con las flipantes aventuras del niño elfo",
     "https://www.youtube.com/watch?v=xBJpS79yZZw": "WoW Relatos pero se me atravesó un farmeito de oro primero",
     "https://www.youtube.com/watch?v=jSk5j7znY6k": "WoW Relatos pero se me atravesó un farmeito de oro primero",
-    "https://www.youtube.com/watch?v=KzVji1wR3ew": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS?",
     "https://www.youtube.com/watch?v=AephNdU69tI": "Resuelve los ACERTIJOS de WoW: RELATOS? | Amparo Umbrío",
-    "https://www.youtube.com/watch?v=Vh4h8KE6xB4": "¿Cómo empezar a jugar WOW: RELATOS?",
-    "https://www.youtube.com/watch?v=AcAoVECFwO8": "¿Cómo empezar a jugar WOW: RELATOS? | Guía para principiantes",
-    "https://www.youtube.com/watch?v=_Gy6XvjP-zU": "✨️YA ESTÁ DISPONIBLE :World of Warcraft: Talebound",
-    "https://www.youtube.com/watch?v=74ZYPp1UfOk": "Just a Horde Girl Player",
-    "https://www.youtube.com/watch?v=JRxJ2zyNv_Q": "¿Cómo conseguir la flor de Plantas vs Zombie en WoW?Juguete: Girasol Cantarín #WorldOfWarc",
-    "https://www.youtube.com/watch?v=DQ0XoGyOTK4": "\"¡Por Azeroth!\"  de Varian Wrynn en la cinemática vs IRL con Pepe Vilchis ✨️ #WorldOfWarcr",
-    "https://www.youtube.com/watch?v=szZpSxa1V44": "Consigue la Hoguera de Dark Souls en WoW Juguete: Fogata del caminante #WorldOfWarcraft #W",
-    "https://www.youtube.com/watch?v=vZdqYL2_hJA": "Yo de Healer sueno así ✨️ pt 2#WorldOfWarcraft #Warcraft #Blizzard #WarcraftLatam #Miticas"
+    "https://www.youtube.com/watch?v=AcAoVECFwO8": "¿Cómo empezar a jugar WOW: RELATOS? | Guía para principiantes"
   },
   "candidatas": [
     {
@@ -95,13 +77,6 @@ Dreamers.autoContenido("lady-donita", {
       "titulo": "",
       "vistas": null,
       "fecha": 1796521304
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=HKzLZDKOZ48",
-      "titulo": "¡TODAS las recompensas de WoW Relatos!",
-      "vistas": 1349,
-      "fecha": 1796520384
     },
     {
       "red": "youtube",
@@ -161,13 +136,6 @@ Dreamers.autoContenido("lady-donita", {
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=KzVji1wR3ew",
-      "titulo": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS?",
-      "vistas": 1475,
-      "fecha": 1796336363
-    },
-    {
-      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=AephNdU69tI",
       "titulo": "Resuelve los ACERTIJOS de WoW: RELATOS? | Amparo Umbrío",
       "vistas": 263,
@@ -182,13 +150,6 @@ Dreamers.autoContenido("lady-donita", {
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Vh4h8KE6xB4",
-      "titulo": "¿Cómo empezar a jugar WOW: RELATOS?",
-      "vistas": 1686,
-      "fecha": 1796242375
-    },
-    {
-      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=AcAoVECFwO8",
       "titulo": "¿Cómo empezar a jugar WOW: RELATOS? | Guía para principiantes",
       "vistas": 541,
@@ -200,13 +161,6 @@ Dreamers.autoContenido("lady-donita", {
       "titulo": "",
       "vistas": null,
       "fecha": 1796231827
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=_Gy6XvjP-zU",
-      "titulo": "✨️YA ESTÁ DISPONIBLE :World of Warcraft: Talebound",
-      "vistas": 1352,
-      "fecha": 1796177147
     },
     {
       "red": "instagram",
@@ -244,13 +198,6 @@ Dreamers.autoContenido("lady-donita", {
       "fecha": 1795986725
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=74ZYPp1UfOk",
-      "titulo": "Just a Horde Girl Player",
-      "vistas": 266,
-      "fecha": 1795915087
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DgTlRYaByUQ/",
       "titulo": "",
@@ -270,20 +217,6 @@ Dreamers.autoContenido("lady-donita", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795802975
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=JRxJ2zyNv_Q",
-      "titulo": "¿Cómo conseguir la flor de Plantas vs Zombie en WoW?Juguete: Girasol Cantarín #WorldOfWarc",
-      "vistas": 1079,
-      "fecha": 1795794838
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=DQ0XoGyOTK4",
-      "titulo": "\"¡Por Azeroth!\"  de Varian Wrynn en la cinemática vs IRL con Pepe Vilchis ✨️ #WorldOfWarcr",
-      "vistas": 1377,
-      "fecha": 1795748389
     },
     {
       "red": "instagram",
@@ -307,13 +240,6 @@ Dreamers.autoContenido("lady-donita", {
       "fecha": 1795724748
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=szZpSxa1V44",
-      "titulo": "Consigue la Hoguera de Dark Souls en WoW Juguete: Fogata del caminante #WorldOfWarcraft #W",
-      "vistas": 1814,
-      "fecha": 1795593816
-    },
-    {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@ladydonita/video/7711971037675621640",
       "titulo": "",
@@ -328,11 +254,67 @@ Dreamers.autoContenido("lady-donita", {
       "fecha": 1795583090
     },
     {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@ladydonita/video/7031170446994686981",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1637071940
+    },
+    {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=vZdqYL2_hJA",
-      "titulo": "Yo de Healer sueno así ✨️ pt 2#WorldOfWarcraft #Warcraft #Blizzard #WarcraftLatam #Miticas",
-      "vistas": 98,
-      "fecha": 1795551149
+      "url": "https://www.youtube.com/watch?v=IrjAeMQNW2s",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=IXgc-KwA8ss",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=u6J2XqNC-ps",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=b23-_NcUDk4",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=irBsoYZeoTU",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Qrm2eHKBA1g",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=8KUQReMHuTQ",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=KGfN2YmEViU",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

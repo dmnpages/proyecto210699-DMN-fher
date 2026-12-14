@@ -1,5 +1,5 @@
 Dreamers.autoContenido("jefrollex", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.instagram.com/reel/DgqnIqNt90f/",
     "https://www.instagram.com/reel/DgbsaykOzCQ/",
@@ -250,14 +250,7 @@ Dreamers.autoContenido("jefrollex", {
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/reel/1962882458025435/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Fhg6ll4gZPc",
+      "url": "https://www.facebook.com/reel/2357355728381569/",
       "titulo": "",
       "vistas": null,
       "fecha": null
@@ -265,6 +258,13 @@ Dreamers.autoContenido("jefrollex", {
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=rdpehALVVEA",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/1962882458025435/",
       "titulo": "",
       "vistas": null,
       "fecha": null
@@ -305,8 +305,29 @@ Dreamers.autoContenido("jefrollex", {
       "fecha": null
     },
     {
-      "red": "twitch",
-      "url": "https://www.twitch.tv/jefrollexx",
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=cpkjLGjGn8o",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=OjE7CzgvX4E",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=ux9dbdtgj8A",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=7eZ-eyH5_-8",
       "titulo": "",
       "vistas": null,
       "fecha": null

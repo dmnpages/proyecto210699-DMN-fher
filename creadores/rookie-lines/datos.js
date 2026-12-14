@@ -21,7 +21,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/rookie.lines14?jplx=MXk5YXV5ZnFvdmY4",
-      "seguidores": "124"
+      "seguidores": "125"
     }
   ],
   "formatos": [
@@ -31,7 +31,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "20.8K",
+    "valor": "21K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

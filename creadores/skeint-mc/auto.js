@@ -1,5 +1,5 @@
 Dreamers.autoContenido("skeint-mc", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.youtube.com/watch?v=wVexmndiU0k",
     "https://www.youtube.com/watch?v=2Ypx2QKWAnY",
@@ -14,8 +14,8 @@ Dreamers.autoContenido("skeint-mc", {
     "https://www.youtube.com/watch?v=W9_kjVclHyM",
     "https://x.com/Skeint_MC/status/2090312157556506818",
     "https://x.com/Skeint_MC/status/2089980536139690059",
-    "https://www.youtube.com/watch?v=MvBo6lM1pw4",
-    "https://www.youtube.com/watch?v=KeHa-V9TcZ4"
+    "https://x.com/Skeint_MC/status/2082685215034449992",
+    "https://x.com/Skeint_MC/status/2082536289987940806"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=wVexmndiU0k": 144,
@@ -26,26 +26,20 @@ Dreamers.autoContenido("skeint-mc", {
     "https://x.com/Skeint_MC/status/2125566643556192530": 33,
     "https://x.com/Skeint_MC/status/2096031490312126948": 12,
     "https://www.youtube.com/watch?v=W9_kjVclHyM": 1229,
-    "https://x.com/Skeint_MC/status/2090312157556506818": 151,
-    "https://www.youtube.com/watch?v=MvBo6lM1pw4": 371,
-    "https://www.youtube.com/watch?v=KeHa-V9TcZ4": 912,
-    "https://x.com/Skeint_MC/status/2082685215034449992": 1,
+    "https://x.com/Skeint_MC/status/2090312157556506818": 155,
+    "https://x.com/Skeint_MC/status/2082685215034449992": 127,
     "https://www.youtube.com/watch?v=X0_By88Jaus": 720,
     "https://www.youtube.com/watch?v=y2vZ021tJVg": 1072,
-    "https://x.com/Skeint_MC/status/2077815343372747212": 15,
+    "https://x.com/Skeint_MC/status/2077815343372747212": 19,
     "https://www.youtube.com/watch?v=ZsjbOCea9Q8": 1178,
     "https://x.com/Skeint_MC/status/2077698354180509949": 32,
     "https://x.com/Skeint_MC/status/2076534493687505407": 16,
-    "https://x.com/Skeint_MC/status/2076317546731499567": 16,
-    "https://www.youtube.com/watch?v=XtzY9vfyScU": 1124,
-    "https://www.youtube.com/watch?v=FoOdmXHuNP8": 935,
     "https://www.youtube.com/watch?v=opmE-j6JMwA": 487,
-    "https://www.youtube.com/watch?v=MxS7YPgfVMk": 1310,
     "https://www.youtube.com/watch?v=cIK9BW2LJBA": 1289,
     "https://x.com/Skeint_MC/status/2070608592026337527": 16,
     "https://x.com/Skeint_MC/status/2070607500311724077": 19,
     "https://x.com/Skeint_MC/status/2070605406397944174": 13,
-    "https://x.com/Skeint_MC/status/2057509196703158389": 163
+    "https://x.com/Skeint_MC/status/2057509196703158389": 169
   },
   "titulos": {
     "https://www.youtube.com/watch?v=wVexmndiU0k": "Pin Gratis de Clash Royale en la Supercell Store",
@@ -54,15 +48,10 @@ Dreamers.autoContenido("skeint-mc", {
     "https://www.youtube.com/watch?v=P7txP8LeTNg": "#brawlstars #box Caja Gratis del Nuevo Brawler ThunderTrogs 🐸🔮",
     "https://www.youtube.com/watch?v=pZJhK3HaZdg": "Caja Gratis del nuevo brawler 🐸🔮",
     "https://www.youtube.com/watch?v=W9_kjVclHyM": "Caja de Wendy # #brawlstars",
-    "https://www.youtube.com/watch?v=MvBo6lM1pw4": "Partida intensa de #brawlstars en Atracó con Colt #stumbleguys #adidas #noribox",
-    "https://www.youtube.com/watch?v=KeHa-V9TcZ4": "he TERMINADO la Temporada de NANOSTAR #brawlstars",
     "https://www.youtube.com/watch?v=X0_By88Jaus": "Perdí el último desafío del BSC💔 #brawlstars",
     "https://www.youtube.com/watch?v=y2vZ021tJVg": "Último desafío del año #brawlstars",
     "https://www.youtube.com/watch?v=ZsjbOCea9Q8": "CAJA GRATIS DE NORI!!!",
-    "https://www.youtube.com/watch?v=XtzY9vfyScU": "Voy a cumplir ese sueño y no me rendire por nada del mundo",
-    "https://www.youtube.com/watch?v=FoOdmXHuNP8": "Voy a cumplir ese sueño y no me rendire por nada del mundo",
     "https://www.youtube.com/watch?v=opmE-j6JMwA": "Torneo PVP por un Brawl Pass en Live por TikTok #brawlstars #torneo  #GiftedBySupercell",
-    "https://www.youtube.com/watch?v=MxS7YPgfVMk": "La Brawl Señal🗣️ #brawlstars",
     "https://www.youtube.com/watch?v=cIK9BW2LJBA": "Nani - #brawlstars Brawl Stars"
   },
   "candidatas": [
@@ -133,7 +122,7 @@ Dreamers.autoContenido("skeint-mc", {
       "red": "x",
       "url": "https://x.com/Skeint_MC/status/2090312157556506818",
       "titulo": "",
-      "vistas": 151,
+      "vistas": 155,
       "fecha": 1787204229
     },
     {
@@ -144,24 +133,10 @@ Dreamers.autoContenido("skeint-mc", {
       "fecha": 1787125164
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=MvBo6lM1pw4",
-      "titulo": "Partida intensa de #brawlstars en Atracó con Colt #stumbleguys #adidas #noribox",
-      "vistas": 371,
-      "fecha": 1786065525
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=KeHa-V9TcZ4",
-      "titulo": "he TERMINADO la Temporada de NANOSTAR #brawlstars",
-      "vistas": 912,
-      "fecha": 1785435227
-    },
-    {
       "red": "x",
       "url": "https://x.com/Skeint_MC/status/2082685215034449992",
       "titulo": "",
-      "vistas": 1,
+      "vistas": 127,
       "fecha": 1785385824
     },
     {
@@ -189,7 +164,7 @@ Dreamers.autoContenido("skeint-mc", {
       "red": "x",
       "url": "https://x.com/Skeint_MC/status/2077815343372747212",
       "titulo": "",
-      "vistas": 15,
+      "vistas": 19,
       "fecha": 1784224756
     },
     {
@@ -224,7 +199,7 @@ Dreamers.autoContenido("skeint-mc", {
       "red": "x",
       "url": "https://x.com/Skeint_MC/status/2076317546731499567",
       "titulo": "",
-      "vistas": 16,
+      "vistas": null,
       "fecha": 1783867653
     },
     {
@@ -233,20 +208,6 @@ Dreamers.autoContenido("skeint-mc", {
       "titulo": "",
       "vistas": null,
       "fecha": 1783866347
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=XtzY9vfyScU",
-      "titulo": "Voy a cumplir ese sueño y no me rendire por nada del mundo",
-      "vistas": 1124,
-      "fecha": 1783795739
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=FoOdmXHuNP8",
-      "titulo": "Voy a cumplir ese sueño y no me rendire por nada del mundo",
-      "vistas": 935,
-      "fecha": 1783753846
     },
     {
       "red": "youtube",
@@ -275,13 +236,6 @@ Dreamers.autoContenido("skeint-mc", {
       "titulo": "",
       "vistas": null,
       "fecha": 1783226068
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=MxS7YPgfVMk",
-      "titulo": "La Brawl Señal🗣️ #brawlstars",
-      "vistas": 1310,
-      "fecha": 1783225019
     },
     {
       "red": "youtube",
@@ -343,8 +297,43 @@ Dreamers.autoContenido("skeint-mc", {
       "red": "x",
       "url": "https://x.com/Skeint_MC/status/2057509196703158389",
       "titulo": "",
-      "vistas": 163,
+      "vistas": 169,
       "fecha": 1779383393
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=KeHa-V9TcZ4",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=XtzY9vfyScU",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Omj7CPbsZQg",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=FoOdmXHuNP8",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=fi1tKfu2dIc",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

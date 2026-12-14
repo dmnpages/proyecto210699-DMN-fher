@@ -1,5 +1,5 @@
 Dreamers.autoContenido("chinoshi", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.instagram.com/p/DgZLifxD1Ec/",
     "https://www.instagram.com/p/DgFvYPzhqds/",
@@ -171,6 +171,13 @@ Dreamers.autoContenido("chinoshi", {
       "titulo": "",
       "vistas": null,
       "fecha": 1773028184
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@_chinoshicosplay_/video/6979432785312285702",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1625025827
     }
   ]
 });

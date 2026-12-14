@@ -1,5 +1,5 @@
 Dreamers.autoContenido("cherry", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.instagram.com/p/DbxIv2-B1g6/",
     "https://www.instagram.com/p/DZgftELBqkM/",
@@ -10,12 +10,12 @@ Dreamers.autoContenido("cherry", {
   "reserva": [
     "https://www.instagram.com/reel/DgWUbVuBW6H/",
     "https://www.instagram.com/reel/DgVgVg7hIAR/",
-    "https://www.youtube.com/watch?v=7jUQ7obtt0w",
     "https://www.instagram.com/reel/DgOG4tkBjWM/",
     "https://www.instagram.com/reel/Df-su2PBI-U/",
     "https://www.tiktok.com/@thecherrypiex/video/7710379445630061876",
     "https://www.instagram.com/reel/Df3QGO8Mg9M/",
-    "https://www.instagram.com/reel/Df2qaYMB-Ke/"
+    "https://www.instagram.com/reel/Df2qaYMB-Ke/",
+    "https://www.tiktok.com/@thecherrypiex/video/7709218874788416789"
   ],
   "fijados": [
     "https://www.instagram.com/p/DbxIv2-B1g6/",
@@ -23,14 +23,6 @@ Dreamers.autoContenido("cherry", {
     "https://www.tiktok.com/@thecherrypiex/video/7531665674788244742",
     "https://www.tiktok.com/@thecherrypiex/video/7695534743269412114"
   ],
-  "vistas": {
-    "https://www.youtube.com/watch?v=7jUQ7obtt0w": 755,
-    "https://www.youtube.com/watch?v=RFpfR2hXaKM": 21
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=7jUQ7obtt0w": "La increíble conexión entre GTA Vice City y Scarface 🤯🌴 #GTA6 #ViceCity #shorts",
-    "https://www.youtube.com/watch?v=RFpfR2hXaKM": "Aún así quede segundona en las siguientes partidas✨ #clips #apexlegends"
-  },
   "candidatas": [
     {
       "red": "instagram",
@@ -80,13 +72,6 @@ Dreamers.autoContenido("cherry", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795977955
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=7jUQ7obtt0w",
-      "titulo": "La increíble conexión entre GTA Vice City y Scarface 🤯🌴 #GTA6 #ViceCity #shorts",
-      "vistas": 755,
-      "fecha": 1795730484
     },
     {
       "red": "instagram",
@@ -257,13 +242,6 @@ Dreamers.autoContenido("cherry", {
       "fecha": 1793051958
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=RFpfR2hXaKM",
-      "titulo": "Aún así quede segundona en las siguientes partidas✨ #clips #apexlegends",
-      "vistas": 21,
-      "fecha": 1792879713
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/De5Dfpah3Yd/",
       "titulo": "",
@@ -311,6 +289,20 @@ Dreamers.autoContenido("cherry", {
       "titulo": "",
       "vistas": null,
       "fecha": 1791756419
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=VG2k2G10HCU",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=C6UMeCCqHKU",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

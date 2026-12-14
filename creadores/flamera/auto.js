@@ -1,5 +1,5 @@
 Dreamers.autoContenido("flamera", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
     "https://www.tiktok.com/@_flamera_/video/7682579946350316820",
@@ -9,35 +9,19 @@ Dreamers.autoContenido("flamera", {
   ],
   "reserva": [
     "https://www.instagram.com/reel/Dgq49u7JGD7/",
-    "https://www.youtube.com/watch?v=U1NlmfEWKHs",
     "https://www.instagram.com/reel/DgoKFwaJP-7/",
     "https://www.instagram.com/reel/Dgly56tJout/",
     "https://www.instagram.com/reel/DggnQ-4tev_/",
     "https://www.instagram.com/p/DggJ-IwMf_n/",
     "https://www.instagram.com/reel/DgeH3attWC9/",
-    "https://www.youtube.com/watch?v=TI1jBZ_SPNA"
+    "https://www.instagram.com/reel/DgeBlACt91d/",
+    "https://www.instagram.com/reel/DgblRkQJqY3/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
     "https://www.tiktok.com/@_flamera_/video/7682579946350316820",
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401"
   ],
-  "vistas": {
-    "https://www.youtube.com/watch?v=U1NlmfEWKHs": 1659,
-    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": 1305,
-    "https://www.youtube.com/watch?v=as9H2wO0Mog": 1228,
-    "https://www.youtube.com/watch?v=QDUHyiPKqqQ": 1097,
-    "https://www.youtube.com/watch?v=PtIV-nPYAgE": 1233,
-    "https://www.youtube.com/watch?v=UbiCzXAvXOs": 3023
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=U1NlmfEWKHs": "7 recomendaciones de Anime para ver en Netflix Latinoamérica #netflix #animerecommendation",
-    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi",
-    "https://www.youtube.com/watch?v=as9H2wO0Mog": "gustos finos #animes #vinlandsaga #codegeass  #monster #anime",
-    "https://www.youtube.com/watch?v=QDUHyiPKqqQ": "farmeando aura #darklink #ocarinaoftime #farmearaura",
-    "https://www.youtube.com/watch?v=PtIV-nPYAgE": "Pro Controller zelda 40 aniversario  #zelda40thanniversary #procontroller #nintendoswitch2",
-    "https://www.youtube.com/watch?v=UbiCzXAvXOs": "¿ cual es la mejor batalla del anime ??  #batallaanime #anime #peleasanime"
-  },
   "candidatas": [
     {
       "red": "instagram",
@@ -82,13 +66,6 @@ Dreamers.autoContenido("flamera", {
       "fecha": 1796695510
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=U1NlmfEWKHs",
-      "titulo": "7 recomendaciones de Anime para ver en Netflix Latinoamérica #netflix #animerecommendation",
-      "vistas": 1659,
-      "fecha": 1796612966
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgoKFwaJP-7/",
       "titulo": "",
@@ -122,13 +99,6 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1796267115
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=TI1jBZ_SPNA",
-      "titulo": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi",
-      "vistas": 1305,
-      "fecha": 1796264748
     },
     {
       "red": "instagram",
@@ -192,13 +162,6 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795740120
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=as9H2wO0Mog",
-      "titulo": "gustos finos #animes #vinlandsaga #codegeass  #monster #anime",
-      "vistas": 1228,
-      "fecha": 1795711179
     },
     {
       "red": "instagram",
@@ -271,32 +234,11 @@ Dreamers.autoContenido("flamera", {
       "fecha": 1795290561
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=QDUHyiPKqqQ",
-      "titulo": "farmeando aura #darklink #ocarinaoftime #farmearaura",
-      "vistas": 1097,
-      "fecha": 1795290468
-    },
-    {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@_flamera_/video/7710710189414042932",
       "titulo": "",
       "vistas": null,
       "fecha": 1795289616
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=PtIV-nPYAgE",
-      "titulo": "Pro Controller zelda 40 aniversario  #zelda40thanniversary #procontroller #nintendoswitch2",
-      "vistas": 1233,
-      "fecha": 1795228188
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=UbiCzXAvXOs",
-      "titulo": "¿ cual es la mejor batalla del anime ??  #batallaanime #anime #peleasanime",
-      "vistas": 3023,
-      "fecha": 1795228172
     },
     {
       "red": "tiktok",
@@ -318,6 +260,48 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795142692
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@_flamera_/video/7332308813066159110",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1707186180
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=JSkB7WIdXPo",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=8J4rXmF9eSM",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=R9AWcEUsUyk",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=nDfaC2r9PBQ",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=UbiCzXAvXOs",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

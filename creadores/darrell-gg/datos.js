@@ -16,12 +16,12 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/darrellgarcia182",
-      "seguidores": "209"
+      "seguidores": "210"
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@darrellig",
-      "seguidores": "461"
+      "seguidores": "460"
     }
   ],
   "formatos": [

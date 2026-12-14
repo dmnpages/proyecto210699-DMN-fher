@@ -18,7 +18,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@dani_nininini?_r=1&_t=ZS-9BvyImT2IhW",
-      "seguidores": "322"
+      "seguidores": "330"
     },
     {
       "plataforma": "Youtube",
@@ -27,7 +27,7 @@ Dreamers.talento({
     }
   ],
   "dato": {
-    "valor": "8K",
+    "valor": "8.6K",
     "texto": "Likes totales en TikTok"
   },
   "formatos": [

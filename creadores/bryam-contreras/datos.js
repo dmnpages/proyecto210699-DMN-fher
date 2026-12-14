@@ -15,7 +15,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/soybryam06c/",
-      "seguidores": "556"
+      "seguidores": "557"
     },
     {
       "plataforma": "Tiktok",
@@ -42,7 +42,7 @@ Dreamers.talento({
     "Musicales"
   ],
   "dato": {
-    "valor": "51.1K",
+    "valor": "51.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

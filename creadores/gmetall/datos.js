@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Gmetall",
   "ciudad": "Estelí",
   "correo": "genesisjimenezmontoya123@gmail.com",
-  "seguidores": "17.2K",
+  "seguidores": "17.1K",
   "descripcion": "Creadora de contenido enfocada en videos de ediciones de anime, expandiendo próximamente su propuesta hacia noticias y cosplay. Busca conectar con otros creadores nicaragüenses, seguir aprendiendo e impulsar nuevas colaboraciones dentro de la comunidad.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -17,12 +17,12 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@gmetall",
       "clave": true,
-      "seguidores": "16.9K"
+      "seguidores": "16.8K"
     },
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/gene.j.m/",
-      "seguidores": "307"
+      "seguidores": "311"
     }
   ],
   "formatos": [

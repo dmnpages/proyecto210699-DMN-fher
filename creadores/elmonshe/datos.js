@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "ElMonshe",
   "ciudad": "León, León",
   "correo": "rogerjazzilperezesquivel@gmail.com",
-  "seguidores": "2.7K",
+  "seguidores": "3.2K",
   "descripcion": "Creador de contenido enfocado en la cultura geek, se caracterizado por un humor irreverente, absurdo y ligeramente ácido. ",
   "foto": "foto-redes.jpg",
   "seo": "",
@@ -23,22 +23,22 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/elmonshe203?evlk=cTBhcG92NzBhYnNu",
-      "seguidores": "765"
+      "seguidores": "909"
     },
     {
       "plataforma": "TikTok",
       "enlace": "https://www.tiktok.com/@elmonshe203?_r=1&_t=ZS-9Bxr6X8bn8L",
-      "seguidores": "1.7K"
+      "seguidores": "2K"
     },
     {
       "plataforma": "YouTube",
       "enlace": "https://youtube.com/@elmonshe2?si=69e3NyyOX0zx8foF",
-      "seguidores": "116"
+      "seguidores": "117"
     },
     {
       "plataforma": "Twitch",
       "enlace": "https://m.twitch.tv/elmonshe",
-      "seguidores": "43"
+      "seguidores": "38"
     }
   ],
   "formatos": [
@@ -53,7 +53,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "16.2K",
+    "valor": "17.3K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

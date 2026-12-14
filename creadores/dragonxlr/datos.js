@@ -36,7 +36,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/dragonxlrgames/",
-      "seguidores": "101"
+      "seguidores": "103"
     },
     {
       "plataforma": "Kick",

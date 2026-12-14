@@ -1,5 +1,5 @@
 Dreamers.autoContenido("darrell-gg", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.instagram.com/reel/Dgo6C3ztV5D/",
     "https://www.instagram.com/reel/Dgo0BqqxB1L/",

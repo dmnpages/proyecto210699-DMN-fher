@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Jefrollex",
   "ciudad": "Managua",
   "correo": "jefryborge97@gmail.com",
-  "seguidores": "22.8K",
+  "seguidores": "22.9K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -33,12 +33,12 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@Jefrollex",
-      "seguidores": "3.8K"
+      "seguidores": "3.9K"
     },
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/jefrollexx",
-      "seguidores": "284"
+      "seguidores": "289"
     }
   ],
   "formatos": [
@@ -50,7 +50,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "73.9K",
+    "valor": "74K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Mia Cano",
   "ciudad": "Chinandega",
   "correo": "mariaguadalupemontenegrocano@gmail.com",
-  "seguidores": "4K",
+  "seguidores": "4.4K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -19,13 +19,13 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@miacano0",
-      "seguidores": "2.5K",
+      "seguidores": "2.9K",
       "clave": true
     },
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/miacano202005",
-      "seguidores": "510"
+      "seguidores": "513"
     },
     {
       "plataforma": "Facebook",
@@ -42,7 +42,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "21.3K",
+    "valor": "22K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

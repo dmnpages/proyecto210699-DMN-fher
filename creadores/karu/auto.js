@@ -1,5 +1,5 @@
 Dreamers.autoContenido("karu", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.tiktok.com/@rvkaru/video/7706700370709449997",
     "https://www.tiktok.com/@rvkaru/video/7706280040689863950",
@@ -18,8 +18,6 @@ Dreamers.autoContenido("karu", {
     "https://www.tiktok.com/@rvkaru/video/7651419387102006541"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=82HbrVDE56Y": 19,
-    "https://www.youtube.com/watch?v=Eofo_oQA27I": 25,
     "https://www.youtube.com/watch?v=cw2HIyJkWzY": 782,
     "https://www.youtube.com/watch?v=RTaNtGjzTik": 520,
     "https://www.youtube.com/watch?v=hx0LAbrfdHA": 302,
@@ -35,8 +33,6 @@ Dreamers.autoContenido("karu", {
     "https://www.youtube.com/watch?v=RKwvqq5JYdQ": 984
   },
   "titulos": {
-    "https://www.youtube.com/watch?v=82HbrVDE56Y": "Transmisión en vivo de Karu Z",
-    "https://www.youtube.com/watch?v=Eofo_oQA27I": "Zelda Ocarina of time ONLINE",
     "https://www.youtube.com/watch?v=cw2HIyJkWzY": "Cocinando para mis mascotas #fyp #parati #cooking #pets #fypp",
     "https://www.youtube.com/watch?v=RTaNtGjzTik": "tunumetecabra #humor #parati #paratii #fyp",
     "https://www.youtube.com/watch?v=hx0LAbrfdHA": "El port de Twilight Princess es increíble",
@@ -156,20 +152,6 @@ Dreamers.autoContenido("karu", {
       "titulo": "",
       "vistas": null,
       "fecha": 1781021162
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=82HbrVDE56Y",
-      "titulo": "Transmisión en vivo de Karu Z",
-      "vistas": 19,
-      "fecha": 1780506650
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Eofo_oQA27I",
-      "titulo": "Zelda Ocarina of time ONLINE",
-      "vistas": 25,
-      "fecha": 1780462178
     },
     {
       "red": "tiktok",
@@ -305,6 +287,13 @@ Dreamers.autoContenido("karu", {
       "fecha": 1777282142
     },
     {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=82HbrVDE56Y",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@karu_z/video/312176700908302336",
       "titulo": "",
@@ -314,6 +303,13 @@ Dreamers.autoContenido("karu", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/reel/1962882458025435/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Eofo_oQA27I",
       "titulo": "",
       "vistas": null,
       "fecha": null

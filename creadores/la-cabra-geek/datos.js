@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "La Cabra Geek ",
   "ciudad": "Matagalpa",
   "correo": "bryanmolinares73@gmail.com",
-  "seguidores": "4.5K",
+  "seguidores": "4.6K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -27,7 +27,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@la_cabra_geek?_r=1&_t=ZS-9BiAmFC32sa",
-      "seguidores": "744"
+      "seguidores": "750"
     }
   ],
   "formatos": [],

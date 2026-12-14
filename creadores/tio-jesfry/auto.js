@@ -1,38 +1,27 @@
 Dreamers.autoContenido("tio-jesfry", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.instagram.com/reel/DgdXG-VJbfh/",
-    "https://www.youtube.com/watch?v=LSbjYYcYBlQ",
-    "https://www.youtube.com/watch?v=8jrm2NKowAU",
     "https://www.instagram.com/reel/DgYZAIgB0uD/",
-    "https://www.instagram.com/reel/DgTA-MHBG5D/"
+    "https://www.instagram.com/reel/DgTA-MHBG5D/",
+    "https://www.instagram.com/reel/DgTA2bkhGIj/",
+    "https://www.instagram.com/reel/DgTAteXh-DT/"
   ],
   "reserva": [
-    "https://www.instagram.com/reel/DgTA2bkhGIj/",
-    "https://www.instagram.com/reel/DgTAteXh-DT/",
-    "https://www.youtube.com/watch?v=AjvgIQX9Hk0",
-    "https://www.youtube.com/watch?v=w4fJen0kjQY",
-    "https://www.youtube.com/watch?v=DD3BJJE76Ac",
-    "https://www.youtube.com/watch?v=qiHTNuVq-JY",
-    "https://www.youtube.com/watch?v=nknZakvhJC0",
-    "https://www.youtube.com/watch?v=5U41w7g9kYk"
+    "https://www.youtube.com/watch?v=5U41w7g9kYk",
+    "https://www.youtube.com/watch?v=chr0PvMp8r0",
+    "https://www.youtube.com/watch?v=_bxvLcTBozM",
+    "https://www.youtube.com/watch?v=DLdNxAMeryI",
+    "https://www.youtube.com/watch?v=Wus7y0-ehoM",
+    "https://www.youtube.com/watch?v=LsdicvLP_x4",
+    "https://www.youtube.com/watch?v=FhZMKgCUdOc",
+    "https://www.youtube.com/watch?v=wWVtcOyj5Xs"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=8jrm2NKowAU": 117,
-    "https://www.youtube.com/watch?v=w4fJen0kjQY": 1,
-    "https://www.youtube.com/watch?v=qiHTNuVq-JY": 671,
-    "https://www.youtube.com/watch?v=nknZakvhJC0": 19,
     "https://www.youtube.com/watch?v=5U41w7g9kYk": 1,
     "https://www.youtube.com/watch?v=DLdNxAMeryI": 1
   },
   "titulos": {
-    "https://www.youtube.com/watch?v=LSbjYYcYBlQ": "#gta6",
-    "https://www.youtube.com/watch?v=8jrm2NKowAU": "#gta #gta6",
-    "https://www.youtube.com/watch?v=AjvgIQX9Hk0": "#gta6 #gamer",
-    "https://www.youtube.com/watch?v=w4fJen0kjQY": "# #gta6 #gamer",
-    "https://www.youtube.com/watch?v=DD3BJJE76Ac": "#gta6",
-    "https://www.youtube.com/watch?v=qiHTNuVq-JY": "#gta6 # #gamer",
-    "https://www.youtube.com/watch?v=nknZakvhJC0": "# gta6 la venganza del tigre #gamer",
     "https://www.youtube.com/watch?v=5U41w7g9kYk": "que hay",
     "https://www.youtube.com/watch?v=chr0PvMp8r0": "que hay",
     "https://www.youtube.com/watch?v=_bxvLcTBozM": "Transmisión en vivo de Tio_jesfry",
@@ -49,20 +38,6 @@ Dreamers.autoContenido("tio-jesfry", {
       "titulo": "",
       "vistas": null,
       "fecha": 1796241553
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=LSbjYYcYBlQ",
-      "titulo": "#gta6",
-      "vistas": 0,
-      "fecha": 1796219345
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=8jrm2NKowAU",
-      "titulo": "#gta #gta6",
-      "vistas": 117,
-      "fecha": 1796085373
     },
     {
       "red": "instagram",
@@ -91,41 +66,6 @@ Dreamers.autoContenido("tio-jesfry", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795894265
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=AjvgIQX9Hk0",
-      "titulo": "#gta6 #gamer",
-      "vistas": 0,
-      "fecha": 1795761676
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=w4fJen0kjQY",
-      "titulo": "# #gta6 #gamer",
-      "vistas": 1,
-      "fecha": 1795761561
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=DD3BJJE76Ac",
-      "titulo": "#gta6",
-      "vistas": 0,
-      "fecha": 1795761518
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=qiHTNuVq-JY",
-      "titulo": "#gta6 # #gamer",
-      "vistas": 671,
-      "fecha": 1795761442
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=nknZakvhJC0",
-      "titulo": "# gta6 la venganza del tigre #gamer",
-      "vistas": 19,
-      "fecha": 1795761319
     },
     {
       "red": "youtube",
@@ -233,15 +173,141 @@ Dreamers.autoContenido("tio-jesfry", {
       "fecha": 1775455145
     },
     {
-      "red": "twitch",
-      "url": "https://www.twitch.tv/tio_jesfry",
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=LSbjYYcYBlQ",
       "titulo": "",
       "vistas": null,
       "fecha": null
     },
     {
-      "red": "kick",
-      "url": "https://kick.com/jeffry42",
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=8jrm2NKowAU",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=AjvgIQX9Hk0",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=w4fJen0kjQY",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=DD3BJJE76Ac",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=qiHTNuVq-JY",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=nknZakvhJC0",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=VaQ7W9OEfUk",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=qSe8h47CJw8",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=slBLHmmGhvU",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=t-pK7kGQW6Q",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=2mQh1SZ20y0",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=r6M_3nV-l7g",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=oyHk1Xkuuek",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=60ZUxHHPni0",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=evNaHA_dxiQ",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=TIwCC2LNhG8",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=IMrf6NKvGWI",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=qxpJtTsRnso",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=say6TqP-Rz8",
       "titulo": "",
       "vistas": null,
       "fecha": null

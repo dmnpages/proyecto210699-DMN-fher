@@ -1,5 +1,5 @@
 Dreamers.autoContenido("aritz-cosplay", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.instagram.com/reel/Dd0HE9DOlca/",
     "https://www.tiktok.com/@aritz.cosplays/video/7690406124096359732",
@@ -129,6 +129,13 @@ Dreamers.autoContenido("aritz-cosplay", {
       "titulo": "",
       "vistas": null,
       "fecha": 1742659780
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@aritz.cosplays/video/7394211491426370565",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1721599020
     },
     {
       "red": "facebook",

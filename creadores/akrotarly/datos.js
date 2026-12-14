@@ -6,7 +6,7 @@ Dreamers.talento({
     "Cosplayer"
   ],
   "ciudad": "Managua",
-  "seguidores": "10.5K",
+  "seguidores": "10.4K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "redes": [
@@ -18,7 +18,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@akrotarly_live",
-      "seguidores": "9.4K"
+      "seguidores": "9.3K"
     }
   ],
   "dato": {

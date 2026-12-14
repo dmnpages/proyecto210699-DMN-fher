@@ -1,5 +1,5 @@
 Dreamers.autoContenido("marmota-geek", {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.instagram.com/p/DgvdDbJoOeD/",
     "https://www.instagram.com/p/DgvBvBqIFAc/",
@@ -20,22 +20,14 @@ Dreamers.autoContenido("marmota-geek", {
   "vistas": {
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk": 1195,
     "https://www.youtube.com/watch?v=pg2DqVmnRbE": 1799,
-    "https://www.youtube.com/watch?v=zqC6HuSzaww": 157,
     "https://www.youtube.com/watch?v=ryE1jAzjsM8": 355,
-    "https://www.youtube.com/watch?v=MrTG6h3gRNw": 714,
-    "https://www.youtube.com/watch?v=rFxteVW_ehU": 2026,
-    "https://www.youtube.com/watch?v=3TK4paNYZaE": 1349,
-    "https://www.youtube.com/watch?v=1cbE_TCsi0I": 2203
+    "https://www.youtube.com/watch?v=MrTG6h3gRNw": 714
   },
   "titulos": {
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk": "Ramayana: ¿la epopeya india que por fin compite con Hollywood?",
     "https://www.youtube.com/watch?v=pg2DqVmnRbE": "👏 ¡FELICIDADES, JENSEN! ¡FELICIDADES! 👏 #jensenhuang #nvidia #evangelion",
-    "https://www.youtube.com/watch?v=zqC6HuSzaww": "Cosplay Music Video - Tsunami Fest 2026",
     "https://www.youtube.com/watch?v=ryE1jAzjsM8": "Takuya Kurita evalúa el nivel de los artistas nicaragüenses 🇳🇮✍️",
-    "https://www.youtube.com/watch?v=MrTG6h3gRNw": "Takuya Kurita: así era el ambiente cuando comenzó en el manga",
-    "https://www.youtube.com/watch?v=rFxteVW_ehU": "Dragon Ball Z  ¡La Saga Saiyajin Revela el Origen de Goku!",
-    "https://www.youtube.com/watch?v=3TK4paNYZaE": "¿Sabías que Dragon Ball se llamó “Zero y el Dragón Mágico”?",
-    "https://www.youtube.com/watch?v=1cbE_TCsi0I": "¿Quién es Yamoshi, el primer Super Saiyajin Dios de Dragon Ball?"
+    "https://www.youtube.com/watch?v=MrTG6h3gRNw": "Takuya Kurita: así era el ambiente cuando comenzó en el manga"
   },
   "candidatas": [
     {
@@ -144,13 +136,6 @@ Dreamers.autoContenido("marmota-geek", {
       "fecha": 1794716617
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=zqC6HuSzaww",
-      "titulo": "Cosplay Music Video - Tsunami Fest 2026",
-      "vistas": 157,
-      "fecha": 1794716319
-    },
-    {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@marmotageek/video/7691673900631067956",
       "titulo": "",
@@ -256,13 +241,6 @@ Dreamers.autoContenido("marmota-geek", {
       "fecha": 1786558468
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=rFxteVW_ehU",
-      "titulo": "Dragon Ball Z  ¡La Saga Saiyajin Revela el Origen de Goku!",
-      "vistas": 2026,
-      "fecha": 1786475700
-    },
-    {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@marmotageek/video/7672854581914881288",
       "titulo": "",
@@ -284,13 +262,6 @@ Dreamers.autoContenido("marmota-geek", {
       "fecha": 1786404738
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=3TK4paNYZaE",
-      "titulo": "¿Sabías que Dragon Ball se llamó “Zero y el Dragón Mágico”?",
-      "vistas": 1349,
-      "fecha": 1786404607
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Db4MaT7qQdU/",
       "titulo": "",
@@ -305,18 +276,39 @@ Dreamers.autoContenido("marmota-geek", {
       "fecha": 1786120072
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=1cbE_TCsi0I",
-      "titulo": "¿Quién es Yamoshi, el primer Super Saiyajin Dios de Dragon Ball?",
-      "vistas": 2203,
-      "fecha": 1786119375
-    },
-    {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@marmotageek/video/7671324098399636754",
       "titulo": "",
       "vistas": null,
       "fecha": 1786119327
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=zqC6HuSzaww",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=3TK4paNYZaE",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=1cbE_TCsi0I",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=rFxteVW_ehU",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

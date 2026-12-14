@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Thepeggo",
   "ciudad": "",
-  "seguidores": "45.9K",
+  "seguidores": "46.1K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -22,7 +22,7 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@thepeggonic/",
       "clave": true,
-      "seguidores": "42.8K"
+      "seguidores": "43K"
     },
     {
       "plataforma": "Facebook",
@@ -42,7 +42,7 @@ Dreamers.talento({
     "Entretenimiento"
   ],
   "dato": {
-    "valor": "3.5M",
+    "valor": "3.6M",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

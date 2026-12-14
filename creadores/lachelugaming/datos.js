@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "LaCheluGaming",
   "ciudad": "Masaya",
-  "seguidores": "2.9K",
+  "seguidores": "3K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -22,12 +22,12 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/lachelugaming/",
-      "seguidores": "525"
+      "seguidores": "541"
     },
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/lachelugaming",
-      "seguidores": "380"
+      "seguidores": "381"
     },
     {
       "plataforma": "X",
@@ -37,7 +37,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@lachelugaming",
-      "seguidores": "122"
+      "seguidores": "132"
     }
   ],
   "formatos": [
@@ -48,7 +48,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "54.6K",
+    "valor": "56.4K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
