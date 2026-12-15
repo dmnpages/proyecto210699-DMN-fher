@@ -8,14 +8,14 @@ Dreamers.autoContenido("neylis", {
     "https://www.tiktok.com/@_neylis_0/video/7704852496937798919"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dg8vLhmBHrM/",
+    "https://www.instagram.com/reel/Dg1GNCYhRG4/",
+    "https://www.instagram.com/reel/DgwOFoXh2wi/",
     "https://www.instagram.com/reel/DgtzrenOW8Z/",
     "https://www.instagram.com/p/DgG6gKiFV-s/",
     "https://www.instagram.com/p/Df6HM3zFczz/",
     "https://www.instagram.com/p/Df3n691Fbg0/",
-    "https://www.instagram.com/p/Df1vgp6sMol/",
-    "https://www.instagram.com/reel/DfdpaUwKHLm/",
-    "https://www.instagram.com/reel/DfYXA2NqqeS/",
-    "https://www.instagram.com/p/DfQi7RuFUHb/"
+    "https://www.instagram.com/p/Df1vgp6sMol/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DHKbXaAsaRc/",
@@ -59,6 +59,27 @@ Dreamers.autoContenido("neylis", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793925766
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg8vLhmBHrM/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797294360
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg1GNCYhRG4/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797037996
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgwOFoXh2wi/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796874357
     },
     {
       "red": "instagram",

@@ -4,18 +4,18 @@ Dreamers.autoContenido("flamera", {
     "https://www.instagram.com/p/DfLbpBwsdfF/",
     "https://www.tiktok.com/@_flamera_/video/7682579946350316820",
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401",
-    "https://www.instagram.com/reel/Dgtbb4fN7Od/",
-    "https://www.instagram.com/p/Dgsl9kLkvgT/"
+    "https://www.instagram.com/reel/Dg6WZCRJBgd/",
+    "https://www.instagram.com/reel/Dg0XQIqpYDR/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dgy8nHJJq0V/",
+    "https://www.instagram.com/reel/DgwMD2apIgS/",
+    "https://www.instagram.com/reel/Dgtbb4fN7Od/",
+    "https://www.instagram.com/p/Dgsl9kLkvgT/",
     "https://www.instagram.com/reel/Dgq49u7JGD7/",
     "https://www.instagram.com/reel/DgoKFwaJP-7/",
     "https://www.instagram.com/reel/Dgly56tJout/",
-    "https://www.instagram.com/reel/DggnQ-4tev_/",
-    "https://www.instagram.com/p/DggJ-IwMf_n/",
-    "https://www.instagram.com/reel/DgeH3attWC9/",
-    "https://www.instagram.com/reel/DgeBlACt91d/",
-    "https://www.instagram.com/reel/DgblRkQJqY3/"
+    "https://www.instagram.com/reel/DggnQ-4tev_/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
@@ -43,6 +43,34 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794019082
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg6WZCRJBgd/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797214255
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg0XQIqpYDR/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797013380
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgy8nHJJq0V/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796965858
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgwMD2apIgS/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796873294
     },
     {
       "red": "instagram",
@@ -262,46 +290,18 @@ Dreamers.autoContenido("flamera", {
       "fecha": 1795142692
     },
     {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@_flamera_/video/7332308813066159110",
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DfTRyHJpvKj/",
       "titulo": "",
       "vistas": null,
-      "fecha": 1707186180
+      "fecha": 1793755732
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=JSkB7WIdXPo",
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dc9zLfPp6ed/",
       "titulo": "",
       "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=8J4rXmF9eSM",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=R9AWcEUsUyk",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=nDfaC2r9PBQ",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=UbiCzXAvXOs",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
+      "fecha": 1788740077
     }
   ]
 });

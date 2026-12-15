@@ -1,23 +1,37 @@
 Dreamers.autoContenido("cordobita", {
   "actualizado": "2026-12-14",
   "elegidos": [
+    "https://www.instagram.com/p/Dg3xauKxFjL/",
+    "https://www.instagram.com/reel/Dg3wMiDx-x1/",
     "https://www.instagram.com/reel/Df-RHJTvtTa/",
     "https://www.instagram.com/p/Df0ihcymq4k/",
-    "https://www.instagram.com/reel/DfgGT4xAS5X/",
-    "https://www.instagram.com/reel/Dfanvn_Pj-e/",
-    "https://www.instagram.com/p/De-KKBKIE9S/"
+    "https://www.instagram.com/reel/DfgGT4xAS5X/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dfanvn_Pj-e/",
+    "https://www.instagram.com/p/De-KKBKIE9S/",
     "https://www.instagram.com/reel/De7ppyMxN5T/",
     "https://www.instagram.com/reel/Devc8O0O1px/",
     "https://www.instagram.com/reel/DevOUIYR7kV/",
     "https://www.instagram.com/reel/DemMX6rxFQY/",
     "https://www.instagram.com/reel/DefeN-JxUrK/",
-    "https://www.instagram.com/reel/Dec4ZijN3EN/",
-    "https://www.instagram.com/reel/Dd11xopxCp0/",
-    "https://www.instagram.com/reel/DdxX30Pv4UI/"
+    "https://www.instagram.com/reel/Dec4ZijN3EN/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dg3xauKxFjL/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797127761
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg3wMiDx-x1/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797127121
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Df-RHJTvtTa/",

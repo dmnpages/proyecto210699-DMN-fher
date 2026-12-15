@@ -1,29 +1,32 @@
 Dreamers.autoContenido("jefrollex", {
   "actualizado": "2026-12-14",
   "elegidos": [
+    "https://www.youtube.com/watch?v=M6_ZITOLUCk",
+    "https://www.instagram.com/reel/Dg9Cbrfx8ca/",
+    "https://www.youtube.com/watch?v=3lX2K4y1J90",
+    "https://www.instagram.com/reel/Dg8y55QRo1b/",
+    "https://www.youtube.com/watch?v=5EMjg93QKcg"
+  ],
+  "reserva": [
+    "https://www.instagram.com/reel/Dg5HWORxDXM/",
     "https://www.instagram.com/reel/DgqnIqNt90f/",
     "https://www.instagram.com/reel/DgbsaykOzCQ/",
     "https://www.instagram.com/reel/DgWDEWoxbRZ/",
     "https://www.instagram.com/reel/DgOt8N2uo7f/",
-    "https://www.instagram.com/reel/DgArxmICq8r/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/reel/DgArxmICq8r/",
     "https://www.instagram.com/p/Df_P7GMuCH3/",
-    "https://www.instagram.com/p/Df_PV_bDv91/",
-    "https://www.instagram.com/p/Df_OODEDtLN/",
-    "https://www.youtube.com/watch?v=xJeCniQq4qg",
-    "https://www.instagram.com/reel/Df_ByuzOwLX/",
-    "https://www.youtube.com/watch?v=leNYJHWCZkk",
-    "https://www.instagram.com/reel/DfyRkhftNrn/",
-    "https://www.youtube.com/watch?v=X6vEDFYMgmc"
+    "https://www.instagram.com/p/Df_PV_bDv91/"
   ],
   "vistas": {
+    "https://www.youtube.com/watch?v=M6_ZITOLUCk": 865,
+    "https://www.youtube.com/watch?v=3lX2K4y1J90": 1328,
+    "https://www.youtube.com/watch?v=5EMjg93QKcg": 5300,
     "https://www.youtube.com/watch?v=xJeCniQq4qg": 264,
-    "https://www.youtube.com/watch?v=leNYJHWCZkk": 566,
-    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1129,
+    "https://www.youtube.com/watch?v=leNYJHWCZkk": 567,
+    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1192,
     "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7307,
     "https://www.youtube.com/watch?v=7qOM-mm7mXU": 1727,
-    "https://www.youtube.com/watch?v=326wxLtBKEw": 1309,
+    "https://www.youtube.com/watch?v=326wxLtBKEw": 1310,
     "https://www.youtube.com/watch?v=v_xPXEPDGU8": 1134,
     "https://www.youtube.com/watch?v=wR7qnmOU2sE": 191,
     "https://www.youtube.com/watch?v=3als18xlIpo": 1103,
@@ -35,6 +38,9 @@ Dreamers.autoContenido("jefrollex", {
     "https://www.youtube.com/watch?v=tfg-lbk5bVM": 431
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=M6_ZITOLUCk": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 3#convención #yuukai202",
+    "https://www.youtube.com/watch?v=3lX2K4y1J90": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 2 #convención #yuukai20",
+    "https://www.youtube.com/watch?v=5EMjg93QKcg": "Di un SUPER PODER y la SIGUIENTE PERSONA te lo ARRUINARÁ 😂#humor #viral #convención #yuuka",
     "https://www.youtube.com/watch?v=xJeCniQq4qg": "Meet & Food! Conoce a tus actores de doblaje favoritos este 11 de diciembre en Crowne Plaz",
     "https://www.youtube.com/watch?v=leNYJHWCZkk": "🔥 ¡VIVÍ UNA EXPERIENCIA EXCLUSIVA CON GERARDO REYERO EN EL MEET & FOOD | CONVENCIÓN YUUKAI",
     "https://www.youtube.com/watch?v=X6vEDFYMgmc": "¿Cómo ELIMINAR el RUIDO de FONDO de tu micrófono en OBS y TIKTOK LIVE STUDIO? #obs #tiktok",
@@ -52,6 +58,48 @@ Dreamers.autoContenido("jefrollex", {
     "https://www.youtube.com/watch?v=tfg-lbk5bVM": "Así se la MONTARON a Mi TÍO 😂🤣 #animalhospital #roblox #hospitaldeanimales #viral"
   },
   "candidatas": [
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=M6_ZITOLUCk",
+      "titulo": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 3#convención #yuukai202",
+      "vistas": 865,
+      "fecha": 1797305489
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg9Cbrfx8ca/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797304454
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=3lX2K4y1J90",
+      "titulo": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 2 #convención #yuukai20",
+      "vistas": 1328,
+      "fecha": 1797298349
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg8y55QRo1b/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797296313
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=5EMjg93QKcg",
+      "titulo": "Di un SUPER PODER y la SIGUIENTE PERSONA te lo ARRUINARÁ 😂#humor #viral #convención #yuuka",
+      "vistas": 5300,
+      "fecha": 1797173801
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg5HWORxDXM/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797172813
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgqnIqNt90f/",
@@ -126,7 +174,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=leNYJHWCZkk",
       "titulo": "🔥 ¡VIVÍ UNA EXPERIENCIA EXCLUSIVA CON GERARDO REYERO EN EL MEET & FOOD | CONVENCIÓN YUUKAI",
-      "vistas": 566,
+      "vistas": 567,
       "fecha": 1794796421
     },
     {
@@ -140,7 +188,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=X6vEDFYMgmc",
       "titulo": "¿Cómo ELIMINAR el RUIDO de FONDO de tu micrófono en OBS y TIKTOK LIVE STUDIO? #obs #tiktok",
-      "vistas": 1129,
+      "vistas": 1192,
       "fecha": 1794712640
     },
     {
@@ -182,7 +230,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=326wxLtBKEw",
       "titulo": "¿SABÍAS que puedes jugar GTA 5 y Black Ops 1 Zombies en tu NAVEGADOR? 🤯💻 #gta5 #gamingnews",
-      "vistas": 1309,
+      "vistas": 1310,
       "fecha": 1792120402
     },
     {
@@ -250,7 +298,21 @@ Dreamers.autoContenido("jefrollex", {
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/reel/2357355728381569/",
+      "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Fhg6ll4gZPc",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/freed.lopez.2028/posts/pfbid02GKL1nbTiRS1Rmk8WCkD87kM7weugnSp4wXG9W3R2oWs5c8SCLnhWyn2PAns6s3K5l",
       "titulo": "",
       "vistas": null,
       "fecha": null
@@ -264,7 +326,7 @@ Dreamers.autoContenido("jefrollex", {
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/reel/1962882458025435/",
+      "url": "https://www.facebook.com/taty.herrera.7/posts/pfbid035C7ai1b4BbJZn5rJrtXEMebiFZJuXVJGpYLPrPSz7kHYtYFUqyZtxzGytYpaGrVul",
       "titulo": "",
       "vistas": null,
       "fecha": null
@@ -272,62 +334,6 @@ Dreamers.autoContenido("jefrollex", {
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=3Gy2Cs5V9CI",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=AuSMv3Qe1aI",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=dyJk6CsX4xE",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=1pJm5hAv_JM",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=9kRlOrdy7f4",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=cpkjLGjGn8o",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=OjE7CzgvX4E",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=ux9dbdtgj8A",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=7eZ-eyH5_-8",
       "titulo": "",
       "vistas": null,
       "fecha": null

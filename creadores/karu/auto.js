@@ -302,7 +302,7 @@ Dreamers.autoContenido("karu", {
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/reel/1962882458025435/",
+      "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
       "titulo": "",
       "vistas": null,
       "fecha": null
@@ -316,14 +316,14 @@ Dreamers.autoContenido("karu", {
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/100064262915669/videos/1488154370125782/",
+      "url": "https://www.facebook.com/freed.lopez.2028/posts/pfbid02GKL1nbTiRS1Rmk8WCkD87kM7weugnSp4wXG9W3R2oWs5c8SCLnhWyn2PAns6s3K5l",
       "titulo": "",
       "vistas": null,
       "fecha": null
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/jennifer.rizo.355/posts/pfbid02q3HVTU3YoNfMRp8RAnZH2f85LkWKiKJsmBYUUr2QDaWx2s9dEaef4E8D74mQt1Mzl",
+      "url": "https://www.facebook.com/taty.herrera.7/posts/pfbid035C7ai1b4BbJZn5rJrtXEMebiFZJuXVJGpYLPrPSz7kHYtYFUqyZtxzGytYpaGrVul",
       "titulo": "",
       "vistas": null,
       "fecha": null

@@ -32,7 +32,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://twitch.tv/tio_jesfry",
-      "seguidores": "116"
+      "seguidores": "117"
     },
     {
       "plataforma": "Kick",

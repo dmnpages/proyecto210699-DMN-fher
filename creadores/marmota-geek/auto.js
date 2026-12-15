@@ -1,35 +1,54 @@
 Dreamers.autoContenido("marmota-geek", {
   "actualizado": "2026-12-14",
   "elegidos": [
+    "https://www.instagram.com/reel/Dg9DDcggWDF/",
+    "https://www.instagram.com/p/Dg71KRsHC1_/",
+    "https://www.instagram.com/reel/Dgy3_PzKaqO/",
     "https://www.instagram.com/p/DgvdDbJoOeD/",
-    "https://www.instagram.com/p/DgvBvBqIFAc/",
-    "https://www.instagram.com/p/DgtlD6DIeTw/",
-    "https://www.instagram.com/p/DgszLWeFkQ7/",
-    "https://www.instagram.com/p/DgsnW4Xlkm_/"
+    "https://www.instagram.com/p/DgvBvBqIFAc/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DgtlD6DIeTw/",
+    "https://www.instagram.com/p/DgszLWeFkQ7/",
+    "https://www.instagram.com/p/DgsnW4Xlkm_/",
     "https://www.instagram.com/p/DgsOxr8FndM/",
     "https://www.instagram.com/reel/DgeSwtVxID0/",
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk",
     "https://www.instagram.com/reel/DgQh7KBharC/",
-    "https://www.youtube.com/watch?v=pg2DqVmnRbE",
-    "https://www.tiktok.com/@marmotageek/video/7711752474008309013",
-    "https://www.instagram.com/reel/DgINqJhRVl3/",
-    "https://www.instagram.com/reel/DgGfs26BzBg/"
+    "https://www.youtube.com/watch?v=pg2DqVmnRbE"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk": 1195,
     "https://www.youtube.com/watch?v=pg2DqVmnRbE": 1799,
-    "https://www.youtube.com/watch?v=ryE1jAzjsM8": 355,
-    "https://www.youtube.com/watch?v=MrTG6h3gRNw": 714
+    "https://www.youtube.com/watch?v=ryE1jAzjsM8": 355
   },
   "titulos": {
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk": "Ramayana: ¿la epopeya india que por fin compite con Hollywood?",
     "https://www.youtube.com/watch?v=pg2DqVmnRbE": "👏 ¡FELICIDADES, JENSEN! ¡FELICIDADES! 👏 #jensenhuang #nvidia #evangelion",
-    "https://www.youtube.com/watch?v=ryE1jAzjsM8": "Takuya Kurita evalúa el nivel de los artistas nicaragüenses 🇳🇮✍️",
-    "https://www.youtube.com/watch?v=MrTG6h3gRNw": "Takuya Kurita: así era el ambiente cuando comenzó en el manga"
+    "https://www.youtube.com/watch?v=ryE1jAzjsM8": "Takuya Kurita evalúa el nivel de los artistas nicaragüenses 🇳🇮✍️"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg9DDcggWDF/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797304780
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dg71KRsHC1_/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797263941
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgy3_PzKaqO/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796963434
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DgvdDbJoOeD/",
@@ -206,13 +225,6 @@ Dreamers.autoContenido("marmota-geek", {
       "fecha": 1786748122
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=MrTG6h3gRNw",
-      "titulo": "Takuya Kurita: así era el ambiente cuando comenzó en el manga",
-      "vistas": 714,
-      "fecha": 1786748003
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DcCbgv3qeFI/",
       "titulo": "",
@@ -290,22 +302,8 @@ Dreamers.autoContenido("marmota-geek", {
       "fecha": null
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=3TK4paNYZaE",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=1cbE_TCsi0I",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=rFxteVW_ehU",
+      "red": "facebook",
+      "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
       "titulo": "",
       "vistas": null,
       "fecha": null

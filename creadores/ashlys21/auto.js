@@ -1,23 +1,30 @@
 Dreamers.autoContenido("ashlys21", {
   "actualizado": "2026-12-14",
   "elegidos": [
+    "https://www.instagram.com/p/Dg0113yyQO0/",
     "https://www.instagram.com/reel/DgDzlRzS-dp/",
     "https://www.instagram.com/p/DgA0zthm2Me/",
     "https://www.instagram.com/p/Df_jBwaphTa/",
-    "https://www.instagram.com/p/Df9JCZchjli/",
-    "https://www.instagram.com/reel/Df8Z2MTSINx/"
+    "https://www.instagram.com/p/Df9JCZchjli/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Df8Z2MTSINx/",
     "https://www.instagram.com/reel/DfyyUChy6PD/",
     "https://www.instagram.com/reel/Dfyt6tDBkj5/",
     "https://www.instagram.com/p/Dfx0UB7m0lA/",
     "https://www.instagram.com/reel/DfxmfNdSqgc/",
     "https://www.instagram.com/p/Dfv3Cvejuce/",
     "https://www.instagram.com/reel/Dfoc3ndyy5a/",
-    "https://www.instagram.com/reel/DfWSl7fSsvc/",
-    "https://www.instagram.com/reel/DfUwWTNSpaN/"
+    "https://www.instagram.com/reel/DfWSl7fSsvc/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dg0113yyQO0/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797029417
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgDzlRzS-dp/",

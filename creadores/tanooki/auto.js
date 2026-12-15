@@ -318,7 +318,7 @@ Dreamers.autoContenido("tanooki", {
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/reel/1962882458025435/",
+      "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
       "titulo": "",
       "vistas": null,
       "fecha": null

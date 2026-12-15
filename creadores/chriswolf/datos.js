@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Chriswolf",
   "ciudad": "León",
   "correo": "chris07.death@gmail.com",
-  "seguidores": "2.1K",
+  "seguidores": "2.8K",
   "descripcion": "Creador de contenido enfocado en compartir sus pasiones y conectar con nuevas personas a través de sus transmisiones en vivo. Busca ampliar su participación en eventos de cultura geek, aportando activamente para consolidar a la comunidad de streamers y creadores nicaragüenses y darles mayor visibilidad a nivel internacional.",
   "foto": "foto-admin.webp",
   "seo": {
@@ -33,7 +33,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@Chriswolf45",
-      "seguidores": "38"
+      "seguidores": "774"
     },
     {
       "plataforma": "Twitch",
@@ -51,7 +51,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "10.2K",
+    "valor": "11K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

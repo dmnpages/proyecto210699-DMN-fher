@@ -1,23 +1,51 @@
 Dreamers.autoContenido("chinoshi", {
   "actualizado": "2026-12-14",
   "elegidos": [
-    "https://www.instagram.com/p/DgZLifxD1Ec/",
+    "https://www.instagram.com/p/Dg80_cNj3f6/",
+    "https://www.instagram.com/p/Dg806B5jyhF/",
+    "https://www.instagram.com/reel/Dg5jGASBfch/",
+    "https://www.instagram.com/reel/Dg3_RgYBUb2/",
+    "https://www.instagram.com/p/DgZLifxD1Ec/"
+  ],
+  "reserva": [
     "https://www.instagram.com/p/DgFvYPzhqds/",
     "https://www.instagram.com/p/Df-5V7aD1bH/",
     "https://www.instagram.com/p/Df8VIKjD0Xt/",
-    "https://www.instagram.com/p/Df8VCh7j2e2/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/p/Df8VCh7j2e2/",
     "https://www.instagram.com/p/Df8U0x0Dz0Y/",
     "https://www.instagram.com/p/Df21AV2D44i/",
     "https://www.instagram.com/p/Df2hBYAjxoD/",
-    "https://www.instagram.com/p/DfbcGdGHI4s/",
-    "https://www.instagram.com/p/DeZT-4SnDP2/",
-    "https://www.instagram.com/reel/DeYJkzkht9x/",
-    "https://www.instagram.com/p/DeYHiZXnMPy/",
-    "https://www.instagram.com/p/DeHx0uDHGEf/"
+    "https://www.instagram.com/p/DfbcGdGHI4s/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dg80_cNj3f6/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797297407
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dg806B5jyhF/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797297363
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg5jGASBfch/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797187360
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg3_RgYBUb2/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797135026
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DgZLifxD1Ec/",

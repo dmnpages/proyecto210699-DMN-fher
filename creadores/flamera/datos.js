@@ -31,7 +31,7 @@ Dreamers.talento({
     {
       "plataforma": "Youtube",
       "enlace": "https://www.youtube.com/@flameraa",
-      "seguidores": "811"
+      "seguidores": "812"
     }
   ],
   "formatos": [
@@ -47,7 +47,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "777.5K",
+    "valor": "779.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

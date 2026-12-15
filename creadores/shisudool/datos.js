@@ -16,7 +16,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@shisudool",
-      "seguidores": "187"
+      "seguidores": "188"
     },
     {
       "plataforma": "Instagram",

@@ -1,23 +1,44 @@
 Dreamers.autoContenido("itssomau", {
   "actualizado": "2026-12-14",
   "elegidos": [
+    "https://www.instagram.com/reel/Dgy4czdiWMA/",
+    "https://www.instagram.com/reel/DgyxdxiA7mc/",
+    "https://www.instagram.com/reel/DgyalnOgaa2/",
     "https://www.instagram.com/reel/DgqspfwIxPF/",
-    "https://www.instagram.com/reel/Dgd0GSEgypr/",
-    "https://www.instagram.com/reel/DgaQl6CAYMV/",
-    "https://www.instagram.com/reel/DgV6u62A0FB/",
-    "https://www.instagram.com/reel/DgMVnDRS7qD/"
+    "https://www.instagram.com/reel/Dgd0GSEgypr/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgaQl6CAYMV/",
+    "https://www.instagram.com/reel/DgV6u62A0FB/",
+    "https://www.instagram.com/reel/DgMVnDRS7qD/",
     "https://www.tiktok.com/@springtrap1584/video/7712169569137282312",
     "https://www.tiktok.com/@springtrap1584/video/7711599690118139154",
     "https://www.instagram.com/reel/DgEfaxbALf6/",
     "https://www.tiktok.com/@springtrap1584/video/7711173811680398599",
-    "https://www.tiktok.com/@springtrap1584/video/7710800925891628306",
-    "https://www.tiktok.com/@springtrap1584/video/7710403912448183559",
-    "https://www.instagram.com/reel/Df947skA7kt/",
-    "https://www.tiktok.com/@springtrap1584/video/7710104693250231559"
+    "https://www.tiktok.com/@springtrap1584/video/7710800925891628306"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgy4czdiWMA/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796963676
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgyxdxiA7mc/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796960014
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgyalnOgaa2/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796948020
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgqspfwIxPF/",
@@ -276,27 +297,6 @@ Dreamers.autoContenido("itssomau", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793410310
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DfGo0rGjv8u/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793331604
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/De6CSvMjgrq/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792908750
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DevoJ73jsfz/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792559502
     }
   ]
 });

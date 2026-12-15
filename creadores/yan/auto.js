@@ -2,20 +2,20 @@ Dreamers.autoContenido("yan", {
   "actualizado": "2026-12-14",
   "elegidos": [
     "https://www.tiktok.com/@yanfluu/video/7707762349758827784",
+    "https://www.instagram.com/reel/Dg6TlY0NQRq/",
+    "https://www.instagram.com/reel/Dg5vIyNM8_A/",
+    "https://www.instagram.com/reel/Dg4MmmeNBLV/",
+    "https://www.instagram.com/reel/Dg3t-QUtTcR/"
+  ],
+  "reserva": [
+    "https://www.instagram.com/reel/Dg20zHOxtpU/",
+    "https://www.instagram.com/reel/Dg1mSlQtpuU/",
+    "https://www.instagram.com/reel/Dg0qMIUswsW/",
+    "https://www.instagram.com/reel/Dgv5iMCM26M/",
     "https://www.instagram.com/reel/DgrMNDPMKyN/",
     "https://www.instagram.com/p/DgqON8NiVxt/",
     "https://www.instagram.com/reel/Dgd7vZLMCD9/",
     "https://www.instagram.com/reel/DgbPtE-Na-P/"
-  ],
-  "reserva": [
-    "https://www.instagram.com/reel/DgQ3vYPsYQN/",
-    "https://www.tiktok.com/@yanfluu/video/7712608756734971144",
-    "https://www.tiktok.com/@yanfluu/video/7712601203577752839",
-    "https://www.tiktok.com/@yanfluu/video/7712193566969253138",
-    "https://www.tiktok.com/@yanfluu/video/7711972640050711826",
-    "https://www.tiktok.com/@yanfluu/video/7711930966725430546",
-    "https://www.instagram.com/reel/DgJJOlzMoPM/",
-    "https://www.tiktok.com/@yanfluu/video/7711881898296904968"
   ],
   "fijados": [
     "https://www.tiktok.com/@yanfluu/video/7707762349758827784"
@@ -46,6 +46,62 @@ Dreamers.autoContenido("yan", {
       "titulo": "",
       "vistas": 9123,
       "fecha": 1794603269
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg6TlY0NQRq/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797212783
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg5vIyNM8_A/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797193674
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg4MmmeNBLV/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797142014
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg3t-QUtTcR/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797125955
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg20zHOxtpU/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797095979
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg1mSlQtpuU/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797054818
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg0qMIUswsW/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797023308
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgv5iMCM26M/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796863581
     },
     {
       "red": "instagram",
@@ -263,62 +319,6 @@ Dreamers.autoContenido("yan", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793314405
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfDrxfJpvaS/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793232488
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfCshNQsqzx/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793199324
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/De5O8VUifyK/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792881828
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/De0W-YNNmB0/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792718267
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DexdpWzpBjy/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792621101
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DecPBQpslQ3/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1791908790
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DeNMn8Hp4dA/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1791404217
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Ddzr328pWO0/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790548185
     }
   ]
 });

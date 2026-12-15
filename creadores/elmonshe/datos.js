@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "ElMonshe",
   "ciudad": "León, León",
   "correo": "rogerjazzilperezesquivel@gmail.com",
-  "seguidores": "3.2K",
+  "seguidores": "3.7K",
   "descripcion": "Creador de contenido enfocado en la cultura geek, se caracterizado por un humor irreverente, absurdo y ligeramente ácido. ",
   "foto": "foto-redes.jpg",
   "seo": "",
@@ -23,7 +23,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/elmonshe203?evlk=cTBhcG92NzBhYnNu",
-      "seguidores": "909"
+      "seguidores": "1.2K"
     },
     {
       "plataforma": "TikTok",
@@ -38,7 +38,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://m.twitch.tv/elmonshe",
-      "seguidores": "38"
+      "seguidores": "289"
     }
   ],
   "formatos": [

@@ -47,7 +47,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "279.3K",
+    "valor": "279.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

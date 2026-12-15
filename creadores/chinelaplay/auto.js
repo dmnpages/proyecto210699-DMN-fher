@@ -1,23 +1,44 @@
 Dreamers.autoContenido("chinelaplay", {
   "actualizado": "2026-12-14",
   "elegidos": [
+    "https://www.instagram.com/reel/Dg7dgtGxvv8/",
+    "https://www.instagram.com/reel/Dg6W8TgATJ-/",
+    "https://www.instagram.com/reel/Dg0M61XBdFl/",
     "https://www.instagram.com/reel/Dgra69gRwes/",
-    "https://www.instagram.com/reel/DggLRnZBNty/",
-    "https://www.instagram.com/reel/Dga8f8jhkSS/",
-    "https://www.instagram.com/reel/DgX5HK3xCyX/",
-    "https://www.instagram.com/p/DgWW9GUjUeS/"
+    "https://www.instagram.com/reel/DggLRnZBNty/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dga8f8jhkSS/",
+    "https://www.instagram.com/reel/DgX5HK3xCyX/",
+    "https://www.instagram.com/p/DgWW9GUjUeS/",
     "https://www.instagram.com/reel/DgV3SgSBVjp/",
     "https://www.instagram.com/reel/DgVynKWpqRG/",
     "https://www.instagram.com/reel/DgN2o0Uzq81/",
     "https://www.tiktok.com/@chinelaplay/video/7712212291177041172",
-    "https://www.instagram.com/reel/DgLYZVqR80o/",
-    "https://www.instagram.com/p/DgJGXoZpWNk/",
-    "https://www.tiktok.com/@chinelaplay/video/7711482023738674453",
-    "https://www.instagram.com/reel/Df-Osi_hA7n/"
+    "https://www.instagram.com/reel/DgLYZVqR80o/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg7dgtGxvv8/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797251542
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg6W8TgATJ-/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797214544
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg0M61XBdFl/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797007962
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dgra69gRwes/",
@@ -276,27 +297,6 @@ Dreamers.autoContenido("chinelaplay", {
       "titulo": "",
       "vistas": null,
       "fecha": 1791448773
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@chinelaplay/video/7693384822386969876",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1791255740
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@chinelaplay/video/7690855864063888692",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790666921
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@chinelaplay/video/7686644840888536341",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1789686465
     }
   ]
 });

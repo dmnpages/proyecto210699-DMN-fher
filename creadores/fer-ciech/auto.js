@@ -17,10 +17,6 @@ Dreamers.autoContenido("fer-ciech", {
     "https://www.instagram.com/reel/De24p6SuwEn/",
     "https://www.instagram.com/reel/Des0TIBObiC/"
   ],
-  "vistas": {
-    "https://www.facebook.com/ferciechcosplay/posts/pfbid0UN3Upfc2DTkRTQLUTnjdtcF1XxnRrfUWB3E4b1jBae8GTMreZqrjCTek8q6TSrrtl": 5,
-    "https://www.facebook.com/ferciechcosplay/posts/pfbid0SUHbfkTRN7irGWU8hQpDiQwda9e8sw6XWH4vpug6FMbh3YeqUQfvjsBwJvjqQqizl": 5
-  },
   "candidatas": [
     {
       "red": "instagram",
@@ -192,6 +188,62 @@ Dreamers.autoContenido("fer-ciech", {
     },
     {
       "red": "facebook",
+      "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/freed.lopez.2028/posts/pfbid02GKL1nbTiRS1Rmk8WCkD87kM7weugnSp4wXG9W3R2oWs5c8SCLnhWyn2PAns6s3K5l",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/taty.herrera.7/posts/pfbid035C7ai1b4BbJZn5rJrtXEMebiFZJuXVJGpYLPrPSz7kHYtYFUqyZtxzGytYpaGrVul",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/1189450520433619/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/evelingmassiel.grosstorres/posts/pfbid02krjcLdjWeStGTRq6z8kSxzKAyjD9PekCdgg1aZoDQLnDrDjSzo3hmtEBivSGZqDZl",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/blanca.hernandez.77323/posts/pfbid02w6Hut8icLLmUQyGgPRLQp6jhNBuzV8aKGSmmVLiah1wDaMzbQfUMs5dv8Z6W7bUxl",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/jubelkis.urrutia/posts/pfbid02kYpoZPxUPtUqerJcjXc6HHXw4hgD7hSEoAaT5dBQQQ5L3iudD4Vh9ZApnj7H4j7fl",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/mary.talavera.58958/posts/pfbid035gHoUJJuhdw2K9pzRxkhpPp4WhTkynQhRFqqrNiGjoJevbQxymzHAKZZ7MwBRDiUl",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
       "url": "https://www.facebook.com/reel/3840444649472885/",
       "titulo": "",
       "vistas": null,
@@ -244,41 +296,6 @@ Dreamers.autoContenido("fer-ciech", {
       "url": "https://www.facebook.com/reel/1134834719312899/",
       "titulo": "",
       "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/roger.enrique.pravia.cruz.2025/posts/pfbid0FPFw9gDWxiniMFaKoDuNxjUzAcWKea9niwmVV9P6Vxo3oz8feguRWLkc29M34MwGl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/massiel.figueroa.18/posts/pfbid028vmvcGh4K487cRFPGRfvPrPUHapC4Pqq7yJbT6BWaDcfXbYKNdHgfmgFtM3Dwzzgl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/leydrimaria.gutierrezreyes/posts/pfbid02QqP9yeLD1t7dNZEtmRmJw7J1DX4YmLdPPGWgeHDDyiaQZvYaY3zfC83CMTivMNX8l",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/ferciechcosplay/posts/pfbid0UN3Upfc2DTkRTQLUTnjdtcF1XxnRrfUWB3E4b1jBae8GTMreZqrjCTek8q6TSrrtl",
-      "titulo": "",
-      "vistas": 5,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/ferciechcosplay/posts/pfbid0SUHbfkTRN7irGWU8hQpDiQwda9e8sw6XWH4vpug6FMbh3YeqUQfvjsBwJvjqQqizl",
-      "titulo": "",
-      "vistas": 5,
       "fecha": null
     }
   ]

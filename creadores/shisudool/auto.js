@@ -2,26 +2,22 @@ Dreamers.autoContenido("shisudool", {
   "actualizado": "2026-12-14",
   "elegidos": [
     "https://x.com/sh1sudo0l_/status/2132321324986937656",
-    "https://www.instagram.com/p/DglDV1xkRh0/",
-    "https://x.com/sh1sudo0l_/status/2127879427304391126",
-    "https://www.instagram.com/p/DgasomGMM_k/",
-    "https://x.com/sh1sudo0l_/status/2125756014175928777"
+    "https://www.instagram.com/reel/Dg6YATTN9Re/",
+    "https://www.instagram.com/p/Dg3-xssjaxA/",
+    "https://www.instagram.com/reel/Dgx-T4uR3KB/",
+    "https://www.instagram.com/p/DglDV1xkRh0/"
   ],
   "reserva": [
+    "https://x.com/sh1sudo0l_/status/2127879427304391126",
+    "https://www.instagram.com/p/DgasomGMM_k/",
+    "https://x.com/sh1sudo0l_/status/2125756014175928777",
     "https://www.instagram.com/p/DgLnHNsDUUU/",
     "https://www.instagram.com/reel/DgLYTT7BQmm/",
     "https://www.tiktok.com/@shisudool/video/7712192196514057492",
     "https://www.instagram.com/reel/DgIujTkhi-e/",
-    "https://www.tiktok.com/@shisudool/video/7711824654008143124",
-    "https://www.tiktok.com/@shisudool/video/7710370093661752596",
-    "https://www.tiktok.com/@shisudool/video/7707798419766594836",
-    "https://www.instagram.com/reel/Dfsx21Vtrzb/"
+    "https://www.tiktok.com/@shisudool/video/7711824654008143124"
   ],
   "vistas": {
-    "https://x.com/sh1sudo0l_/status/2132321324986937656": 4,
-    "https://x.com/sh1sudo0l_/status/2127879427304391126": 11,
-    "https://x.com/sh1sudo0l_/status/2125756014175928777": 1102,
-    "https://x.com/sh1sudo0l_/status/2117413590680445438": 1105,
     "https://x.com/sh1sudo0l_/status/2108727831706362049": 1,
     "https://x.com/sh1sudo0l_/status/2106173067940463060": 23
   },
@@ -30,8 +26,29 @@ Dreamers.autoContenido("shisudool", {
       "red": "x",
       "url": "https://x.com/sh1sudo0l_/status/2132321324986937656",
       "titulo": "",
-      "vistas": 4,
+      "vistas": null,
       "fecha": 1797219995
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg6YATTN9Re/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797215101
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dg3-xssjaxA/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797134765
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dgx-T4uR3KB/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796933194
     },
     {
       "red": "instagram",
@@ -44,7 +61,7 @@ Dreamers.autoContenido("shisudool", {
       "red": "x",
       "url": "https://x.com/sh1sudo0l_/status/2127879427304391126",
       "titulo": "",
-      "vistas": 11,
+      "vistas": null,
       "fecha": 1796160964
     },
     {
@@ -58,7 +75,7 @@ Dreamers.autoContenido("shisudool", {
       "red": "x",
       "url": "https://x.com/sh1sudo0l_/status/2125756014175928777",
       "titulo": "",
-      "vistas": 1102,
+      "vistas": null,
       "fecha": 1795654703
     },
     {
@@ -135,7 +152,7 @@ Dreamers.autoContenido("shisudool", {
       "red": "x",
       "url": "https://x.com/sh1sudo0l_/status/2117413590680445438",
       "titulo": "",
-      "vistas": 1105,
+      "vistas": null,
       "fecha": 1793665714
     },
     {
@@ -284,27 +301,6 @@ Dreamers.autoContenido("shisudool", {
       "titulo": "",
       "vistas": null,
       "fecha": 1790968884
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dd0Rj6mt7-3/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790567945
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@shisudool/video/7690430138823036212",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790567799
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@shisudool/video/7689673653222493461",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790391666
     }
   ]
 });

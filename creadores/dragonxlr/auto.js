@@ -4,28 +4,28 @@ Dreamers.autoContenido("dragonxlr", {
     "https://www.twitch.tv/dragonxlrgames",
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8",
     "https://www.instagram.com/p/Dgf69OXNICb/",
-    "https://www.instagram.com/p/DgdbhvqtVHS/",
-    "https://www.instagram.com/p/DgajHAEtf_L/"
+    "https://www.instagram.com/p/Dgd4jTmsyBR/",
+    "https://www.instagram.com/p/DgdbhvqtVHS/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DgajHAEtf_L/",
     "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
     "https://www.instagram.com/reel/DgXLQc0tGEp/",
     "https://www.instagram.com/reel/DgPWpo2Nfj2/",
     "https://www.instagram.com/p/DgOhxojGMd0/",
     "https://www.instagram.com/reel/DgLeX2ktGU3/",
     "https://www.youtube.com/watch?v=z9jiOFx5qfA",
-    "https://www.tiktok.com/@dragonxlr/video/7712207112109182216",
-    "https://www.instagram.com/reel/DgI78w1N8iv/"
+    "https://www.tiktok.com/@dragonxlr/video/7712207112109182216"
   ],
   "fijados": [
     "https://www.twitch.tv/dragonxlrgames"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=dwBDV9G7Ey8": 10,
+    "https://www.youtube.com/watch?v=dwBDV9G7Ey8": 114,
     "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 37,
     "https://www.youtube.com/watch?v=z9jiOFx5qfA": 1167,
-    "https://www.youtube.com/watch?v=sAM4NgS3JZo": 917,
-    "https://www.youtube.com/watch?v=qOveUdASfQA": 5,
+    "https://www.youtube.com/watch?v=sAM4NgS3JZo": 918,
+    "https://www.youtube.com/watch?v=qOveUdASfQA": 6,
     "https://www.youtube.com/watch?v=RCIVrKhw_ms": 44,
     "https://www.youtube.com/watch?v=rfpmqJKSero": 36,
     "https://www.youtube.com/watch?v=mW3Vwoxma6M": 7
@@ -52,8 +52,8 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=dwBDV9G7Ey8",
       "titulo": "Five night at Freddy's parte 1 #fivenightsatfreddys  #suscribete #like",
-      "vistas": 10,
-      "fecha": 1797222029
+      "vistas": 114,
+      "fecha": 1797273241
     },
     {
       "red": "instagram",
@@ -61,6 +61,13 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "",
       "vistas": null,
       "fecha": 1796327456
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dgd4jTmsyBR/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1796259086
     },
     {
       "red": "instagram",
@@ -192,7 +199,7 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=sAM4NgS3JZo",
       "titulo": "Nacatamaland Nostalgia #minecraft #nicandzoe #nostalgia #Dragonxlr #sérieminecraft",
-      "vistas": 917,
+      "vistas": 918,
       "fecha": 1795268082
     },
     {
@@ -283,7 +290,7 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=qOveUdASfQA",
       "titulo": "relax",
-      "vistas": 5,
+      "vistas": 6,
       "fecha": 1792245184
     },
     {
@@ -313,13 +320,6 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "",
       "vistas": null,
       "fecha": 1790627765
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dd2Byc5NYAK/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790626784
     }
   ]
 });

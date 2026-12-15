@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Startter Gamers",
   "ciudad": "",
   "correo": "starttergames@gmail.com",
-  "seguidores": "5K",
+  "seguidores": "5.1K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -20,7 +20,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/starttergamers/",
-      "seguidores": "476"
+      "seguidores": "480"
     },
     {
       "plataforma": "Twitch",
