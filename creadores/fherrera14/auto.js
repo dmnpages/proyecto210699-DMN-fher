@@ -1,21 +1,21 @@
 Dreamers.autoContenido("fherrera14", {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "elegidos": [
+    "https://www.instagram.com/p/DhBO4JCkWnj/",
     "https://www.youtube.com/watch?v=sdCMiS-8AQ8",
     "https://www.instagram.com/reel/Da8zJGWSQL3/",
     "https://www.youtube.com/watch?v=hzMsytXttOw",
-    "https://www.instagram.com/reel/DaBIQfoSA79/",
-    "https://www.instagram.com/reel/DYxHKAJyvYx/"
+    "https://www.instagram.com/reel/DaBIQfoSA79/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DYxHKAJyvYx/",
     "https://www.youtube.com/watch?v=WRzPjRaB5Ms",
     "https://www.youtube.com/watch?v=SCDY4UMgKm0",
     "https://www.youtube.com/watch?v=7TvUMYuP7uU",
     "https://www.youtube.com/watch?v=WWJKMAbIEpA",
     "https://www.youtube.com/watch?v=-dFAgxlp-0Y",
     "https://www.youtube.com/watch?v=ROUeooRPrVk",
-    "https://www.youtube.com/watch?v=s9d8RKIIuAA",
-    "https://www.instagram.com/p/C6-ZmxWs6at/"
+    "https://www.youtube.com/watch?v=s9d8RKIIuAA"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=sdCMiS-8AQ8": 12,
@@ -25,7 +25,7 @@ Dreamers.autoContenido("fherrera14", {
     "https://www.youtube.com/watch?v=7TvUMYuP7uU": 52,
     "https://www.youtube.com/watch?v=WWJKMAbIEpA": 54,
     "https://www.youtube.com/watch?v=-dFAgxlp-0Y": 1435,
-    "https://www.youtube.com/watch?v=ROUeooRPrVk": 17060,
+    "https://www.youtube.com/watch?v=ROUeooRPrVk": 17064,
     "https://www.youtube.com/watch?v=s9d8RKIIuAA": 2829
   },
   "titulos": {
@@ -40,6 +40,13 @@ Dreamers.autoContenido("fherrera14", {
     "https://www.youtube.com/watch?v=s9d8RKIIuAA": "SENDOKAI CHAMPIONS Opening Completo | FanMade"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhBO4JCkWnj/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797445196
+    },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=sdCMiS-8AQ8",
@@ -114,7 +121,7 @@ Dreamers.autoContenido("fherrera14", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ROUeooRPrVk",
       "titulo": "Ben 10 Opening completo | FanMade",
-      "vistas": 17060,
+      "vistas": 17064,
       "fecha": 1746200841
     },
     {
@@ -137,6 +144,13 @@ Dreamers.autoContenido("fherrera14", {
       "titulo": "",
       "vistas": null,
       "fecha": 1712683202
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@fherrera_14/video/7292550679112434694",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1697929268
     },
     {
       "red": "twitch",

@@ -1,23 +1,30 @@
 Dreamers.autoContenido("rookie-lines", {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "elegidos": [
+    "https://www.instagram.com/reel/Dg_N14gxXz2/",
     "https://www.instagram.com/reel/Dg9LzlLRp4W/",
     "https://www.instagram.com/reel/Dg82D3tRKHZ/",
     "https://www.instagram.com/reel/Dg76aOHxZGS/",
-    "https://www.instagram.com/reel/Dg72q_uxp9x/",
-    "https://www.instagram.com/reel/Dg70_toxY-3/"
+    "https://www.instagram.com/reel/Dg72q_uxp9x/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dg70_toxY-3/",
     "https://www.tiktok.com/@rookie.lines/video/7709734997485243700",
     "https://www.instagram.com/reel/Df5ifM2BAV-/",
     "https://www.tiktok.com/@rookie.lines/video/7709634615459319047",
     "https://www.instagram.com/p/Df2czTlmyBV/",
     "https://www.tiktok.com/@rookie.lines/video/7709188151176219922",
     "https://www.instagram.com/reel/Df0rPDExstG/",
-    "https://www.tiktok.com/@rookie.lines/video/7708934004942048520",
-    "https://www.instagram.com/reel/Df0Bb86hm2e/"
+    "https://www.tiktok.com/@rookie.lines/video/7708934004942048520"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg_N14gxXz2/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797377545
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dg9LzlLRp4W/",
@@ -290,13 +297,6 @@ Dreamers.autoContenido("rookie-lines", {
       "titulo": "",
       "vistas": null,
       "fecha": 1772127638
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DVJoW6HkcKF/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1771957187
     }
   ]
 });

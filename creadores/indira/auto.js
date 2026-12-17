@@ -1,21 +1,21 @@
 Dreamers.autoContenido("indira", {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "elegidos": [
+    "https://www.instagram.com/reel/Dg_Rp3noKtT/",
     "https://www.youtube.com/watch?v=iStenUtaBL4",
     "https://www.instagram.com/reel/Dg8Fb0lSk56/",
     "https://www.youtube.com/watch?v=2anigThxHVw",
-    "https://www.instagram.com/p/Dg6HbGVCPMP/",
-    "https://www.instagram.com/reel/Dg3EiJsBxES/"
+    "https://www.instagram.com/p/Dg6HbGVCPMP/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dg3EiJsBxES/",
     "https://www.instagram.com/reel/Dg08iy-o_Vi/",
     "https://www.instagram.com/reel/Dg0x4_6SKef/",
     "https://www.instagram.com/reel/Dgv5UKCoE-_/",
     "https://www.youtube.com/watch?v=H4wL4DK9uAc",
     "https://www.instagram.com/reel/DgtCgXjxidP/",
     "https://www.instagram.com/reel/Dgn56dAx8CX/",
-    "https://www.youtube.com/watch?v=jNObz78gXq0",
-    "https://www.youtube.com/watch?v=0JRAi1scCuU"
+    "https://www.youtube.com/watch?v=jNObz78gXq0"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=iStenUtaBL4": 1127,
@@ -26,8 +26,7 @@ Dreamers.autoContenido("indira", {
     "https://www.youtube.com/watch?v=CM3zqJjjh7I": 4077,
     "https://www.youtube.com/watch?v=wT3watiM2Uo": 2010,
     "https://www.youtube.com/watch?v=EJcj2ohZepA": 1237,
-    "https://www.youtube.com/watch?v=Sym7Sy1VU00": 1189,
-    "https://www.youtube.com/watch?v=-ec4MP_wzb0": 1577
+    "https://www.youtube.com/watch?v=Sym7Sy1VU00": 1189
   },
   "titulos": {
     "https://www.youtube.com/watch?v=iStenUtaBL4": "yuki tabata saca temp 3 plis #blackclover #blackcloveredit #anime #otaku #animeedit #fyp",
@@ -38,10 +37,16 @@ Dreamers.autoContenido("indira", {
     "https://www.youtube.com/watch?v=CM3zqJjjh7I": "JAJAJA #blackclover #blackcloveredit #otaku #friki #anime #hinata #crunchyroll",
     "https://www.youtube.com/watch?v=wT3watiM2Uo": "parte 2 jaja #blackclover #blackcloveredit #anime #otaku #friki #crunchyroll",
     "https://www.youtube.com/watch?v=EJcj2ohZepA": "😀 #blackclover #blackcloveredit #astablackclover #anime #fyp #crunchyroll #otaku",
-    "https://www.youtube.com/watch?v=Sym7Sy1VU00": "¿Que piensas tu? #nicaragua #otaku #convenciones #friki #tsunami #anime #fyp #managua",
-    "https://www.youtube.com/watch?v=-ec4MP_wzb0": "¿Para vos cual es la mejor pareja?#nicaragua #anime #convenciones #otaku #friki #managua #"
+    "https://www.youtube.com/watch?v=Sym7Sy1VU00": "¿Que piensas tu? #nicaragua #otaku #convenciones #friki #tsunami #anime #fyp #managua"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg_Rp3noKtT/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797379543
+    },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=iStenUtaBL4",
@@ -314,13 +319,6 @@ Dreamers.autoContenido("indira", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794943739
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=-ec4MP_wzb0",
-      "titulo": "¿Para vos cual es la mejor pareja?#nicaragua #anime #convenciones #otaku #friki #managua #",
-      "vistas": 1577,
-      "fecha": 1794878764
     }
   ]
 });

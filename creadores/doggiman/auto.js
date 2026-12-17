@@ -1,5 +1,5 @@
 Dreamers.autoContenido("doggiman", {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "elegidos": [
     "https://www.instagram.com/p/Dg8grAtgX5b/",
     "https://www.instagram.com/p/Dg6iTDdgytQ/",

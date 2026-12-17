@@ -14,7 +14,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/sr.mitu/",
-      "seguidores": "212"
+      "seguidores": "213"
     },
     {
       "plataforma": "Tiktok",

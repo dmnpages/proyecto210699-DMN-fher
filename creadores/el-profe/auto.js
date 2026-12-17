@@ -1,5 +1,5 @@
 Dreamers.autoContenido("el-profe", {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "elegidos": [
     "https://www.tiktok.com/@figuraelprofe/video/7713394348137647378",
     "https://www.tiktok.com/@figuraelprofe/video/7711922661756112136",

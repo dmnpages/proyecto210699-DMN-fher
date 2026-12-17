@@ -1,5 +1,5 @@
 Dreamers.autoContenido("ladelapar", {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "elegidos": [
     "https://www.instagram.com/reel/Dg61keaRg7v/",
     "https://www.instagram.com/reel/Dg4DZ8it9sF/",
@@ -160,6 +160,13 @@ Dreamers.autoContenido("ladelapar", {
     },
     {
       "red": "facebook",
+      "url": "https://www.facebook.com/reel/1501559928663550/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
       "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
       "titulo": "",
       "vistas": null,
@@ -210,13 +217,6 @@ Dreamers.autoContenido("ladelapar", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/mary.talavera.58958/posts/pfbid035gHoUJJuhdw2K9pzRxkhpPp4WhTkynQhRFqqrNiGjoJevbQxymzHAKZZ7MwBRDiUl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/reel/1501559928663550/",
       "titulo": "",
       "vistas": null,
       "fecha": null

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("dragonxlr", {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "elegidos": [
     "https://www.twitch.tv/dragonxlrgames",
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8",
@@ -9,22 +9,19 @@ Dreamers.autoContenido("dragonxlr", {
   ],
   "reserva": [
     "https://www.instagram.com/p/DgajHAEtf_L/",
-    "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
     "https://www.instagram.com/reel/DgXLQc0tGEp/",
     "https://www.instagram.com/reel/DgPWpo2Nfj2/",
     "https://www.instagram.com/p/DgOhxojGMd0/",
     "https://www.instagram.com/reel/DgLeX2ktGU3/",
-    "https://www.youtube.com/watch?v=z9jiOFx5qfA",
-    "https://www.tiktok.com/@dragonxlr/video/7712207112109182216"
+    "https://www.tiktok.com/@dragonxlr/video/7712207112109182216",
+    "https://www.instagram.com/reel/DgI78w1N8iv/",
+    "https://www.instagram.com/reel/DgIG0NaR-vc/"
   ],
   "fijados": [
     "https://www.twitch.tv/dragonxlrgames"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8": 114,
-    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 37,
-    "https://www.youtube.com/watch?v=z9jiOFx5qfA": 1167,
-    "https://www.youtube.com/watch?v=sAM4NgS3JZo": 918,
     "https://www.youtube.com/watch?v=qOveUdASfQA": 6,
     "https://www.youtube.com/watch?v=RCIVrKhw_ms": 44,
     "https://www.youtube.com/watch?v=rfpmqJKSero": 36,
@@ -32,9 +29,6 @@ Dreamers.autoContenido("dragonxlr", {
   },
   "titulos": {
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8": "Five night at Freddy's parte 1 #fivenightsatfreddys  #suscribete #like",
-    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": "¡Mike Leal nos cuenta qué piensa de Nicaragua y cuál ha sido su personaje más difícil! #Mi",
-    "https://www.youtube.com/watch?v=z9jiOFx5qfA": "Juego favorito y personaje favorito bega fest 2026 #geek #gaming #nicaragua",
-    "https://www.youtube.com/watch?v=sAM4NgS3JZo": "Nacatamaland Nostalgia #minecraft #nicandzoe #nostalgia #Dragonxlr #sérieminecraft",
     "https://www.youtube.com/watch?v=qOveUdASfQA": "relax",
     "https://www.youtube.com/watch?v=RCIVrKhw_ms": "Probando outlast parte 9 #outlast #suscribete #like",
     "https://www.youtube.com/watch?v=rfpmqJKSero": "Jugando fort #fortnite  #suscribete like",
@@ -84,13 +78,6 @@ Dreamers.autoContenido("dragonxlr", {
       "fecha": 1796147181
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
-      "titulo": "¡Mike Leal nos cuenta qué piensa de Nicaragua y cuál ha sido su personaje más difícil! #Mi",
-      "vistas": 37,
-      "fecha": 1796035172
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgXLQc0tGEp/",
       "titulo": "",
@@ -117,13 +104,6 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795641381
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=z9jiOFx5qfA",
-      "titulo": "Juego favorito y personaje favorito bega fest 2026 #geek #gaming #nicaragua",
-      "vistas": 1167,
-      "fecha": 1795641001
     },
     {
       "red": "tiktok",
@@ -194,13 +174,6 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795400992
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=sAM4NgS3JZo",
-      "titulo": "Nacatamaland Nostalgia #minecraft #nicandzoe #nostalgia #Dragonxlr #sérieminecraft",
-      "vistas": 918,
-      "fecha": 1795268082
     },
     {
       "red": "tiktok",
@@ -320,6 +293,27 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "",
       "vistas": null,
       "fecha": 1790627765
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=VspX7CbdMs8",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Do3u6fz3W54",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=5U6LGUYA4PQ",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

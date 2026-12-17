@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Vitta Bass",
   "ciudad": "",
-  "seguidores": "142.1K",
+  "seguidores": "142K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -18,7 +18,7 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@vittamusic/",
       "clave": true,
-      "seguidores": "140.9K"
+      "seguidores": "140.8K"
     },
     {
       "plataforma": "Youtube",
@@ -38,7 +38,7 @@ Dreamers.talento({
     "Entretenimiento"
   ],
   "dato": {
-    "valor": "14.2M",
+    "valor": "14.3M",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

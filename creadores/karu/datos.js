@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Karu",
   "ciudad": "Managua",
   "correo": "carlitossevilla965@gmail.com",
-  "seguidores": "3.3K",
+  "seguidores": "3.2K",
   "descripcion": "Creador de contenido enfocado en crecer y elevar tanto la calidad como la variedad de sus publicaciones. Con la meta de aprender de otros talentos, colaborar en proyectos y conectar con la comunidad nicaragüense que comparte esta pasión, destaca por su constancia, creatividad y buena actitud, siempre dispuesto a apoyar e impulsar el trabajo del equipo y de sus compañeros.",
   "foto": "foto-admin.webp",
   "posicionFoto": "49.06248092651367% 47.5%",
@@ -21,7 +21,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@rvkaru",
-      "seguidores": "649"
+      "seguidores": "641"
     },
     {
       "plataforma": "Tiktok",

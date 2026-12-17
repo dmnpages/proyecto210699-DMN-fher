@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Rookie Lines",
   "ciudad": "Masaya",
   "correo": "cmaj14i@gmail.com",
-  "seguidores": "1.6K",
+  "seguidores": "1.7K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -16,12 +16,12 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@rookie.lines?_r=1&_t=ZS-9BVtSZ9S9sA",
       "clave": true,
-      "seguidores": "1.5K"
+      "seguidores": "1.6K"
     },
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/rookie.lines14?jplx=MXk5YXV5ZnFvdmY4",
-      "seguidores": "125"
+      "seguidores": "129"
     }
   ],
   "formatos": [
@@ -31,7 +31,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "21K",
+    "valor": "21.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("kimera", {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "elegidos": [
     "https://www.instagram.com/reel/DgrMNDPMKyN/",
     "https://www.instagram.com/p/DgqON8NiVxt/",
@@ -9,28 +9,14 @@ Dreamers.autoContenido("kimera", {
   ],
   "reserva": [
     "https://www.instagram.com/reel/DgQdq2YvDnZ/",
-    "https://www.youtube.com/watch?v=ivLugKZK8Dk",
     "https://www.instagram.com/reel/DgLpJFFvZ_j/",
     "https://www.tiktok.com/@kimerasm/video/7711879654684069127",
     "https://www.tiktok.com/@kimerasm/video/7711513714188504338",
     "https://www.tiktok.com/@kimerasm/video/7711477824737103111",
-    "https://www.youtube.com/watch?v=-JGiNhICdXI",
-    "https://www.tiktok.com/@kimerasm/video/7711234739323112711"
+    "https://www.tiktok.com/@kimerasm/video/7711234739323112711",
+    "https://www.tiktok.com/@kimerasm/video/7711159207248153864",
+    "https://www.tiktok.com/@kimerasm/video/7711099770529484050"
   ],
-  "vistas": {
-    "https://www.youtube.com/watch?v=ivLugKZK8Dk": 15,
-    "https://www.youtube.com/watch?v=-JGiNhICdXI": 45,
-    "https://www.youtube.com/watch?v=lBpkpvIf0kE": 1485,
-    "https://www.youtube.com/watch?v=LPF0wzaw4_A": 1516,
-    "https://www.youtube.com/watch?v=lr5B8XBi8Os": 2326
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=ivLugKZK8Dk": "NO COMPRES ESTÁ TARJETA GRÁFICA #pcgaming #pcgamer #gaming #nvidia #tarjetagráfica",
-    "https://www.youtube.com/watch?v=-JGiNhICdXI": "NO COMPRES la PS4 #playstation #playstation4 #ps4 #gaming",
-    "https://www.youtube.com/watch?v=lBpkpvIf0kE": "Steam deck ¿vale la pena? #steamdeck #steam #pcgaming #gaming",
-    "https://www.youtube.com/watch?v=LPF0wzaw4_A": "¿Cuál es el mejor juego? #gta #zelda #gaming #nintendo #playstation",
-    "https://www.youtube.com/watch?v=lr5B8XBi8Os": "El GRAN PROBLEMA de switch 2 #nintendo #nintendoswitch2 #switch2 #gaming"
-  },
   "candidatas": [
     {
       "red": "instagram",
@@ -75,13 +61,6 @@ Dreamers.autoContenido("kimera", {
       "fecha": 1795808785
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=ivLugKZK8Dk",
-      "titulo": "NO COMPRES ESTÁ TARJETA GRÁFICA #pcgaming #pcgamer #gaming #nvidia #tarjetagráfica",
-      "vistas": 15,
-      "fecha": 1795806823
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgLpJFFvZ_j/",
       "titulo": "",
@@ -108,13 +87,6 @@ Dreamers.autoContenido("kimera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795468345
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=-JGiNhICdXI",
-      "titulo": "NO COMPRES la PS4 #playstation #playstation4 #ps4 #gaming",
-      "vistas": 45,
-      "fecha": 1795463303
     },
     {
       "red": "tiktok",
@@ -285,13 +257,6 @@ Dreamers.autoContenido("kimera", {
       "fecha": 1793483211
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=lBpkpvIf0kE",
-      "titulo": "Steam deck ¿vale la pena? #steamdeck #steam #pcgaming #gaming",
-      "vistas": 1485,
-      "fecha": 1793464155
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DfDW3CyvM_L/",
       "titulo": "",
@@ -299,18 +264,39 @@ Dreamers.autoContenido("kimera", {
       "fecha": 1793221523
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=LPF0wzaw4_A",
-      "titulo": "¿Cuál es el mejor juego? #gta #zelda #gaming #nintendo #playstation",
-      "vistas": 1516,
-      "fecha": 1793212952
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@kimerasm/video/7015329833446654982",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1633383760
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=lr5B8XBi8Os",
-      "titulo": "El GRAN PROBLEMA de switch 2 #nintendo #nintendoswitch2 #switch2 #gaming",
-      "vistas": 2326,
-      "fecha": 1792961217
+      "url": "https://www.youtube.com/watch?v=LWVkb3JB0mA",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ezr4eRSE8ok",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=P7J7iTOgQkw",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=qT6hGTsE0RE",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

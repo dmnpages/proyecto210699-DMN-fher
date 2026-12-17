@@ -1,30 +1,22 @@
 Dreamers.autoContenido("andrew-brand", {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "elegidos": [
     "https://www.instagram.com/reel/Dg35gLFRGRk/",
-    "https://www.youtube.com/watch?v=i82NxV-Wts4",
     "https://www.instagram.com/reel/DgOZCZ3uPAg/",
     "https://www.instagram.com/reel/DgKsFlgxggq/",
-    "https://www.tiktok.com/@marka_nerd2.0/video/7711803045339729170"
+    "https://www.tiktok.com/@marka_nerd2.0/video/7711803045339729170",
+    "https://www.instagram.com/reel/DgIfQF7xeea/"
   ],
   "reserva": [
-    "https://www.instagram.com/reel/DgIfQF7xeea/",
     "https://www.tiktok.com/@marka_nerd2.0/video/7711430348038606088",
     "https://www.instagram.com/reel/DgD3qOlx_E-/",
     "https://www.tiktok.com/@marka_nerd2.0/video/7711001081010064647",
     "https://www.tiktok.com/@marka_nerd2.0/video/7709988512296160520",
     "https://www.tiktok.com/@marka_nerd2.0/video/7709627379458510098",
     "https://www.instagram.com/reel/Df5K1WHSa22/",
-    "https://www.tiktok.com/@marka_nerd2.0/video/7709576185411357959"
+    "https://www.tiktok.com/@marka_nerd2.0/video/7709576185411357959",
+    "https://www.tiktok.com/@marka_nerd2.0/video/7709221719570976018"
   ],
-  "vistas": {
-    "https://www.youtube.com/watch?v=i82NxV-Wts4": 1723,
-    "https://www.youtube.com/watch?v=C03wnfnLqyk": 4
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=i82NxV-Wts4": "#fypシ #anime #maomao",
-    "https://www.youtube.com/watch?v=C03wnfnLqyk": "#monsterhigh #mattel"
-  },
   "candidatas": [
     {
       "red": "instagram",
@@ -32,13 +24,6 @@ Dreamers.autoContenido("andrew-brand", {
       "titulo": "",
       "vistas": null,
       "fecha": 1797132000
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=i82NxV-Wts4",
-      "titulo": "#fypシ #anime #maomao",
-      "vistas": 1723,
-      "fecha": 1795779818
     },
     {
       "red": "instagram",
@@ -265,13 +250,6 @@ Dreamers.autoContenido("andrew-brand", {
       "fecha": 1790307795
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=C03wnfnLqyk",
-      "titulo": "#monsterhigh #mattel",
-      "vistas": 4,
-      "fecha": 1789871519
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DdU_bW6O3uR/",
       "titulo": "",
@@ -305,6 +283,20 @@ Dreamers.autoContenido("andrew-brand", {
       "titulo": "",
       "vistas": null,
       "fecha": 1787778683
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DO2N_DmDjh1/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1758420924
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DDp_HtjPKtd/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1734388158
     }
   ]
 });

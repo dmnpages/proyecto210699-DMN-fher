@@ -1,5 +1,5 @@
 Dreamers.autoContenido("jefrollex", {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "elegidos": [
     "https://www.youtube.com/watch?v=M6_ZITOLUCk",
     "https://www.instagram.com/reel/Dg9Cbrfx8ca/",

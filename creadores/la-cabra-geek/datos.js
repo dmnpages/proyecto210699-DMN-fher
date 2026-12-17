@@ -27,7 +27,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@la_cabra_geek?_r=1&_t=ZS-9BiAmFC32sa",
-      "seguidores": "750"
+      "seguidores": "794"
     }
   ],
   "formatos": [],
@@ -35,7 +35,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "10K",
+    "valor": "11.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

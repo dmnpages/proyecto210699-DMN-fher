@@ -1,5 +1,5 @@
 Dreamers.autoContenido("mia-cano", {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "elegidos": [
     "https://www.instagram.com/reel/Dg33oRyBg0M/",
     "https://www.instagram.com/reel/DgjQh7sRtRr/",
@@ -286,14 +286,14 @@ Dreamers.autoContenido("mia-cano", {
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
+      "url": "https://www.facebook.com/reel/1646051429958391/",
       "titulo": "",
       "vistas": null,
       "fecha": null
     },
     {
       "red": "facebook",
-      "url": "https://www.facebook.com/freed.lopez.2028/posts/pfbid02GKL1nbTiRS1Rmk8WCkD87kM7weugnSp4wXG9W3R2oWs5c8SCLnhWyn2PAns6s3K5l",
+      "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
       "titulo": "",
       "vistas": null,
       "fecha": null
