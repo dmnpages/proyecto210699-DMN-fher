@@ -173,9 +173,13 @@
   // Quien está de cumpleaños va en primer lugar (lista de creadores, menú, inicio). El resto conserva su orden.
   D.cumpleanerosPrimero = function () {
     var a = [], b = [];
-    D.talentos.forEach(function (t) { (D.esCumple(t) ? a : b).push(t); });
+    // Creadores ocultos (campo "oculto": true en su datos.js, se activa con el botón 👁 del administrador):
+    // salen de la lista, el menú, el inicio y «Únete». Su perfil sigue existiendo por si alguien tiene el enlace directo.
+    D.todosTalentos = D.todosTalentos || D.talentos.slice();
+    D.todosTalentos.forEach(function (t) { if (D.estaOculto(t)) return; (D.esCumple(t) ? a : b).push(t); });
     D.talentos = a.concat(b);
   };
+  D.estaOculto = function (t) { return !!t && (t.oculto === true || t.oculto === 'true'); };
 
   D.sinFoto = D.raiz + 'assets/img/sin-foto.svg';
   D.rutaFoto = function (t) {
@@ -467,6 +471,7 @@
   D.version = function () { return /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? Date.now() : Math.floor(Date.now() / 600000); };
   D.cargarTalentos = function () {
     D.talentos = [];
+    D.todosTalentos = null;
     // Rápido: un solo archivo con todos los creadores (lo genera el editor al guardar). Si falta o está incompleto, se cargan uno por uno.
     return new Promise(function (listo) {
       var s = document.createElement('script');

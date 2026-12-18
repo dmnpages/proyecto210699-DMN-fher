@@ -61,5 +61,6 @@ Dreamers.talento({
     "https://www.tiktok.com/@ashlys21/video/7702635707717733653?_r=1&_t=ZS-9BjqaPghMZR",
     "https://www.tiktok.com/@ashlys21/video/7695253600884362502?_r=1&_t=ZS-9BjqayCyqvs",
     "https://www.tiktok.com/@ashlys21/video/7692888990864723206?_r=1&_t=ZS-9BjqdQc91IT"
-  ]
+  ],
+  "oculto": true
 });

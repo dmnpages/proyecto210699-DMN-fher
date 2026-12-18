@@ -179,12 +179,18 @@
     function pintar(auto) {
       var carpeta = D.talentoActual();
       var i = -1;
-      D.talentos.forEach(function (t, k) { if (t.carpeta === carpeta) i = k; });
+      var lista = D.talentos;
+      lista.forEach(function (t, k) { if (t.carpeta === carpeta) i = k; });
+      if (i < 0) {
+        // Creador oculto de la lista: su perfil sigue abierto por enlace directo. Los botones anterior/siguiente saltan solo entre los visibles.
+        var oculto = (D.todosTalentos || []).filter(function (x) { return x.carpeta === carpeta && D.estaOculto(x); })[0];
+        if (oculto) { lista = D.talentos.concat([oculto]); i = lista.length - 1; }
+      }
       if (i < 0) {
         el.innerHTML = '<section class="tp"><div class="in"><h1>' + D.esc(c.noEncontrado) + '</h1><p><a class="btn" href="' + D.irA('creadores/') + '">' + D.esc(c.volver) + '</a></p></div></section>';
         return;
       }
-      var n = D.talentos.length, t = D.talentos[i], ant = D.talentos[(i - 1 + n) % n], sig = D.talentos[(i + 1) % n];
+      var n = lista.length, t = lista[i], ant = lista[(i - 1 + n) % n], sig = lista[(i + 1) % n];
       document.title = t.nombre + c.sufijoTitulo;
       var redes = (t.redes || []).map(function (r) {
         var href = D.enlaceRed(r), n = D.numSeguidores(r.seguidores);
@@ -384,7 +390,7 @@
     var carpetaActual = D.talentoActual();
     Promise.all([D.cargarAuto(carpetaActual), (D.crecimiento && D.crecimiento.series) ? null : D.cargarScript('creadores/crecimiento.js')]).then(function (r) {
       var auto = r[0];
-      var t = D.talentos.filter(function (x) { return x.carpeta === carpetaActual; })[0];
+      var t = (D.todosTalentos || D.talentos).filter(function (x) { return x.carpeta === carpetaActual; })[0];
       // Antes de pintar se averigua qué enlaces de YouTube son verticales, para que el carrusel elija un solo formato.
       return (t ? resolverFormatos(t, auto).catch(function () {}) : Promise.resolve()).then(function () { alistar(auto, t); });
     });

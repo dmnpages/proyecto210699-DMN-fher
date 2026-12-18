@@ -3249,7 +3249,8 @@ Dreamers.talento({
     "https://www.tiktok.com/@ashlys21/video/7702635707717733653?_r=1&_t=ZS-9BjqaPghMZR",
     "https://www.tiktok.com/@ashlys21/video/7695253600884362502?_r=1&_t=ZS-9BjqayCyqvs",
     "https://www.tiktok.com/@ashlys21/video/7692888990864723206?_r=1&_t=ZS-9BjqdQc91IT"
-  ]
+  ],
+  "oculto": true
 });
 Dreamers._actual="fherrera14";
 Dreamers.talento({
@@ -3264,8 +3265,8 @@ Dreamers.talento({
     "posicion": "57.0% 48.7%",
     "zoom": 1.32
   },
-  "posicionFoto": "50.66667556762695% 48.66667175292969%",
-  "fotoZoom": 1.3200000000000003,
+  "posicionFoto": "50% 54.375%",
+  "fotoZoom": 1.28,
   "genero": "H",
   "nacimiento": "06-21",
   "categorias": [
