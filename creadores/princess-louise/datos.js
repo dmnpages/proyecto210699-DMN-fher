@@ -12,7 +12,7 @@ Dreamers.talento({
   "nacimiento": "06-11",
   "categorias": [
     "Streamer",
-    "Geek"
+    "Músico"
   ],
   "redes": [
     {
