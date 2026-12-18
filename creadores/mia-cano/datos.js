@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Mia Cano",
   "ciudad": "Chinandega",
   "correo": "mariaguadalupemontenegrocano@gmail.com",
-  "seguidores": "4.4K",
+  "seguidores": "4.5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -25,7 +25,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/miacano202005",
-      "seguidores": "545"
+      "seguidores": "554"
     },
     {
       "plataforma": "Facebook",

@@ -15,7 +15,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/sniva2509/",
-      "seguidores": "322"
+      "seguidores": "330"
     },
     {
       "plataforma": "Tiktok",

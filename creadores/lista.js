@@ -1,15 +1,15 @@
 Dreamers.listaTalentos = [
   "mia-cano",
   "yan",
-  "princess-louise",
-  "kimera",
   "indira",
-  "sirmitu",
+  "kimera",
   "lachelugaming",
-  "thepeggo",
+  "sirmitu",
   "neylis",
-  "bryam-contreras",
+  "thepeggo",
   "mery-rivas",
+  "bryam-contreras",
+  "princess-louise",
   "jaden-garcia",
   "flamera",
   "netsu",
@@ -63,6 +63,7 @@ Dreamers.listaTalentos = [
   "elmonshe",
   "jade-roas",
   "tio-jesfry",
-  "ladelapar",
-  "fherrera14"
+  "ashlys21",
+  "fherrera14",
+  "ladelapar"
 ];

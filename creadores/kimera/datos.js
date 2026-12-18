@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "KimeraSM",
   "ciudad": "Managua",
   "correo": "kimerasm.business@gmail.com",
-  "seguidores": "8.2K",
+  "seguidores": "8.3K",
   "descripcion": "Creador de contenido enfocado en el mundo del gaming y la tecnología.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -16,7 +16,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/kimera_sm/",
-      "seguidores": "358"
+      "seguidores": "363"
     },
     {
       "plataforma": "Tiktok",
@@ -48,7 +48,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "164.7K",
+    "valor": "164.9K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []
