@@ -87,6 +87,7 @@ Dreamers.i18n.en = {
  "Creador de contenido y streamer apasionado por los videojuegos, el anime y la tecnología. Se enfoca en crear transmisiones dinámicas y atractivas para conectar de verdad con su comunidad, buscando siempre llegar a nuevas audiencias a través de colaboraciones creativas y auténticas.": "Content creator and streamer passionate about video games, anime and technology. It focuses on creating dynamic and engaging broadcasts to truly connect with its community, always seeking to reach new audiences through creative and authentic collaborations.",
  "Creador de la Semana": "Creator of the Week",
  "Creador promesa": "promise creator",
+ "Creadora de contenido apasionada por los videojuegos, el entretenimiento y la diversión. Comparte partidas, risas, retos y momentos especiales con una comunidad donde todos son bienvenidos.": "Content creator passionate about video games, entertainment and fun. Share games, laughter, challenges and special moments with a community where everyone is welcome.",
  "Creadora de contenido digital desde los 18 años, con una sólida trayectoria en la industria y una clara visión de liderazgo. Comprometida con la excelencia y la innovación, aspiro a consolidarme como una de las referentes más influyentes a nivel global.": "Digital content creator since the age of 18, with a solid track record in the industry and a clear vision of leadership. Committed to excellence and innovation, I aspire to become one of the most influential figures worldwide.",
  "Creadora de contenido e ilustradora digital, le encanta conectar con las personas, crear y divertirse en colaboraciones.": "Content creator and digital illustrator, she loves connecting with people, creating and having fun in collaborations.",
  "Creadora de contenido enfocada en el mundo del anime, cosplay y gaming.": "Content creator focused on anime, cosplay, and gaming.",
@@ -257,6 +258,7 @@ Dreamers.i18n.en = {
  "Música": "Music",
  "Músico": "Musician",
  "Nathaly Jhosohary - Ladelapar": "Nathaly Jhosohary - Ladelapar",
+ "Niquinohomo, Masaya": "Niquinohomo, Masaya",
  "No encontramos a este creador de contenido": "We couldn't find this content creator",
  "No encontramos ese nombre.": "We can't find that name.",
  "No hay creadores de contenido con esos filtros.": "No content creators match those filters.",
@@ -431,5 +433,6 @@ Dreamers.i18n.en = {
  "¿Tienes patrocinadores?": "Do you have sponsors?",
  "¿Ya formas parte de DMN?": "Are you already part of DMN?",
  "Únete al equipo DMN": "Join the DMN team",
- "＋ Agregar otra marca": "＋ Add another brand"
+ "＋ Agregar otra marca": "＋ Add another brand",
+ "🎮 Hola! Soy Louise y estoy empezando a crecer.\nMe encanta jugar, divertirme y compartir buenos momentos con ustedes. Aquí encontrarás partidas, risas, retos y una comunidad donde todos son bienvenidos. 💗\n¡Gracias por formar parte de esta aventura! ✨": "hello! I'm Louise and I'm starting to grow up.\nI love playing, having fun and sharing good times with you. Here you will find games, laughter, challenges and a community where everyone is welcome. 💗\nThank you for being part of this adventure! ✨"
 };

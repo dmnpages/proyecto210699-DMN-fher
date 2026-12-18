@@ -87,6 +87,7 @@ Dreamers.i18n.ko = {
  "Creador de contenido y streamer apasionado por los videojuegos, el anime y la tecnología. Se enfoca en crear transmisiones dinámicas y atractivas para conectar de verdad con su comunidad, buscando siempre llegar a nuevas audiencias a través de colaboraciones creativas y auténticas.": "비디오 게임, 애니메이션, 기술에 열정을 갖고 있는 콘텐츠 제작자이자 스트리머입니다. 커뮤니티와 진정으로 소통하기 위해 역동적이고 매력적인 방송을 만드는 데 중점을 두고 있으며, 항상 창의적이고 진정한 협업을 통해 새로운 시청자에게 다가가려고 노력하고 있습니다.",
  "Creador de la Semana": "이번주의 크리에이터",
  "Creador promesa": "약속 창조자",
+ "Creadora de contenido apasionada por los videojuegos, el entretenimiento y la diversión. Comparte partidas, risas, retos y momentos especiales con una comunidad donde todos son bienvenidos.": "비디오 게임, 엔터테인먼트, 재미에 열정적인 콘텐츠 제작자입니다. 모두가 환영받는 커뮤니티에서 게임, 웃음, 도전과 특별한 순간을 공유하세요.",
  "Creadora de contenido digital desde los 18 años, con una sólida trayectoria en la industria y una clara visión de liderazgo. Comprometida con la excelencia y la innovación, aspiro a consolidarme como una de las referentes más influyentes a nivel global.": "18세부터 디지털 콘텐츠를 제작해 왔으며, 업계에서 탄탄한 경력과 뚜렷한 리더십 비전을 갖추고 있습니다. 탁월함과 혁신을 추구하며 전 세계에서 가장 영향력 있는 크리에이터 중 한 명이 되는 것이 목표입니다.",
  "Creadora de contenido e ilustradora digital, le encanta conectar con las personas, crear y divertirse en colaboraciones.": "콘텐츠 크리에이터이자 디지털 일러스트레이터인 그녀는 사람들과 소통하고, 창작하고, 협업하며 즐거운 시간을 보내는 것을 좋아합니다.",
  "Creadora de contenido enfocada en el mundo del anime, cosplay y gaming.": "애니메이션, 코스프레, 게임 분야에 집중하는 콘텐츠 크리에이터.",
@@ -257,6 +258,7 @@ Dreamers.i18n.ko = {
  "Música": "음악",
  "Músico": "뮤지션",
  "Nathaly Jhosohary - Ladelapar": "나탈리 조소하리 - 라델라파르",
+ "Niquinohomo, Masaya": "니퀴노호모, 마사야",
  "No encontramos a este creador de contenido": "이 콘텐츠 크리에이터를 찾을 수 없습니다",
  "No encontramos ese nombre.": "그 이름을 찾을 수 없습니다.",
  "No hay creadores de contenido con esos filtros.": "해당 필터 조건에 맞는 크리에이터가 없습니다.",
@@ -431,5 +433,6 @@ Dreamers.i18n.ko = {
  "¿Tienes patrocinadores?": "스폰서가 있나요?",
  "¿Ya formas parte de DMN?": "이미 DMN에 참여하고 계시나요?",
  "Únete al equipo DMN": "DMN 팀 합류하기",
- "＋ Agregar otra marca": "＋ 다른 브랜드 추가"
+ "＋ Agregar otra marca": "＋ 다른 브랜드 추가",
+ "🎮 Hola! Soy Louise y estoy empezando a crecer.\nMe encanta jugar, divertirme y compartir buenos momentos con ustedes. Aquí encontrarás partidas, risas, retos y una comunidad donde todos son bienvenidos. 💗\n¡Gracias por formar parte de esta aventura! ✨": "안녕하세요! 저는 Louise이고 이제 자라기 시작했습니다.\n나는 노는 것을 좋아하고, 재미있게 놀고, 좋은 시간을 당신과 공유하는 것을 좋아합니다. 여기에서는 게임, 웃음, 도전과 모두가 환영받는 커뮤니티를 찾을 수 있습니다. 💗\n이 모험에 참여해 주셔서 감사합니다! ✨"
 };

@@ -87,6 +87,7 @@ Dreamers.i18n.zh = {
  "Creador de contenido y streamer apasionado por los videojuegos, el anime y la tecnología. Se enfoca en crear transmisiones dinámicas y atractivas para conectar de verdad con su comunidad, buscando siempre llegar a nuevas audiencias a través de colaboraciones creativas y auténticas.": "对视频游戏、动漫和技术充满热情的内容创作者和主播。它专注于创建充满活力和引人入胜的广播，以真正与其社区建立联系，始终寻求通过创造性和真实的合作来吸引新观众。",
  "Creador de la Semana": "本周创作者",
  "Creador promesa": "承诺创造者",
+ "Creadora de contenido apasionada por los videojuegos, el entretenimiento y la diversión. Comparte partidas, risas, retos y momentos especiales con una comunidad donde todos son bienvenidos.": "热衷于视频游戏、娱乐和乐趣的内容创作者。在欢迎所有人的社区中分享游戏、欢笑、挑战和特殊时刻。",
  "Creadora de contenido digital desde los 18 años, con una sólida trayectoria en la industria y una clara visión de liderazgo. Comprometida con la excelencia y la innovación, aspiro a consolidarme como una de las referentes más influyentes a nivel global.": "我从18岁起就是一名数字内容创作者，在行业内积累了扎实的经验，并拥有清晰的领导愿景。我致力于追求卓越与创新，希望成为全球最具影响力的代表人物之一。",
  "Creadora de contenido digital desde los 18岁, con una sólida trayectoria en la industria y una clara visión de liderazgo. Comprometida con la excelencia y la innovación, aspiro a consolidarme como una de las referentes más influyentes a nivel global.": "从 18 岁起从事数字内容创作，在行业内拥有扎实的经验和清晰的领导力愿景。我追求卓越与创新，立志成为全球最具影响力的创作者之一。",
  "Creadora de contenido e ilustradora digital, le encanta conectar con las personas, crear y divertirse en colaboraciones.": "作为内容创作者和数字插画家，她喜欢与人交流、创造并在合作中享受乐趣。",
@@ -258,6 +259,7 @@ Dreamers.i18n.zh = {
  "Música": "音乐",
  "Músico": "音乐人",
  "Nathaly Jhosohary - Ladelapar": "纳塔莉·乔索哈里 - 拉德拉帕尔",
+ "Niquinohomo, Masaya": "马萨亚·尼奎诺莫",
  "No encontramos a este creador de contenido": "未找到该内容创作者",
  "No encontramos ese nombre.": "我们找不到这个名字。",
  "No hay creadores de contenido con esos filtros.": "没有符合这些筛选条件的内容创作者。",
@@ -432,5 +434,6 @@ Dreamers.i18n.zh = {
  "¿Tienes patrocinadores?": "你有赞助商吗？",
  "¿Ya formas parte de DMN?": "您已经是 DMN 的成员了吗？",
  "Únete al equipo DMN": "加入 DMN 团队",
- "＋ Agregar otra marca": "＋ 添加另一个品牌"
+ "＋ Agregar otra marca": "＋ 添加另一个品牌",
+ "🎮 Hola! Soy Louise y estoy empezando a crecer.\nMe encanta jugar, divertirme y compartir buenos momentos con ustedes. Aquí encontrarás partidas, risas, retos y una comunidad donde todos son bienvenidos. 💗\n¡Gracias por formar parte de esta aventura! ✨": "你好！我是路易丝，我开始长大了。\n我喜欢和你一起玩耍、享受乐趣并分享美好时光。在这里你会发现游戏、欢笑、挑战和一个欢迎所有人的社区。 💗\n感谢您参与这次冒险！ ✨"
 };

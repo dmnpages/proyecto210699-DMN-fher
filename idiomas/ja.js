@@ -87,6 +87,7 @@ Dreamers.i18n.ja = {
  "Creador de contenido y streamer apasionado por los videojuegos, el anime y la tecnología. Se enfoca en crear transmisiones dinámicas y atractivas para conectar de verdad con su comunidad, buscando siempre llegar a nuevas audiencias a través de colaboraciones creativas y auténticas.": "ビデオゲーム、アニメ、テクノロジーに情熱を注ぐコンテンツクリエイター兼ストリーマー。コミュニティと真につながるためにダイナミックで魅力的な放送を作成することに重点を置き、創造的で本物のコラボレーションを通じて新しい視聴者にリーチすることを常に追求しています。",
  "Creador de la Semana": "今週のクリエイター",
  "Creador promesa": "プロミスクリエイター",
+ "Creadora de contenido apasionada por los videojuegos, el entretenimiento y la diversión. Comparte partidas, risas, retos y momentos especiales con una comunidad donde todos son bienvenidos.": "ビデオゲーム、エンターテインメント、楽しみに情熱を注ぐコンテンツクリエイター。誰でも歓迎されるコミュニティで、ゲーム、笑い、挑戦、特別な瞬間を共有しましょう。",
  "Creadora de contenido digital desde los 18 años, con una sólida trayectoria en la industria y una clara visión de liderazgo. Comprometida con la excelencia y la innovación, aspiro a consolidarme como una de las referentes más influyentes a nivel global.": "18歳からデジタルコンテンツの制作に携わり、業界で確かな実績と明確なリーダーシップのビジョンを持っています。卓越性と革新に努め、世界で最も影響力のある存在の一人になることを目指しています。",
  "Creadora de contenido e ilustradora digital, le encanta conectar con las personas, crear y divertirse en colaboraciones.": "コンテンツクリエイター兼デジタルイラストレーターである彼女は、人々とつながり、創作し、コラボレーションを楽しむことが大好きです。",
  "Creadora de contenido enfocada en el mundo del anime, cosplay y gaming.": "アニメ、コスプレ、ゲームの世界に特化したコンテンツクリエイター。",
@@ -257,6 +258,7 @@ Dreamers.i18n.ja = {
  "Música": "音楽",
  "Músico": "ミュージシャン",
  "Nathaly Jhosohary - Ladelapar": "ナタリー・ジョソハリ - ラデラパー",
+ "Niquinohomo, Masaya": "ニキノホモ・マサヤ",
  "No encontramos a este creador de contenido": "このコンテンツクリエイターは見つかりませんでした",
  "No encontramos ese nombre.": "その名前は見つかりません。",
  "No hay creadores de contenido con esos filtros.": "該当する条件のクリエイターはいません。",
@@ -431,5 +433,6 @@ Dreamers.i18n.ja = {
  "¿Tienes patrocinadores?": "スポンサーはいますか？",
  "¿Ya formas parte de DMN?": "すでに DMN に参加していますか?",
  "Únete al equipo DMN": "DMNチームに参加する",
- "＋ Agregar otra marca": "＋ 他のブランドを追加する"
+ "＋ Agregar otra marca": "＋ 他のブランドを追加する",
+ "🎮 Hola! Soy Louise y estoy empezando a crecer.\nMe encanta jugar, divertirme y compartir buenos momentos con ustedes. Aquí encontrarás partidas, risas, retos y una comunidad donde todos son bienvenidos. 💗\n¡Gracias por formar parte de esta aventura! ✨": "こんにちは！私はルイーズ、大人になり始めています。\n私はあなたと遊んだり、楽しんだり、楽しい時間を共有したりすることが大好きです。ここには、ゲーム、笑い、挑戦、そして誰でも歓迎されるコミュニティがあります。 💗\nこの冒険に参加してくれてありがとう! ✨"
 };
