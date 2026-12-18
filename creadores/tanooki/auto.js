@@ -1,5 +1,5 @@
 Dreamers.autoContenido("tanooki", {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "elegidos": [
     "https://www.instagram.com/reel/Dgndkh1PYkc/",
     "https://www.instagram.com/reel/DgTkNedg7yU/",
@@ -19,18 +19,19 @@ Dreamers.autoContenido("tanooki", {
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=z9vqpZsKdNY": 1302,
-    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1202,
+    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1243,
     "https://www.youtube.com/watch?v=n5VQxdiDjX8": 522,
     "https://www.youtube.com/watch?v=RPNDBNK4Nl4": 863,
     "https://www.youtube.com/watch?v=JazISX-sYQ0": 1587,
     "https://www.youtube.com/watch?v=7FoJHOFtl0s": 926,
     "https://www.youtube.com/watch?v=h2pn9WSojgc": 1532,
     "https://www.youtube.com/watch?v=Oz1IYMxYEG8": 1043,
+    "https://www.youtube.com/watch?v=_iwAZvPtB6o": 70,
     "https://www.youtube.com/watch?v=tKbVFrxhLFg": 488,
     "https://www.youtube.com/watch?v=F45HCzL6TNs": 1382,
     "https://www.youtube.com/watch?v=rAbR_is8_YA": 1384,
     "https://www.youtube.com/watch?v=94LxZWVC43A": 1656,
-    "https://www.youtube.com/watch?v=TGC3M78z8uU": 41,
+    "https://www.youtube.com/watch?v=TGC3M78z8uU": 43,
     "https://www.youtube.com/watch?v=w-omg5JO6Uk": 781
   },
   "titulos": {
@@ -42,6 +43,7 @@ Dreamers.autoContenido("tanooki", {
     "https://www.youtube.com/watch?v=7FoJHOFtl0s": "Ustedes tienen una skin rara? #minecraft Jugando con seguidores #minecraftshorts #minecraf",
     "https://www.youtube.com/watch?v=h2pn9WSojgc": "Mi primera vez en un Server de Minecraft #minecraft #minecraftshorts #minecraftjava #gamer",
     "https://www.youtube.com/watch?v=Oz1IYMxYEG8": "Les gusta? Minecraft Prizma Visuals Minecraft Actions & stuff🌸#minecraft #minecraftshorts",
+    "https://www.youtube.com/watch?v=_iwAZvPtB6o": "Mi primer día en un Server Privado de Minecraft👀| 🏡 Union Latina EP. 1",
     "https://www.youtube.com/watch?v=tKbVFrxhLFg": "Quedaron 👁👄👁 Son Bienvenidos al server de Minecraft 🌸 Union Latina 🌸 #minecraft  #minecraf",
     "https://www.youtube.com/watch?v=F45HCzL6TNs": "Mods de terror de Minecraft #minecraft #minecraftmemes #minecraftshorts #gamergirl #minecr",
     "https://www.youtube.com/watch?v=rAbR_is8_YA": "Mods de miedo en Minecraft Bedrock #minecraft #minecraftshorts #minecraftbuilding #gamergi",
@@ -215,7 +217,7 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Oh0fRk6mfQk",
       "titulo": "Creen que Just Animations es mejor que Actions & Stuff? Cuentenme en los comentarios👀 #min",
-      "vistas": 1202,
+      "vistas": 1243,
       "fecha": 1791349887
     },
     {
@@ -262,6 +264,13 @@ Dreamers.autoContenido("tanooki", {
     },
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=_iwAZvPtB6o",
+      "titulo": "Mi primer día en un Server Privado de Minecraft👀| 🏡 Union Latina EP. 1",
+      "vistas": 70,
+      "fecha": 1783551977
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=tKbVFrxhLFg",
       "titulo": "Quedaron 👁👄👁 Son Bienvenidos al server de Minecraft 🌸 Union Latina 🌸 #minecraft  #minecraf",
       "vistas": 488,
@@ -292,7 +301,7 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=TGC3M78z8uU",
       "titulo": "Iguanas en minecraft! Mod Naturalist 2.0 #minecraft #minecraftmod #minecraftbedrockediton",
-      "vistas": 41,
+      "vistas": 43,
       "fecha": 1781930717
     },
     {
@@ -319,13 +328,6 @@ Dreamers.autoContenido("tanooki", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/reel/967662525824421/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=_iwAZvPtB6o",
       "titulo": "",
       "vistas": null,
       "fecha": null

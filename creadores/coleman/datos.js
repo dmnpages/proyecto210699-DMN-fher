@@ -29,7 +29,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/thecolemann777/",
-      "seguidores": "316"
+      "seguidores": "317"
     }
   ],
   "formatos": [

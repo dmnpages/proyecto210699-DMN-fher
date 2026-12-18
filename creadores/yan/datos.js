@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Yanfluu",
   "ciudad": "Chinandega",
-  "seguidores": "40.5K",
+  "seguidores": "40.9K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -14,18 +14,18 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/yanfluu/",
-      "seguidores": "1.4K"
+      "seguidores": "1.7K"
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@yanfluu/",
       "clave": true,
-      "seguidores": "39K"
+      "seguidores": "39.1K"
     },
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/yanfluu",
-      "seguidores": "101"
+      "seguidores": "102"
     }
   ],
   "formatos": [

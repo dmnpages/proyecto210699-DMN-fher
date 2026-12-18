@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Doggiman",
   "ciudad": "Managua",
-  "seguidores": "2.4K",
+  "seguidores": "2.5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50.25%",
@@ -15,7 +15,7 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@doggiman7",
       "clave": true,
-      "seguidores": "1.8K"
+      "seguidores": "1.9K"
     },
     {
       "plataforma": "Instagram",
@@ -30,7 +30,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "54.8K",
+    "valor": "55.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

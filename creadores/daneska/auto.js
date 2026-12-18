@@ -1,5 +1,5 @@
 Dreamers.autoContenido("daneska", {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "elegidos": [
     "https://www.instagram.com/p/DfBIOhPx1Dr/",
     "https://www.instagram.com/p/Dbl4mXvia9Z/",
@@ -8,14 +8,14 @@ Dreamers.autoContenido("daneska", {
     "https://www.tiktok.com/@daneska_solorzano/video/7515899235099806983"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DhB3CeBglWI/",
     "https://www.instagram.com/p/Dgu9f94A0R8/",
     "https://www.instagram.com/reel/Dgsi5ZLpYUS/",
     "https://www.instagram.com/p/DgqAp2OkXYv/",
     "https://www.instagram.com/reel/Dgidm_RJfJx/",
     "https://www.instagram.com/p/DgiFeyokcEV/",
     "https://www.tiktok.com/@daneska_solorzano/video/7711807747037138184",
-    "https://www.instagram.com/reel/DgIcq-fvyyh/",
-    "https://www.tiktok.com/@daneska_solorzano/video/7711441496557260039"
+    "https://www.instagram.com/reel/DgIcq-fvyyh/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfBIOhPx1Dr/",
@@ -59,6 +59,13 @@ Dreamers.autoContenido("daneska", {
       "titulo": "",
       "vistas": null,
       "fecha": 1749931656
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhB3CeBglWI/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797466253
     },
     {
       "red": "instagram",
@@ -297,13 +304,6 @@ Dreamers.autoContenido("daneska", {
       "titulo": "",
       "vistas": null,
       "fecha": 1790870480
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dd4oXkdJmx4/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790714120
     }
   ]
 });

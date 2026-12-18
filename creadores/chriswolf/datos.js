@@ -23,7 +23,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/chriswolf45_/",
-      "seguidores": "369"
+      "seguidores": "370"
     },
     {
       "plataforma": "Tiktok",

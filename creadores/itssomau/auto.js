@@ -1,23 +1,37 @@
 Dreamers.autoContenido("itssomau", {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "elegidos": [
+    "https://www.instagram.com/reel/DhEyVWCAmzC/",
+    "https://www.instagram.com/p/DhEgqlAGB1u/",
     "https://www.instagram.com/reel/Dgy4czdiWMA/",
     "https://www.instagram.com/reel/DgyxdxiA7mc/",
-    "https://www.instagram.com/reel/DgyalnOgaa2/",
-    "https://www.instagram.com/reel/DgqspfwIxPF/",
-    "https://www.instagram.com/reel/Dgd0GSEgypr/"
+    "https://www.instagram.com/reel/DgyalnOgaa2/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgqspfwIxPF/",
+    "https://www.instagram.com/reel/Dgd0GSEgypr/",
     "https://www.instagram.com/reel/DgaQl6CAYMV/",
     "https://www.instagram.com/reel/DgV6u62A0FB/",
     "https://www.instagram.com/reel/DgMVnDRS7qD/",
     "https://www.tiktok.com/@springtrap1584/video/7712169569137282312",
     "https://www.tiktok.com/@springtrap1584/video/7711599690118139154",
-    "https://www.instagram.com/reel/DgEfaxbALf6/",
-    "https://www.tiktok.com/@springtrap1584/video/7711173811680398599",
-    "https://www.tiktok.com/@springtrap1584/video/7710800925891628306"
+    "https://www.instagram.com/reel/DgEfaxbALf6/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhEyVWCAmzC/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797564449
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhEgqlAGB1u/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797555186
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dgy4czdiWMA/",
@@ -283,20 +297,6 @@ Dreamers.autoContenido("itssomau", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793678147
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfQTFdFg9mC/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793655752
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfI-8VEO9-v/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793410310
     }
   ]
 });

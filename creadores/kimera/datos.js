@@ -16,7 +16,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/kimera_sm/",
-      "seguidores": "355"
+      "seguidores": "358"
     },
     {
       "plataforma": "Tiktok",
@@ -48,7 +48,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "163.9K",
+    "valor": "164.7K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

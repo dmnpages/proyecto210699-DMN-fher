@@ -1,23 +1,30 @@
 Dreamers.autoContenido("doggiman", {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "elegidos": [
+    "https://www.instagram.com/reel/Dg-TDk0gBP6/",
     "https://www.instagram.com/p/Dg8grAtgX5b/",
     "https://www.instagram.com/p/Dg6iTDdgytQ/",
     "https://www.instagram.com/reel/Dg5vNHVSDAn/",
-    "https://www.instagram.com/reel/Dgy_f6nA5dS/",
-    "https://www.instagram.com/reel/DgoydVXx4sq/"
+    "https://www.instagram.com/reel/Dgy_f6nA5dS/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgoydVXx4sq/",
     "https://www.instagram.com/reel/Dgb4smmBNtY/",
     "https://www.instagram.com/reel/DgWiu71ADmJ/",
     "https://www.instagram.com/reel/DgDXQdHzUnR/",
     "https://www.tiktok.com/@doggiman7/video/7711051863415721224",
     "https://www.instagram.com/reel/Df-RHJTvtTa/",
     "https://www.instagram.com/reel/Df3_JTfPnOA/",
-    "https://www.tiktok.com/@doggiman7/video/7709411966053305601",
-    "https://www.tiktok.com/@doggiman7/video/7709020706779958548"
+    "https://www.tiktok.com/@doggiman7/video/7709411966053305601"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg-TDk0gBP6/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797346724
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/Dg8grAtgX5b/",
@@ -290,13 +297,6 @@ Dreamers.autoContenido("doggiman", {
       "titulo": "",
       "vistas": null,
       "fecha": 1789999518
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DdakNLLN-Pr/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1789705305
     }
   ]
 });

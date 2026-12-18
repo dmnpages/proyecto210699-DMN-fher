@@ -1,5 +1,5 @@
 Dreamers.autoContenido("princess-louise", {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "elegidos": [
     "https://www.instagram.com/reel/DgoD1TAJAo9/",
     "https://www.instagram.com/p/DfL4vPzFqF-/",

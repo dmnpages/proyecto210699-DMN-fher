@@ -1,29 +1,30 @@
 Dreamers.autoContenido("jefrollex", {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "elegidos": [
+    "https://www.youtube.com/watch?v=1QuMiHK5e54",
     "https://www.youtube.com/watch?v=M6_ZITOLUCk",
     "https://www.instagram.com/reel/Dg9Cbrfx8ca/",
     "https://www.youtube.com/watch?v=3lX2K4y1J90",
-    "https://www.instagram.com/reel/Dg8y55QRo1b/",
-    "https://www.youtube.com/watch?v=5EMjg93QKcg"
+    "https://www.instagram.com/reel/Dg8y55QRo1b/"
   ],
   "reserva": [
+    "https://www.youtube.com/watch?v=5EMjg93QKcg",
     "https://www.instagram.com/reel/Dg5HWORxDXM/",
     "https://www.instagram.com/reel/DgqnIqNt90f/",
     "https://www.instagram.com/reel/DgbsaykOzCQ/",
     "https://www.instagram.com/reel/DgWDEWoxbRZ/",
     "https://www.instagram.com/reel/DgOt8N2uo7f/",
     "https://www.instagram.com/reel/DgArxmICq8r/",
-    "https://www.instagram.com/p/Df_P7GMuCH3/",
-    "https://www.instagram.com/p/Df_PV_bDv91/"
+    "https://www.instagram.com/p/Df_P7GMuCH3/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=M6_ZITOLUCk": 865,
-    "https://www.youtube.com/watch?v=3lX2K4y1J90": 1328,
-    "https://www.youtube.com/watch?v=5EMjg93QKcg": 5300,
+    "https://www.youtube.com/watch?v=1QuMiHK5e54": 1296,
+    "https://www.youtube.com/watch?v=M6_ZITOLUCk": 1344,
+    "https://www.youtube.com/watch?v=3lX2K4y1J90": 1363,
+    "https://www.youtube.com/watch?v=5EMjg93QKcg": 5311,
     "https://www.youtube.com/watch?v=xJeCniQq4qg": 264,
-    "https://www.youtube.com/watch?v=leNYJHWCZkk": 567,
-    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1192,
+    "https://www.youtube.com/watch?v=leNYJHWCZkk": 569,
+    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1211,
     "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7307,
     "https://www.youtube.com/watch?v=7qOM-mm7mXU": 1727,
     "https://www.youtube.com/watch?v=326wxLtBKEw": 1310,
@@ -38,6 +39,7 @@ Dreamers.autoContenido("jefrollex", {
     "https://www.youtube.com/watch?v=tfg-lbk5bVM": 431
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=1QuMiHK5e54": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 4 #convención #yuukai20",
     "https://www.youtube.com/watch?v=M6_ZITOLUCk": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 3#convención #yuukai202",
     "https://www.youtube.com/watch?v=3lX2K4y1J90": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 2 #convención #yuukai20",
     "https://www.youtube.com/watch?v=5EMjg93QKcg": "Di un SUPER PODER y la SIGUIENTE PERSONA te lo ARRUINARÁ 😂#humor #viral #convención #yuuka",
@@ -60,9 +62,16 @@ Dreamers.autoContenido("jefrollex", {
   "candidatas": [
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=1QuMiHK5e54",
+      "titulo": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 4 #convención #yuukai20",
+      "vistas": 1296,
+      "fecha": 1797396397
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=M6_ZITOLUCk",
       "titulo": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 3#convención #yuukai202",
-      "vistas": 865,
+      "vistas": 1344,
       "fecha": 1797305489
     },
     {
@@ -76,7 +85,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=3lX2K4y1J90",
       "titulo": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 2 #convención #yuukai20",
-      "vistas": 1328,
+      "vistas": 1363,
       "fecha": 1797298349
     },
     {
@@ -90,7 +99,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=5EMjg93QKcg",
       "titulo": "Di un SUPER PODER y la SIGUIENTE PERSONA te lo ARRUINARÁ 😂#humor #viral #convención #yuuka",
-      "vistas": 5300,
+      "vistas": 5311,
       "fecha": 1797173801
     },
     {
@@ -174,7 +183,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=leNYJHWCZkk",
       "titulo": "🔥 ¡VIVÍ UNA EXPERIENCIA EXCLUSIVA CON GERARDO REYERO EN EL MEET & FOOD | CONVENCIÓN YUUKAI",
-      "vistas": 567,
+      "vistas": 569,
       "fecha": 1794796421
     },
     {
@@ -188,7 +197,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=X6vEDFYMgmc",
       "titulo": "¿Cómo ELIMINAR el RUIDO de FONDO de tu micrófono en OBS y TIKTOK LIVE STUDIO? #obs #tiktok",
-      "vistas": 1192,
+      "vistas": 1211,
       "fecha": 1794712640
     },
     {
@@ -327,13 +336,6 @@ Dreamers.autoContenido("jefrollex", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/taty.herrera.7/posts/pfbid035C7ai1b4BbJZn5rJrtXEMebiFZJuXVJGpYLPrPSz7kHYtYFUqyZtxzGytYpaGrVul",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=3Gy2Cs5V9CI",
       "titulo": "",
       "vistas": null,
       "fecha": null

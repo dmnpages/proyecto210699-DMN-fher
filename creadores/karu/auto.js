@@ -1,5 +1,5 @@
 Dreamers.autoContenido("karu", {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "elegidos": [
     "https://www.tiktok.com/@rvkaru/video/7706700370709449997",
     "https://www.tiktok.com/@rvkaru/video/7706280040689863950",
@@ -18,11 +18,13 @@ Dreamers.autoContenido("karu", {
     "https://www.tiktok.com/@rvkaru/video/7651419387102006541"
   ],
   "vistas": {
+    "https://www.youtube.com/watch?v=82HbrVDE56Y": 19,
+    "https://www.youtube.com/watch?v=Eofo_oQA27I": 25,
     "https://www.youtube.com/watch?v=cw2HIyJkWzY": 782,
     "https://www.youtube.com/watch?v=RTaNtGjzTik": 520,
-    "https://www.youtube.com/watch?v=hx0LAbrfdHA": 302,
+    "https://www.youtube.com/watch?v=hx0LAbrfdHA": 304,
     "https://www.youtube.com/watch?v=BCE13ObOFyM": 183,
-    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 327,
+    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 337,
     "https://www.youtube.com/watch?v=0auwJvemmZQ": 794,
     "https://www.youtube.com/watch?v=DA_xUxRt9Ls": 1284,
     "https://www.youtube.com/watch?v=tZhu66CLu8E": 1106,
@@ -30,9 +32,11 @@ Dreamers.autoContenido("karu", {
     "https://www.youtube.com/watch?v=ri5qpaWmbZM": 1257,
     "https://www.youtube.com/watch?v=u2moXxJb1qE": 1232,
     "https://www.youtube.com/watch?v=VAzAxJL9rJQ": 23,
-    "https://www.youtube.com/watch?v=RKwvqq5JYdQ": 984
+    "https://www.youtube.com/watch?v=RKwvqq5JYdQ": 986
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=82HbrVDE56Y": "Transmisión en vivo de Karu Z",
+    "https://www.youtube.com/watch?v=Eofo_oQA27I": "Zelda Ocarina of time ONLINE",
     "https://www.youtube.com/watch?v=cw2HIyJkWzY": "Cocinando para mis mascotas #fyp #parati #cooking #pets #fypp",
     "https://www.youtube.com/watch?v=RTaNtGjzTik": "tunumetecabra #humor #parati #paratii #fyp",
     "https://www.youtube.com/watch?v=hx0LAbrfdHA": "El port de Twilight Princess es increíble",
@@ -154,6 +158,20 @@ Dreamers.autoContenido("karu", {
       "fecha": 1781021162
     },
     {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=82HbrVDE56Y",
+      "titulo": "Transmisión en vivo de Karu Z",
+      "vistas": 19,
+      "fecha": 1780506650
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Eofo_oQA27I",
+      "titulo": "Zelda Ocarina of time ONLINE",
+      "vistas": 25,
+      "fecha": 1780462178
+    },
+    {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@rvkaru/video/7646491294205889806",
       "titulo": "",
@@ -213,7 +231,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=hx0LAbrfdHA",
       "titulo": "El port de Twilight Princess es increíble",
-      "vistas": 302,
+      "vistas": 304,
       "fecha": 1778427234
     },
     {
@@ -227,7 +245,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Ntv_KVJCN3E",
       "titulo": "Tutorial de como descargar el port de Twilight Princess!",
-      "vistas": 327,
+      "vistas": 337,
       "fecha": 1778421721
     },
     {
@@ -283,15 +301,8 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=RKwvqq5JYdQ",
       "titulo": "Super Mario Bros en Live",
-      "vistas": 984,
+      "vistas": 986,
       "fecha": 1777282142
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=82HbrVDE56Y",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
     },
     {
       "red": "tiktok",
@@ -303,13 +314,6 @@ Dreamers.autoContenido("karu", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Eofo_oQA27I",
       "titulo": "",
       "vistas": null,
       "fecha": null

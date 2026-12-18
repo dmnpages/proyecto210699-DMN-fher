@@ -1,23 +1,30 @@
 Dreamers.autoContenido("pollino", {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "elegidos": [
+    "https://www.youtube.com/watch?v=ftOQ8E64tPA",
+    "https://www.youtube.com/watch?v=HPvDW8YHyzc",
+    "https://www.youtube.com/watch?v=OOhVQC0K8Fs",
+    "https://www.youtube.com/watch?v=eQbNnthjts4",
+    "https://www.youtube.com/watch?v=pk6xSyb3p90"
+  ],
+  "reserva": [
+    "https://www.youtube.com/watch?v=L0Q9Mm1Qm2w",
+    "https://www.youtube.com/watch?v=BCvk-nukK-s",
     "https://www.youtube.com/watch?v=evDuNYR6Iis",
     "https://www.youtube.com/watch?v=ar140n8EjxM",
     "https://www.youtube.com/watch?v=K89QJDZ-_Kg",
     "https://www.youtube.com/watch?v=iKsbIRFUrMg",
-    "https://www.youtube.com/watch?v=64htcOAYD18"
-  ],
-  "reserva": [
-    "https://www.youtube.com/watch?v=-VOkatMNWAM",
-    "https://www.youtube.com/watch?v=1DJ4GJYlSzc",
-    "https://www.youtube.com/watch?v=VFKIyXwTxRU",
-    "https://www.youtube.com/watch?v=LtJF7nZPYM8",
-    "https://www.youtube.com/watch?v=JVs9P9Bkod0",
-    "https://www.youtube.com/watch?v=6fK8CdnJ3wg",
-    "https://www.youtube.com/watch?v=lMrFmWdES9s",
-    "https://www.youtube.com/watch?v=_khQ36-fs1I"
+    "https://www.youtube.com/watch?v=64htcOAYD18",
+    "https://www.youtube.com/watch?v=-VOkatMNWAM"
   ],
   "vistas": {
+    "https://www.youtube.com/watch?v=ftOQ8E64tPA": 5325,
+    "https://www.youtube.com/watch?v=HPvDW8YHyzc": 25860,
+    "https://www.youtube.com/watch?v=OOhVQC0K8Fs": 357,
+    "https://www.youtube.com/watch?v=eQbNnthjts4": 1189,
+    "https://www.youtube.com/watch?v=pk6xSyb3p90": 368,
+    "https://www.youtube.com/watch?v=L0Q9Mm1Qm2w": 346,
+    "https://www.youtube.com/watch?v=BCvk-nukK-s": 150,
     "https://www.youtube.com/watch?v=evDuNYR6Iis": 459,
     "https://www.youtube.com/watch?v=ar140n8EjxM": 291,
     "https://www.youtube.com/watch?v=K89QJDZ-_Kg": 1098,
@@ -42,6 +49,13 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=1bCvJJoqft8": 217
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=ftOQ8E64tPA": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X",
+    "https://www.youtube.com/watch?v=HPvDW8YHyzc": "Ganga o Estafa ? - compré este PS4 con GoldHen",
+    "https://www.youtube.com/watch?v=OOhVQC0K8Fs": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
+    "https://www.youtube.com/watch?v=eQbNnthjts4": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
+    "https://www.youtube.com/watch?v=pk6xSyb3p90": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
+    "https://www.youtube.com/watch?v=L0Q9Mm1Qm2w": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
+    "https://www.youtube.com/watch?v=BCvk-nukK-s": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
     "https://www.youtube.com/watch?v=evDuNYR6Iis": "Cómo se usan los diferentes puertos de un Dock de Nintendo Switch?",
     "https://www.youtube.com/watch?v=ar140n8EjxM": "Estas 3 cosas dañan las baterías recargables / Parte 3",
     "https://www.youtube.com/watch?v=K89QJDZ-_Kg": "Mi monitor no tiene altavoces para Conectar mi Nintendo Switch/ Resuelto",
@@ -66,6 +80,55 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=1bCvJJoqft8": "Estas 3 cosas debería tener el nuevo Xbox Helix para que lo compren en masa / Parte 4"
   },
   "candidatas": [
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=ftOQ8E64tPA",
+      "titulo": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X",
+      "vistas": 5325,
+      "fecha": 1797530635
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=HPvDW8YHyzc",
+      "titulo": "Ganga o Estafa ? - compré este PS4 con GoldHen",
+      "vistas": 25860,
+      "fecha": 1797217567
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=OOhVQC0K8Fs",
+      "titulo": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
+      "vistas": 357,
+      "fecha": 1797170411
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=eQbNnthjts4",
+      "titulo": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
+      "vistas": 1189,
+      "fecha": 1797166838
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=pk6xSyb3p90",
+      "titulo": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
+      "vistas": 368,
+      "fecha": 1797116438
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=L0Q9Mm1Qm2w",
+      "titulo": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
+      "vistas": 346,
+      "fecha": 1797085630
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=BCvk-nukK-s",
+      "titulo": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
+      "vistas": 150,
+      "fecha": 1797085476
+    },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=evDuNYR6Iis",
@@ -296,55 +359,6 @@ Dreamers.autoContenido("pollino", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793461890
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7701922276542778676",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793243521
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/De8dl8rvAUV/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792990172
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/De8dbvSvAHx/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792990089
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7700218337556516117",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792846791
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7697365145713937665",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792182481
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7696916608161287445",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792078048
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7696546655901846805",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1791991911
     }
   ]
 });

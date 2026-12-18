@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "LaCheluGaming",
   "ciudad": "Masaya",
-  "seguidores": "3K",
+  "seguidores": "3.4K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -22,7 +22,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/lachelugaming/",
-      "seguidores": "560"
+      "seguidores": "997"
     },
     {
       "plataforma": "Twitch",

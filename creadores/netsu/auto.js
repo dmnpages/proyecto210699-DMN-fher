@@ -1,31 +1,52 @@
 Dreamers.autoContenido("netsu", {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "elegidos": [
+    "https://www.instagram.com/reel/DhE4sGVBuGC/",
+    "https://www.instagram.com/p/DhD1ZSmOzei/",
+    "https://www.instagram.com/reel/DhCVmC0BF2n/",
     "https://www.instagram.com/reel/Dgy6_QUtAQD/",
-    "https://www.instagram.com/p/Dgx03WxhQyH/",
-    "https://www.instagram.com/reel/Dgv8FMOOR5D/",
-    "https://www.instagram.com/reel/DgttsYcAHUy/",
-    "https://www.instagram.com/reel/DgiZMX3Bujy/"
+    "https://www.instagram.com/p/Dgx03WxhQyH/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dgv8FMOOR5D/",
+    "https://www.instagram.com/reel/DgttsYcAHUy/",
+    "https://www.instagram.com/reel/DgiZMX3Bujy/",
     "https://www.instagram.com/p/Dgd6nIXDehl/",
     "https://www.instagram.com/reel/Dgde-auBqKL/",
     "https://www.instagram.com/reel/DgbgbtON3c-/",
     "https://www.instagram.com/p/DgZHkW0ggPz/",
-    "https://www.instagram.com/reel/DgWmxKQhsO2/",
-    "https://www.instagram.com/reel/DgV865gBOjf/",
-    "https://www.instagram.com/reel/DgQp24jB59S/",
-    "https://www.instagram.com/reel/DgQO29oSQ_d/"
+    "https://www.instagram.com/reel/DgWmxKQhsO2/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=e2GmwKjxfZY": 559,
-    "https://www.youtube.com/watch?v=nLOG6_0MSPo": 673
+    "https://www.youtube.com/watch?v=hGxf1zdAPm4": 567,
+    "https://www.youtube.com/watch?v=e2GmwKjxfZY": 559
   },
   "titulos": {
-    "https://www.youtube.com/watch?v=e2GmwKjxfZY": "Ya es oficial, Nintendo Switch 2 ha sido revelada. #nintedoswitch  #nintendoswitch2",
-    "https://www.youtube.com/watch?v=nLOG6_0MSPo": "¿Por qué Lakitu fue importante en el desarrollo de Súper Mario 64? #nintendo #mario64 #sho"
+    "https://www.youtube.com/watch?v=hGxf1zdAPm4": "Lanzamientos mas importantes de Nintendo Switch en 2025. #nintedoswitch #2025 #juegos",
+    "https://www.youtube.com/watch?v=e2GmwKjxfZY": "Ya es oficial, Nintendo Switch 2 ha sido revelada. #nintedoswitch  #nintendoswitch2"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhE4sGVBuGC/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797567781
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhD1ZSmOzei/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797532500
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhCVmC0BF2n/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797482273
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dgy6_QUtAQD/",
@@ -273,38 +294,17 @@ Dreamers.autoContenido("netsu", {
     },
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=hGxf1zdAPm4",
+      "titulo": "Lanzamientos mas importantes de Nintendo Switch en 2025. #nintedoswitch #2025 #juegos",
+      "vistas": 567,
+      "fecha": 1737057805
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=e2GmwKjxfZY",
       "titulo": "Ya es oficial, Nintendo Switch 2 ha sido revelada. #nintedoswitch  #nintendoswitch2",
       "vistas": 559,
       "fecha": 1737051671
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=nLOG6_0MSPo",
-      "titulo": "¿Por qué Lakitu fue importante en el desarrollo de Súper Mario 64? #nintendo #mario64 #sho",
-      "vistas": 673,
-      "fecha": 1691358206
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@netsugames/video/6821725383412548614",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1588306711
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=oMbx9ysYaCc",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=VzgletnzoKM",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
     }
   ]
 });

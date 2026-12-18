@@ -1,23 +1,30 @@
 Dreamers.autoContenido("aishanana", {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "elegidos": [
+    "https://www.instagram.com/p/DhCg-QRoHyWPG4fbAy7BmYtBO1vkSWSQwcIZ1Y0/",
     "https://www.tiktok.com/@aishananaaa/video/7710729836808998165",
     "https://www.tiktok.com/@aishananaaa/video/7710728121330257173",
     "https://www.instagram.com/p/Dfx9zKQmxIT/",
-    "https://www.tiktok.com/@aishananaaa/video/7708459862971174165",
-    "https://www.instagram.com/p/DfxYDuEm5AY/"
+    "https://www.tiktok.com/@aishananaaa/video/7708459862971174165"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DfxYDuEm5AY/",
     "https://www.tiktok.com/@aishananaaa/video/7708443481982749972",
     "https://www.tiktok.com/@aishananaaa/video/7707856592674491669",
     "https://www.tiktok.com/@aishananaaa/video/7707393684727155988",
     "https://www.tiktok.com/@aishananaaa/video/7707046811885636865",
     "https://www.tiktok.com/@aishananaaa/video/7705885964559781126",
     "https://www.tiktok.com/@aishananaaa/video/7704091596681252116",
-    "https://www.tiktok.com/@aishananaaa/video/7703973531972930868",
-    "https://www.tiktok.com/@aishananaaa/video/7700767326320332052"
+    "https://www.tiktok.com/@aishananaaa/video/7703973531972930868"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhCg-QRoHyWPG4fbAy7BmYtBO1vkSWSQwcIZ1Y0/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797488238
+    },
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@aishananaaa/video/7710729836808998165",

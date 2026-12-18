@@ -1,33 +1,96 @@
 Dreamers.autoContenido("marmota-geek", {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "elegidos": [
+    "https://www.youtube.com/watch?v=sEYtzMcNacY",
+    "https://www.instagram.com/reel/DhDdHJyBvPX/",
+    "https://www.youtube.com/watch?v=g6iumE636G8",
+    "https://www.instagram.com/reel/DhBVfN7hBAr/",
+    "https://www.youtube.com/watch?v=YS3uO32Alzk"
+  ],
+  "reserva": [
+    "https://www.instagram.com/reel/Dg-zr1QBvvz/",
+    "https://www.youtube.com/watch?v=0IFk3Cfgd-I",
     "https://www.instagram.com/reel/Dg9DDcggWDF/",
     "https://www.instagram.com/p/Dg71KRsHC1_/",
+    "https://www.youtube.com/watch?v=YWUyFE3dCNE",
     "https://www.instagram.com/reel/Dgy3_PzKaqO/",
     "https://www.instagram.com/p/DgvdDbJoOeD/",
     "https://www.instagram.com/p/DgvBvBqIFAc/"
   ],
-  "reserva": [
-    "https://www.instagram.com/p/DgtlD6DIeTw/",
-    "https://www.instagram.com/p/DgszLWeFkQ7/",
-    "https://www.instagram.com/p/DgsnW4Xlkm_/",
-    "https://www.instagram.com/p/DgsOxr8FndM/",
-    "https://www.instagram.com/reel/DgeSwtVxID0/",
-    "https://www.youtube.com/watch?v=T3zE3UZ7nvk",
-    "https://www.instagram.com/reel/DgQh7KBharC/",
-    "https://www.youtube.com/watch?v=pg2DqVmnRbE"
-  ],
   "vistas": {
-    "https://www.youtube.com/watch?v=T3zE3UZ7nvk": 1195,
-    "https://www.youtube.com/watch?v=pg2DqVmnRbE": 1799,
-    "https://www.youtube.com/watch?v=ryE1jAzjsM8": 355
+    "https://www.youtube.com/watch?v=sEYtzMcNacY": 247,
+    "https://www.youtube.com/watch?v=g6iumE636G8": 276,
+    "https://www.youtube.com/watch?v=YS3uO32Alzk": 22,
+    "https://www.youtube.com/watch?v=0IFk3Cfgd-I": 239,
+    "https://www.youtube.com/watch?v=YWUyFE3dCNE": 47,
+    "https://www.youtube.com/watch?v=T3zE3UZ7nvk": 1204,
+    "https://www.youtube.com/watch?v=pg2DqVmnRbE": 1798,
+    "https://www.youtube.com/watch?v=zqC6HuSzaww": 174,
+    "https://www.youtube.com/watch?v=ryE1jAzjsM8": 353,
+    "https://www.youtube.com/watch?v=MrTG6h3gRNw": 711
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=sEYtzMcNacY": "Inteligencia artificial, clonación de voces y futuro del doblaje latino.",
+    "https://www.youtube.com/watch?v=g6iumE636G8": "¿Cómo eligen a los invitados de Comic Con Nicaragua 2027? | Oskarelo",
+    "https://www.youtube.com/watch?v=YS3uO32Alzk": "KENKO – RE-inicio 🇳🇮 ¿Una carta de despedida? | Lanzamiento del nuevo sencillo",
+    "https://www.youtube.com/watch?v=0IFk3Cfgd-I": "¡Un costarricense en GOAT! Pablo Leal y el doblaje centroamericano 🇨🇷",
+    "https://www.youtube.com/watch?v=YWUyFE3dCNE": "Comic Con Nicaragua 2027: Chandler Riggs, invitados y precios",
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk": "Ramayana: ¿la epopeya india que por fin compite con Hollywood?",
     "https://www.youtube.com/watch?v=pg2DqVmnRbE": "👏 ¡FELICIDADES, JENSEN! ¡FELICIDADES! 👏 #jensenhuang #nvidia #evangelion",
-    "https://www.youtube.com/watch?v=ryE1jAzjsM8": "Takuya Kurita evalúa el nivel de los artistas nicaragüenses 🇳🇮✍️"
+    "https://www.youtube.com/watch?v=zqC6HuSzaww": "Cosplay Music Video - Tsunami Fest 2026",
+    "https://www.youtube.com/watch?v=ryE1jAzjsM8": "Takuya Kurita evalúa el nivel de los artistas nicaragüenses 🇳🇮✍️",
+    "https://www.youtube.com/watch?v=MrTG6h3gRNw": "Takuya Kurita: así era el ambiente cuando comenzó en el manga"
   },
   "candidatas": [
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=sEYtzMcNacY",
+      "titulo": "Inteligencia artificial, clonación de voces y futuro del doblaje latino.",
+      "vistas": 247,
+      "fecha": 1797520501
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhDdHJyBvPX/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797519768
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=g6iumE636G8",
+      "titulo": "¿Cómo eligen a los invitados de Comic Con Nicaragua 2027? | Oskarelo",
+      "vistas": 276,
+      "fecha": 1797451124
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhBVfN7hBAr/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797448662
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=YS3uO32Alzk",
+      "titulo": "KENKO – RE-inicio 🇳🇮 ¿Una carta de despedida? | Lanzamiento del nuevo sencillo",
+      "vistas": 22,
+      "fecha": 1797364415
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg-zr1QBvvz/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797363831
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=0IFk3Cfgd-I",
+      "titulo": "¡Un costarricense en GOAT! Pablo Leal y el doblaje centroamericano 🇨🇷",
+      "vistas": 239,
+      "fecha": 1797304796
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dg9DDcggWDF/",
@@ -41,6 +104,13 @@ Dreamers.autoContenido("marmota-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1797263941
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=YWUyFE3dCNE",
+      "titulo": "Comic Con Nicaragua 2027: Chandler Riggs, invitados y precios",
+      "vistas": 47,
+      "fecha": 1796964153
     },
     {
       "red": "instagram",
@@ -102,7 +172,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=T3zE3UZ7nvk",
       "titulo": "Ramayana: ¿la epopeya india que por fin compite con Hollywood?",
-      "vistas": 1195,
+      "vistas": 1204,
       "fecha": 1795811719
     },
     {
@@ -116,7 +186,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=pg2DqVmnRbE",
       "titulo": "👏 ¡FELICIDADES, JENSEN! ¡FELICIDADES! 👏 #jensenhuang #nvidia #evangelion",
-      "vistas": 1799,
+      "vistas": 1798,
       "fecha": 1795532624
     },
     {
@@ -153,6 +223,13 @@ Dreamers.autoContenido("marmota-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794716617
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=zqC6HuSzaww",
+      "titulo": "Cosplay Music Video - Tsunami Fest 2026",
+      "vistas": 174,
+      "fecha": 1794716319
     },
     {
       "red": "tiktok",
@@ -214,7 +291,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ryE1jAzjsM8",
       "titulo": "Takuya Kurita evalúa el nivel de los artistas nicaragüenses 🇳🇮✍️",
-      "vistas": 355,
+      "vistas": 353,
       "fecha": 1786812603
     },
     {
@@ -223,6 +300,13 @@ Dreamers.autoContenido("marmota-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1786748122
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=MrTG6h3gRNw",
+      "titulo": "Takuya Kurita: así era el ambiente cuando comenzó en el manga",
+      "vistas": 711,
+      "fecha": 1786748003
     },
     {
       "red": "instagram",
@@ -237,76 +321,6 @@ Dreamers.autoContenido("marmota-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1786649612
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Db_f002Kqwi/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786649555
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Db8yF0MKIUo/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786558468
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@marmotageek/video/7672854581914881288",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786475670
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Db6UHGXq8Gf/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786475641
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@marmotageek/video/7672549929474133256",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786404738
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Db4MaT7qQdU/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786404495
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dbvt6swKCKL/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786120072
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@marmotageek/video/7671324098399636754",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786119327
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=zqC6HuSzaww",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
     }
   ]
 });
