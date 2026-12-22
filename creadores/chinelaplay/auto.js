@@ -1,21 +1,21 @@
 Dreamers.autoContenido("chinelaplay", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/reel/DhN486YNsoP/",
+    "https://www.instagram.com/reel/DhMlbF3BECa/",
     "https://www.instagram.com/reel/DhLxEENBlVD/",
     "https://www.instagram.com/reel/DhHE0fTB6-t/",
-    "https://www.instagram.com/reel/DhEVNfqBzdl/",
-    "https://www.instagram.com/reel/Dg7dgtGxvv8/"
+    "https://www.instagram.com/reel/DhEVNfqBzdl/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dg7dgtGxvv8/",
     "https://www.instagram.com/reel/Dg6W8TgATJ-/",
     "https://www.instagram.com/reel/Dg0M61XBdFl/",
     "https://www.instagram.com/reel/Dgra69gRwes/",
     "https://www.instagram.com/reel/DggLRnZBNty/",
     "https://www.instagram.com/reel/Dga8f8jhkSS/",
     "https://www.instagram.com/reel/DgX5HK3xCyX/",
-    "https://www.instagram.com/p/DgWW9GUjUeS/",
-    "https://www.instagram.com/reel/DgV3SgSBVjp/"
+    "https://www.instagram.com/p/DgWW9GUjUeS/"
   ],
   "candidatas": [
     {
@@ -24,6 +24,13 @@ Dreamers.autoContenido("chinelaplay", {
       "titulo": "",
       "vistas": null,
       "fecha": 1797869909
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhMlbF3BECa/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797826116
     },
     {
       "red": "instagram",
@@ -290,13 +297,6 @@ Dreamers.autoContenido("chinelaplay", {
       "titulo": "",
       "vistas": null,
       "fecha": 1791585193
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@chinelaplay/video/7694799349578026261",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1791585085
     }
   ]
 });

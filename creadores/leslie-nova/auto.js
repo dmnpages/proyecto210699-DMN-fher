@@ -1,5 +1,5 @@
 Dreamers.autoContenido("leslie-nova", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/p/DhO3UHXEYO3/",
     "https://www.tiktok.com/@xles_espinox/video/7712089720800529670",

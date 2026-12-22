@@ -1,34 +1,43 @@
 Dreamers.autoContenido("marmota-geek", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
+    "https://www.youtube.com/watch?v=7qQnCyytzhI",
+    "https://www.instagram.com/reel/DhQVbjQqix_/",
+    "https://www.youtube.com/watch?v=1XjNaEGizmg",
     "https://www.instagram.com/reel/DhLN2uhqKVT/",
-    "https://www.instagram.com/reel/DhJs3XkKmXg/",
-    "https://www.instagram.com/reel/DhIrXj4KGwp/",
-    "https://www.instagram.com/reel/DhGADRmR9WT/",
-    "https://www.youtube.com/watch?v=sEYtzMcNacY"
+    "https://www.youtube.com/watch?v=tL2kaWv4r60"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DhJs3XkKmXg/",
+    "https://www.youtube.com/watch?v=mAeBn_jaB_w",
+    "https://www.instagram.com/reel/DhIrXj4KGwp/",
+    "https://www.youtube.com/watch?v=dxzxKlJ-yL4",
+    "https://www.instagram.com/reel/DhGADRmR9WT/",
+    "https://www.youtube.com/watch?v=sEYtzMcNacY",
     "https://www.instagram.com/reel/DhDdHJyBvPX/",
-    "https://www.youtube.com/watch?v=g6iumE636G8",
-    "https://www.instagram.com/reel/DhBVfN7hBAr/",
-    "https://www.youtube.com/watch?v=YS3uO32Alzk",
-    "https://www.instagram.com/reel/Dg-zr1QBvvz/",
-    "https://www.youtube.com/watch?v=0IFk3Cfgd-I",
-    "https://www.instagram.com/reel/Dg9DDcggWDF/",
-    "https://www.instagram.com/p/Dg71KRsHC1_/"
+    "https://www.youtube.com/watch?v=g6iumE636G8"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=sEYtzMcNacY": 247,
-    "https://www.youtube.com/watch?v=g6iumE636G8": 276,
-    "https://www.youtube.com/watch?v=YS3uO32Alzk": 22,
-    "https://www.youtube.com/watch?v=0IFk3Cfgd-I": 239,
+    "https://www.youtube.com/watch?v=7qQnCyytzhI": 1140,
+    "https://www.youtube.com/watch?v=1XjNaEGizmg": 877,
+    "https://www.youtube.com/watch?v=tL2kaWv4r60": 1328,
+    "https://www.youtube.com/watch?v=mAeBn_jaB_w": 1289,
+    "https://www.youtube.com/watch?v=dxzxKlJ-yL4": 1316,
+    "https://www.youtube.com/watch?v=sEYtzMcNacY": 592,
+    "https://www.youtube.com/watch?v=g6iumE636G8": 446,
+    "https://www.youtube.com/watch?v=YS3uO32Alzk": 24,
+    "https://www.youtube.com/watch?v=0IFk3Cfgd-I": 250,
     "https://www.youtube.com/watch?v=YWUyFE3dCNE": 47,
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk": 1204,
     "https://www.youtube.com/watch?v=pg2DqVmnRbE": 1799,
-    "https://www.youtube.com/watch?v=zqC6HuSzaww": 178,
-    "https://www.youtube.com/watch?v=ryE1jAzjsM8": 353
+    "https://www.youtube.com/watch?v=zqC6HuSzaww": 180
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=7qQnCyytzhI": "¿Qué sorprendió a este mangaka japonés de Nicaragua? 🇳🇮",
+    "https://www.youtube.com/watch?v=1XjNaEGizmg": "El error que cambió la vida de Oskarelo | De profesor a las Comic Con",
+    "https://www.youtube.com/watch?v=tL2kaWv4r60": "Cómo Oskarelo descubrió Dungeons & Dragons y Magic: The Gathering",
+    "https://www.youtube.com/watch?v=mAeBn_jaB_w": "¿Habrá batallas de aura en Comic Con Nicaragua 2027? 😂 | Oskarelo",
+    "https://www.youtube.com/watch?v=dxzxKlJ-yL4": "¿Habrá casilleros para cosplayers en Comic Con Nicaragua 2027?",
     "https://www.youtube.com/watch?v=sEYtzMcNacY": "Inteligencia artificial, clonación de voces y futuro del doblaje latino.",
     "https://www.youtube.com/watch?v=g6iumE636G8": "¿Cómo eligen a los invitados de Comic Con Nicaragua 2027? | Oskarelo",
     "https://www.youtube.com/watch?v=YS3uO32Alzk": "KENKO – RE-inicio 🇳🇮 ¿Una carta de despedida? | Lanzamiento del nuevo sencillo",
@@ -36,16 +45,43 @@ Dreamers.autoContenido("marmota-geek", {
     "https://www.youtube.com/watch?v=YWUyFE3dCNE": "Comic Con Nicaragua 2027: Chandler Riggs, invitados y precios",
     "https://www.youtube.com/watch?v=T3zE3UZ7nvk": "Ramayana: ¿la epopeya india que por fin compite con Hollywood?",
     "https://www.youtube.com/watch?v=pg2DqVmnRbE": "👏 ¡FELICIDADES, JENSEN! ¡FELICIDADES! 👏 #jensenhuang #nvidia #evangelion",
-    "https://www.youtube.com/watch?v=zqC6HuSzaww": "Cosplay Music Video - Tsunami Fest 2026",
-    "https://www.youtube.com/watch?v=ryE1jAzjsM8": "Takuya Kurita evalúa el nivel de los artistas nicaragüenses 🇳🇮✍️"
+    "https://www.youtube.com/watch?v=zqC6HuSzaww": "Cosplay Music Video - Tsunami Fest 2026"
   },
   "candidatas": [
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=7qQnCyytzhI",
+      "titulo": "¿Qué sorprendió a este mangaka japonés de Nicaragua? 🇳🇮",
+      "vistas": 1140,
+      "fecha": 1797952399
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhQVbjQqix_/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797951949
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=1XjNaEGizmg",
+      "titulo": "El error que cambió la vida de Oskarelo | De profesor a las Comic Con",
+      "vistas": 877,
+      "fecha": 1797782358
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhLN2uhqKVT/",
       "titulo": "",
       "vistas": null,
       "fecha": 1797780205
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=tL2kaWv4r60",
+      "titulo": "Cómo Oskarelo descubrió Dungeons & Dragons y Magic: The Gathering",
+      "vistas": 1328,
+      "fecha": 1797730167
     },
     {
       "red": "instagram",
@@ -55,11 +91,25 @@ Dreamers.autoContenido("marmota-geek", {
       "fecha": 1797729354
     },
     {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=mAeBn_jaB_w",
+      "titulo": "¿Habrá batallas de aura en Comic Con Nicaragua 2027? 😂 | Oskarelo",
+      "vistas": 1289,
+      "fecha": 1797695167
+    },
+    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhIrXj4KGwp/",
       "titulo": "",
       "vistas": null,
       "fecha": 1797695015
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=dxzxKlJ-yL4",
+      "titulo": "¿Habrá casilleros para cosplayers en Comic Con Nicaragua 2027?",
+      "vistas": 1316,
+      "fecha": 1797605856
     },
     {
       "red": "instagram",
@@ -72,7 +122,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=sEYtzMcNacY",
       "titulo": "Inteligencia artificial, clonación de voces y futuro del doblaje latino.",
-      "vistas": 247,
+      "vistas": 592,
       "fecha": 1797520501
     },
     {
@@ -86,7 +136,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=g6iumE636G8",
       "titulo": "¿Cómo eligen a los invitados de Comic Con Nicaragua 2027? | Oskarelo",
-      "vistas": 276,
+      "vistas": 446,
       "fecha": 1797451124
     },
     {
@@ -100,7 +150,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=YS3uO32Alzk",
       "titulo": "KENKO – RE-inicio 🇳🇮 ¿Una carta de despedida? | Lanzamiento del nuevo sencillo",
-      "vistas": 22,
+      "vistas": 24,
       "fecha": 1797364415
     },
     {
@@ -114,7 +164,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=0IFk3Cfgd-I",
       "titulo": "¡Un costarricense en GOAT! Pablo Leal y el doblaje centroamericano 🇨🇷",
-      "vistas": 239,
+      "vistas": 250,
       "fecha": 1797304796
     },
     {
@@ -254,7 +304,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=zqC6HuSzaww",
       "titulo": "Cosplay Music Video - Tsunami Fest 2026",
-      "vistas": 178,
+      "vistas": 180,
       "fecha": 1794716319
     },
     {
@@ -277,48 +327,6 @@ Dreamers.autoContenido("marmota-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1790718894
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@marmotageek/video/7691079054694305045",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790718886
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@marmotageek/video/7687387116342365461",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1789859290
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DdfJcK7Kqvw/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1789859044
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@marmotageek/video/7674302560697683208",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786812804
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DcEW0-_qTMW/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1786812610
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=ryE1jAzjsM8",
-      "titulo": "Takuya Kurita evalúa el nivel de los artistas nicaragüenses 🇳🇮✍️",
-      "vistas": 353,
-      "fecha": 1786812603
     }
   ]
 });

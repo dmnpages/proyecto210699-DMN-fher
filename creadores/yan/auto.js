@@ -1,5 +1,5 @@
 Dreamers.autoContenido("yan", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.tiktok.com/@yanfluu/video/7707762349758827784",
     "https://www.instagram.com/reel/DhOa_TIM05j/",

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("jade-roas", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.tiktok.com/@jaderoad/video/7715186007045606664",
     "https://www.tiktok.com/@jaderoad/video/7714232297125465362",

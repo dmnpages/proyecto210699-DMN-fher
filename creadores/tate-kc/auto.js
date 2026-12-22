@@ -1,5 +1,5 @@
 Dreamers.autoContenido("tate-kc", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/reel/DhDwduSxMvn/",
     "https://www.instagram.com/reel/Dg-8MqfReyG/",

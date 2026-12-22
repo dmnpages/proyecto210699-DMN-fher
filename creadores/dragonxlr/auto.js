@@ -1,5 +1,5 @@
 Dreamers.autoContenido("dragonxlr", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.twitch.tv/dragonxlrgames",
     "https://www.youtube.com/watch?v=Y60qHNJCWMg",
@@ -23,7 +23,7 @@ Dreamers.autoContenido("dragonxlr", {
   "vistas": {
     "https://www.youtube.com/watch?v=Y60qHNJCWMg": 8,
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8": 145,
-    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 38,
+    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 40,
     "https://www.youtube.com/watch?v=z9jiOFx5qfA": 1168,
     "https://www.youtube.com/watch?v=sAM4NgS3JZo": 918,
     "https://www.youtube.com/watch?v=qOveUdASfQA": 7,
@@ -101,7 +101,7 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
       "titulo": "¡Mike Leal nos cuenta qué piensa de Nicaragua y cuál ha sido su personaje más difícil! #Mi",
-      "vistas": 38,
+      "vistas": 40,
       "fecha": 1796035172
     },
     {

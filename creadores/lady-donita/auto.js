@@ -1,5 +1,5 @@
 Dreamers.autoContenido("lady-donita", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.youtube.com/watch?v=0aF7ijtVdog",
     "https://www.instagram.com/reel/DhJTJsgBXrs/",
@@ -19,10 +19,10 @@ Dreamers.autoContenido("lady-donita", {
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=0aF7ijtVdog": 89,
-    "https://www.youtube.com/watch?v=-LIxScB5b6U": 872,
+    "https://www.youtube.com/watch?v=-LIxScB5b6U": 873,
     "https://www.youtube.com/watch?v=cJl_lHRlbJM": 28,
-    "https://www.youtube.com/watch?v=HKzLZDKOZ48": 1464,
-    "https://www.youtube.com/watch?v=CNaQReg1msg": 342,
+    "https://www.youtube.com/watch?v=HKzLZDKOZ48": 1470,
+    "https://www.youtube.com/watch?v=CNaQReg1msg": 349,
     "https://www.youtube.com/watch?v=-rfgJGo-Dg4": 1123,
     "https://www.youtube.com/watch?v=vgqpg9kWXLQ": 18,
     "https://www.youtube.com/watch?v=xBJpS79yZZw": 1081,
@@ -66,7 +66,7 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=-LIxScB5b6U",
       "titulo": "Continuando con las flipantes aventuras del niño elfo",
-      "vistas": 872,
+      "vistas": 873,
       "fecha": 1797711699
     },
     {
@@ -150,14 +150,14 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=HKzLZDKOZ48",
       "titulo": "¡TODAS las recompensas de WoW Relatos!",
-      "vistas": 1464,
+      "vistas": 1470,
       "fecha": 1796520384
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=CNaQReg1msg",
       "titulo": "TODAS las recompensas de WOW:Relatos| Monedas, mejoras, monturas y más",
-      "vistas": 342,
+      "vistas": 349,
       "fecha": 1796516290
     },
     {

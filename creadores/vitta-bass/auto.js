@@ -1,5 +1,5 @@
 Dreamers.autoContenido("vitta-bass", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.youtube.com/watch?v=P2Iv2Tl2dfI",
     "https://www.tiktok.com/@vittamusic/video/7712272368671952180",
@@ -31,7 +31,7 @@ Dreamers.autoContenido("vitta-bass", {
     "https://www.youtube.com/watch?v=_3OHjdG0bsU": 1566,
     "https://www.youtube.com/watch?v=W8XVQTDnp5A": 972,
     "https://www.youtube.com/watch?v=J_T1F_yUPUU": 239,
-    "https://www.youtube.com/watch?v=KxenH6pkdGc": 1637,
+    "https://www.youtube.com/watch?v=KxenH6pkdGc": 1639,
     "https://www.youtube.com/watch?v=nihlfhMA2QI": 1366,
     "https://www.youtube.com/watch?v=I26XSpb2HI8": 224
   },
@@ -282,7 +282,7 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=KxenH6pkdGc",
       "titulo": "VITTA - Ando 900 ( oficial video )",
-      "vistas": 1637,
+      "vistas": 1639,
       "fecha": 1724544006
     },
     {

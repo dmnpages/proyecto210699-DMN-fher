@@ -1,5 +1,5 @@
 Dreamers.autoContenido("elmonshe", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/reel/DhMWNmLOCuE/",
     "https://www.youtube.com/watch?v=cN9CAfwQNa0",
@@ -19,7 +19,7 @@ Dreamers.autoContenido("elmonshe", {
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=cN9CAfwQNa0": 211,
-    "https://www.youtube.com/watch?v=BwaNZZjClK4": 1779,
+    "https://www.youtube.com/watch?v=BwaNZZjClK4": 1783,
     "https://www.youtube.com/watch?v=CjBvAU3_PiE": 1229,
     "https://www.youtube.com/watch?v=XEu6IIe0Mdc": 1289,
     "https://www.youtube.com/watch?v=xohZ6q944Rk": 3018,
@@ -28,9 +28,9 @@ Dreamers.autoContenido("elmonshe", {
     "https://www.youtube.com/watch?v=G8LsvLJjmFw": 1296,
     "https://www.youtube.com/watch?v=RMpalIx4WNg": 1275,
     "https://www.youtube.com/watch?v=FLBd3KOKU8g": 988,
-    "https://www.youtube.com/watch?v=P_NtkW_KnSY": 1427,
+    "https://www.youtube.com/watch?v=P_NtkW_KnSY": 1428,
     "https://www.youtube.com/watch?v=oZz3HSTnfFs": 1354,
-    "https://www.youtube.com/watch?v=p3ujxiYGp-Q": 1966,
+    "https://www.youtube.com/watch?v=p3ujxiYGp-Q": 1972,
     "https://www.youtube.com/watch?v=0JAYUQJs1VA": 1372,
     "https://www.youtube.com/watch?v=bb5vnpCDSS4": 1204
   },
@@ -77,7 +77,7 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=BwaNZZjClK4",
       "titulo": "ALERTA DE SPOILERS DE AVENGERS DOOMSDAY🔥😱#humor #comedia #spoilers #avengers #doomsday #vi",
-      "vistas": 1779,
+      "vistas": 1783,
       "fecha": 1797562410
     },
     {
@@ -259,7 +259,7 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=P_NtkW_KnSY",
       "titulo": "NO, SAL DE MI CABEZA YA ME HABIA LIBRADO TE TI AAAAAH 😭#anime #viral #humor #otaku #memes",
-      "vistas": 1427,
+      "vistas": 1428,
       "fecha": 1796287271
     },
     {
@@ -287,7 +287,7 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=p3ujxiYGp-Q",
       "titulo": "HAN VISTO CANTAR A GOJO CANTAR LA GATA BAJO LA LLUVIA GENTE?😭🔥🔥 #gojo #anime #jujutsukaise",
-      "vistas": 1966,
+      "vistas": 1972,
       "fecha": 1795125147
     },
     {

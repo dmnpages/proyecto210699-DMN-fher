@@ -1,5 +1,5 @@
 Dreamers.autoContenido("lachelugaming", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.youtube.com/watch?v=7LnDcgf6CM4",
     "https://www.instagram.com/reel/Dg4XFtxsB5S/",
@@ -18,9 +18,9 @@ Dreamers.autoContenido("lachelugaming", {
     "https://www.youtube.com/watch?v=NIAZFeqcvQs"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=7LnDcgf6CM4": 11111,
-    "https://www.youtube.com/watch?v=zh8Y7njm2Tg": 85,
-    "https://www.youtube.com/watch?v=OTo328W0TOw": 22141,
+    "https://www.youtube.com/watch?v=7LnDcgf6CM4": 11170,
+    "https://www.youtube.com/watch?v=zh8Y7njm2Tg": 86,
+    "https://www.youtube.com/watch?v=OTo328W0TOw": 22163,
     "https://www.youtube.com/watch?v=oHE_XkyXtEQ": 1310,
     "https://www.youtube.com/watch?v=rJc9XXxCUYA": 3475,
     "https://www.youtube.com/watch?v=NIAZFeqcvQs": 1899,
@@ -60,7 +60,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=7LnDcgf6CM4",
       "titulo": "Rubius en Argentina 2026",
-      "vistas": 11111,
+      "vistas": 11170,
       "fecha": 1797147708
     },
     {
@@ -74,7 +74,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=zh8Y7njm2Tg",
       "titulo": "Vinito Barato de Luzu",
-      "vistas": 85,
+      "vistas": 86,
       "fecha": 1797144684
     },
     {
@@ -88,7 +88,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=OTo328W0TOw",
       "titulo": "Rubius en Argentina❤️",
-      "vistas": 22141,
+      "vistas": 22163,
       "fecha": 1797049951
     },
     {

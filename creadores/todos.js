@@ -187,11 +187,13 @@ Dreamers.talento({
     }
   ],
   "formatos": [
-    "Videos cortos"
+    "Videos cortos",
+    "Música"
   ],
   "ideal": [
     "Gaming",
-    "Anime y cultura pop"
+    "Anime y cultura pop",
+    "Musicales"
   ],
   "galeria": [
     {
@@ -3160,71 +3162,124 @@ Dreamers.talento({
   },
   "frames": []
 });
-Dreamers._actual="ashlys21";
+Dreamers._actual="shizuku";
 Dreamers.talento({
-  "nombre": "Ashlys21",
-  "ciudad": "Managua",
-  "correo": "araicaashlys@gmail.com",
-  "seguidores": "347",
-  "descripcion": "Diseñadora gráfica y productora audiovisual que combina estética y narrativa para crear piezas de impacto, explorando además el cosplay y la caracterización para contar historias.",
+  "nombre": "Shizuku",
+  "ciudad": "Chinandega",
+  "correo": "ashlyandino713@gmail.com",
+  "seguidores": "2K",
+  "descripcion": "Creadora de contenido, enfocada en el mundo alternativo, el maquillaje y el Lifestyle. Comparte su estilo, personalidad y creatividad a través de contenido auténtico, explorando diferentes formas de expresión y mostrando un poco de su día a día.",
   "foto": "foto-admin.webp",
-  "seo": {
-    "titulo": "Ashlys21 | Dreamers Media Nicaragua",
-    "descripcion": "Diseñadora gráfica y productora audiovisual que combina estética y narrativa para crear piezas de impacto, explorando además el cosplay y la caracterización para contar historias.",
-    "posicion": "100.0% 50.0%",
-    "zoom": 1
-  },
+  "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
-  "fotoPerfil": "foto-perfil.webp",
-  "posicionFotoPerfil": "50% 50%",
-  "fotoPerfilZoom": 1,
   "genero": "M",
-  "nacimiento": "01-20",
+  "nacimiento": "04-21",
   "categorias": [
-    "Cosplayer",
-    "Productor"
+    "LifeStyle"
+  ],
+  "redes": [
+    {
+      "plataforma": "TikTok",
+      "enlace": "https://tiktok.com/@shizucu860",
+      "seguidores": "2K"
+    }
+  ],
+  "formatos": [
+    "Lifestyle",
+    "Videos cortos"
+  ],
+  "ideal": [
+    "Eventos"
+  ],
+  "dato": {
+    "valor": "24.7K",
+    "texto": "Likes totales en TikTok"
+  },
+  "frames": []
+});
+Dreamers._actual="jade-roas";
+Dreamers.talento({
+  "nombre": "Jade Road",
+  "ciudad": "Estelí",
+  "correo": "zjade1516@gmail.com",
+  "seguidores": "1.8K",
+  "descripcion": "Creadora de contenido y VTuber dedicada a las transmisiones en vivo en TikTok, enfocada principalmente en gameplays de Fortnite y Roblox.",
+  "foto": "foto-admin.webp",
+  "seo": "",
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
+  "nacimiento": "11-29",
+  "categorias": [
+    "Streamer",
+    "VTuber"
+  ],
+  "redes": [
+    {
+      "plataforma": "TikTok",
+      "enlace": "https://www.tiktok.com/@jaderoad?_r=1&_t=ZS-9BrBAtNL6c0",
+      "seguidores": "1.8K"
+    }
+  ],
+  "formatos": [
+    "Streams",
+    "Videos cortos"
+  ],
+  "ideal": [
+    "Gaming"
+  ],
+  "dato": {
+    "valor": "30.5K",
+    "texto": "Likes totales en TikTok"
+  },
+  "frames": [],
+  "genero": "M"
+});
+Dreamers._actual="ladelapar";
+Dreamers.talento({
+  "nombre": "Ladelapar (COO)",
+  "ciudad": "Managua",
+  "correo": "nahtnjca@gmail.com",
+  "seguidores": "2.4K",
+  "descripcion": "Diseñadora creativa y apasionada por el diseño gráfico y el marketing digital, con experiencia en creación de contenido visual, publicidad y gestión de redes sociales. Se destaca por su originalidad, atención al detalle y capacidad para transformar ideas en propuestas atractivas e innovadoras.",
+  "foto": "foto-admin.webp",
+  "fundador": true,
+  "posicionFoto": "50% 50%",
+  "fotoZoom": 1,
+  "genero": "M",
+  "categorias": [
+    "Streamer",
+    "Illustrator"
   ],
   "redes": [
     {
       "plataforma": "Instagram",
-      "enlace": "https://www.instagram.com/araicaashlys",
-      "seguidores": "115"
+      "enlace": "https://www.instagram.com/nathy.jca",
+      "seguidores": "400",
+      "clave": true
     },
     {
       "plataforma": "Tiktok",
-      "enlace": "https://www.tiktok.com/@ashlys21",
-      "seguidores": "232",
-      "clave": true
+      "enlace": "https://www.tiktok.com/@ladelpar",
+      "seguidores": "182"
+    },
+    {
+      "plataforma": "Facebook",
+      "enlace": "https://www.facebook.com/nathaly.jhosohary#",
+      "seguidores": "1.8K"
     }
   ],
   "formatos": [
-    "Cosplay",
-    "Editora",
-    "Videos cortos",
-    "Música"
+    "Videos Cortos"
   ],
   "ideal": [
-    "Anime y cultura pop",
-    "Musicales",
-    "Eventos"
-  ],
-  "galeria": [
-    {
-      "foto": "galeria-f45375c8d5.webp"
-    }
+    "Gaming"
   ],
   "dato": {
-    "valor": "7.8K",
+    "valor": "2.8K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": [
-    "https://www.tiktok.com/@ashlys21/video/7708821519568211220?_r=1&_t=ZS-9BjqYR95KgG",
-    "https://www.tiktok.com/@ashlys21/video/7711430117922213141?_r=1&_t=ZS-9Bjqa61rwAP",
-    "https://www.tiktok.com/@ashlys21/video/7702635707717733653?_r=1&_t=ZS-9BjqaPghMZR",
-    "https://www.tiktok.com/@ashlys21/video/7695253600884362502?_r=1&_t=ZS-9BjqayCyqvs",
-    "https://www.tiktok.com/@ashlys21/video/7692888990864723206?_r=1&_t=ZS-9BjqdQc91IT"
-  ]
+  "frames": []
 });
 Dreamers._actual="fherrera14";
 Dreamers.talento({
@@ -3241,7 +3296,6 @@ Dreamers.talento({
   },
   "posicionFoto": "50.66667556762695% 48.66667175292969%",
   "fotoZoom": 1.3200000000000003,
-  "genero": "H",
   "nacimiento": "06-21",
   "categorias": [
     "Streamer",
@@ -3291,88 +3345,7 @@ Dreamers.talento({
     "valor": "8.2K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": []
-});
-Dreamers._actual="jade-roas";
-Dreamers.talento({
-  "nombre": "Jade Road",
-  "ciudad": "Estelí",
-  "correo": "zjade1516@gmail.com",
-  "seguidores": "1.8K",
-  "descripcion": "Creadora de contenido y VTuber dedicada a las transmisiones en vivo en TikTok, enfocada principalmente en gameplays de Fortnite y Roblox.",
-  "foto": "foto-admin.webp",
-  "seo": "",
-  "posicionFoto": "50% 50%",
-  "fotoZoom": 1,
-  "genero": "M",
-  "nacimiento": "11-29",
-  "categorias": [
-    "Streamer",
-    "VTuber"
-  ],
-  "redes": [
-    {
-      "plataforma": "TikTok",
-      "enlace": "https://www.tiktok.com/@jaderoad?_r=1&_t=ZS-9BrBAtNL6c0",
-      "seguidores": "1.8K"
-    }
-  ],
-  "formatos": [
-    "Streams",
-    "Videos cortos"
-  ],
-  "ideal": [
-    "Gaming"
-  ],
-  "dato": {
-    "valor": "30.5K",
-    "texto": "Likes totales en TikTok"
-  },
-  "frames": []
-});
-Dreamers._actual="ladelapar";
-Dreamers.talento({
-  "nombre": "Ladelapar (COO)",
-  "ciudad": "Managua",
-  "correo": "nahtnjca@gmail.com",
-  "seguidores": "2.4K",
-  "descripcion": "Diseñadora creativa y apasionada por el diseño gráfico y el marketing digital, con experiencia en creación de contenido visual, publicidad y gestión de redes sociales. Se destaca por su originalidad, atención al detalle y capacidad para transformar ideas en propuestas atractivas e innovadoras.",
-  "foto": "foto-admin.webp",
-  "fundador": true,
-  "posicionFoto": "50% 50%",
-  "fotoZoom": 1,
-  "genero": "M",
-  "categorias": [
-    "Streamer",
-    "Illustrator"
-  ],
-  "redes": [
-    {
-      "plataforma": "Instagram",
-      "enlace": "https://www.instagram.com/nathy.jca",
-      "seguidores": "400",
-      "clave": true
-    },
-    {
-      "plataforma": "Tiktok",
-      "enlace": "https://www.tiktok.com/@ladelpar",
-      "seguidores": "182"
-    },
-    {
-      "plataforma": "Facebook",
-      "enlace": "https://www.facebook.com/nathaly.jhosohary#",
-      "seguidores": "1.8K"
-    }
-  ],
-  "formatos": [
-    "Videos Cortos"
-  ],
-  "ideal": [
-    "Gaming"
-  ],
-  "dato": {
-    "valor": "2.8K",
-    "texto": "Likes totales en TikTok"
-  },
-  "frames": []
+  "frames": [],
+  "genero": "H",
+  "lugar": 68
 });

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("chriswolf", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/p/Dg_1ocrDfa2/",
     "https://www.instagram.com/reel/DgyzLleK1Xf/",

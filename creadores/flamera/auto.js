@@ -1,5 +1,5 @@
 Dreamers.autoContenido("flamera", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
     "https://www.tiktok.com/@_flamera_/video/7682579946350316820",
@@ -23,8 +23,8 @@ Dreamers.autoContenido("flamera", {
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=g2w7llSX86g": 2884,
-    "https://www.youtube.com/watch?v=U1NlmfEWKHs": 1757,
+    "https://www.youtube.com/watch?v=g2w7llSX86g": 2887,
+    "https://www.youtube.com/watch?v=U1NlmfEWKHs": 1764,
     "https://www.youtube.com/watch?v=TI1jBZ_SPNA": 1326,
     "https://www.youtube.com/watch?v=as9H2wO0Mog": 1235
   },
@@ -88,7 +88,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=g2w7llSX86g",
       "titulo": "5 animes con finales perfectos 🙂‍↕️ #animes #topanime #codegeass",
-      "vistas": 2884,
+      "vistas": 2887,
       "fecha": 1797447319
     },
     {
@@ -151,7 +151,7 @@ Dreamers.autoContenido("flamera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=U1NlmfEWKHs",
       "titulo": "7 recomendaciones de Anime para ver en Netflix Latinoamérica #netflix #animerecommendation",
-      "vistas": 1757,
+      "vistas": 1764,
       "fecha": 1796612966
     },
     {

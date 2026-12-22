@@ -1,5 +1,5 @@
 Dreamers.autoContenido("jefrollex", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.youtube.com/watch?v=1tB4d1rR-P4",
     "https://www.instagram.com/reel/DhKM_D9RCFq/",
@@ -18,14 +18,14 @@ Dreamers.autoContenido("jefrollex", {
     "https://www.instagram.com/reel/DgbsaykOzCQ/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=1tB4d1rR-P4": 1316,
+    "https://www.youtube.com/watch?v=1tB4d1rR-P4": 1320,
     "https://www.youtube.com/watch?v=1QuMiHK5e54": 1299,
     "https://www.youtube.com/watch?v=M6_ZITOLUCk": 1346,
     "https://www.youtube.com/watch?v=3lX2K4y1J90": 1365,
     "https://www.youtube.com/watch?v=5EMjg93QKcg": 5316,
     "https://www.youtube.com/watch?v=xJeCniQq4qg": 265,
     "https://www.youtube.com/watch?v=leNYJHWCZkk": 571,
-    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1231,
+    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1234,
     "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7308,
     "https://www.youtube.com/watch?v=7qOM-mm7mXU": 1729,
     "https://www.youtube.com/watch?v=326wxLtBKEw": 1311,
@@ -66,7 +66,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1tB4d1rR-P4",
       "titulo": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 5 #convención #yuukai20",
-      "vistas": 1316,
+      "vistas": 1320,
       "fecha": 1797748691
     },
     {
@@ -227,7 +227,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=X6vEDFYMgmc",
       "titulo": "¿Cómo ELIMINAR el RUIDO de FONDO de tu micrófono en OBS y TIKTOK LIVE STUDIO? #obs #tiktok",
-      "vistas": 1231,
+      "vistas": 1234,
       "fecha": 1794712640
     },
     {

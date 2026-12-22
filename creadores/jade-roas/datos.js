@@ -8,7 +8,6 @@ Dreamers.talento({
   "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
-  "genero": "M",
   "nacimiento": "11-29",
   "categorias": [
     "Streamer",
@@ -32,5 +31,6 @@ Dreamers.talento({
     "valor": "30.5K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": []
+  "frames": [],
+  "genero": "M"
 });

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("jaden-garcia", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/p/DhLenIwESFk/",
     "https://www.instagram.com/p/DhHI4BvEY9Y/",
@@ -18,7 +18,7 @@ Dreamers.autoContenido("jaden-garcia", {
     "https://www.instagram.com/reel/Dee2kuvxy_5/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=IryHia3wK9w": 1237,
+    "https://www.youtube.com/watch?v=IryHia3wK9w": 1239,
     "https://www.youtube.com/watch?v=VMlqsQxQNQU": 1212,
     "https://www.youtube.com/watch?v=GfEocWeRYU0": 1340,
     "https://www.youtube.com/watch?v=H4uQDfjepuM": 450,
@@ -215,7 +215,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=IryHia3wK9w",
       "titulo": "Esta canción sale el 16 de octubre!!",
-      "vistas": 1237,
+      "vistas": 1239,
       "fecha": 1790346454
     },
     {

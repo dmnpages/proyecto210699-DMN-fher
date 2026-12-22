@@ -1,5 +1,5 @@
 Dreamers.autoContenido("kimera", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.youtube.com/watch?v=A34cDjfR6YE",
     "https://www.instagram.com/reel/DhGTa8OvbkR/",
@@ -18,8 +18,8 @@ Dreamers.autoContenido("kimera", {
     "https://www.instagram.com/reel/DgLpJFFvZ_j/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=A34cDjfR6YE": 4327,
-    "https://www.youtube.com/watch?v=3Ry2zgTs0MU": 3149,
+    "https://www.youtube.com/watch?v=A34cDjfR6YE": 4453,
+    "https://www.youtube.com/watch?v=3Ry2zgTs0MU": 3157,
     "https://www.youtube.com/watch?v=ivLugKZK8Dk": 17,
     "https://www.youtube.com/watch?v=-JGiNhICdXI": 50
   },
@@ -34,7 +34,7 @@ Dreamers.autoContenido("kimera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=A34cDjfR6YE",
       "titulo": "Xbox 360 ¿vale la pena? #xbox #xbox360 #gaming",
-      "vistas": 4327,
+      "vistas": 4453,
       "fecha": 1797616741
     },
     {
@@ -48,7 +48,7 @@ Dreamers.autoContenido("kimera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=3Ry2zgTs0MU",
       "titulo": "LA MEJOR CONSOLA de 2026 #nintendo #nintendoswitch2 #switch2 #gaming",
-      "vistas": 3149,
+      "vistas": 3157,
       "fecha": 1797538168
     },
     {

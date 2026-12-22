@@ -1,5 +1,5 @@
 Dreamers.autoContenido("tanooki", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/reel/Dgndkh1PYkc/",
     "https://www.instagram.com/reel/DgTkNedg7yU/",
@@ -19,7 +19,7 @@ Dreamers.autoContenido("tanooki", {
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=z9vqpZsKdNY": 1302,
-    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1270,
+    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1272,
     "https://www.youtube.com/watch?v=n5VQxdiDjX8": 523,
     "https://www.youtube.com/watch?v=RPNDBNK4Nl4": 863,
     "https://www.youtube.com/watch?v=JazISX-sYQ0": 1587,
@@ -217,7 +217,7 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Oh0fRk6mfQk",
       "titulo": "Creen que Just Animations es mejor que Actions & Stuff? Cuentenme en los comentarios👀 #min",
-      "vistas": 1270,
+      "vistas": 1272,
       "fecha": 1791349887
     },
     {

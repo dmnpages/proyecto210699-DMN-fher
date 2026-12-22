@@ -1,5 +1,5 @@
 Dreamers.autoContenido("catpool", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/p/Dfff2exuSqk/",
     "https://www.instagram.com/p/DfJQp1PxZQY/",

@@ -30,11 +30,13 @@ Dreamers.talento({
     }
   ],
   "formatos": [
-    "Videos cortos"
+    "Videos cortos",
+    "Música"
   ],
   "ideal": [
     "Gaming",
-    "Anime y cultura pop"
+    "Anime y cultura pop",
+    "Musicales"
   ],
   "galeria": [
     {

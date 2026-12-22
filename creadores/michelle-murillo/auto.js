@@ -1,5 +1,5 @@
 Dreamers.autoContenido("michelle-murillo", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/reel/DhOq5pjPKOV/",
     "https://www.instagram.com/reel/DhJvc3jv2m9/",

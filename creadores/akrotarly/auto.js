@@ -1,5 +1,5 @@
 Dreamers.autoContenido("akrotarly", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/p/DfGYr-hjj80/",
     "https://vt.tiktok.com/ZSsQxp3Xr/",

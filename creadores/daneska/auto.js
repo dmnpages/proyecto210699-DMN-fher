@@ -1,5 +1,5 @@
 Dreamers.autoContenido("daneska", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/p/DfBIOhPx1Dr/",
     "https://www.instagram.com/p/Dbl4mXvia9Z/",

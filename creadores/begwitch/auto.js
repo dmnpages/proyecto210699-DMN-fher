@@ -1,5 +1,5 @@
 Dreamers.autoContenido("begwitch", {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/reel/DhEd4YpOoIV/",
     "https://www.instagram.com/reel/Dg_HBQJs3cS/",
