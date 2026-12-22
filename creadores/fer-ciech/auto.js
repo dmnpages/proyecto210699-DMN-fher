@@ -1,23 +1,30 @@
 Dreamers.autoContenido("fer-ciech", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
+    "https://www.instagram.com/reel/DhBeNmnCPVz/",
     "https://www.instagram.com/reel/DgdIb9NhK7i/",
     "https://www.instagram.com/reel/DgbJG1jMDOp/",
     "https://www.instagram.com/reel/DgJixdNBOdZ/",
-    "https://www.instagram.com/p/DgIoTvGoNJh/",
-    "https://www.instagram.com/reel/Df5KzAHuBNK/"
+    "https://www.instagram.com/p/DgIoTvGoNJh/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Df5KzAHuBNK/",
     "https://www.instagram.com/reel/Df3Wsi0MIuT/",
     "https://www.instagram.com/p/Df2gfmCIFUg/",
     "https://www.instagram.com/reel/Df0L0RDCtb4/",
     "https://www.instagram.com/reel/DfvaN2Ri1pg/",
     "https://www.instagram.com/p/Dffa_XzoEYj/",
     "https://www.instagram.com/reel/DfDVqJTi2PK/",
-    "https://www.instagram.com/reel/De24p6SuwEn/",
-    "https://www.instagram.com/reel/Des0TIBObiC/"
+    "https://www.instagram.com/reel/De24p6SuwEn/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhBeNmnCPVz/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797453237
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgdIb9NhK7i/",
@@ -287,13 +294,6 @@ Dreamers.autoContenido("fer-ciech", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/karla.mercedes.186/posts/pfbid02ScNfVHeC4kjN54e69oU6BQrK3LnhYbkyjSLVaq2dJzG8CUqxeZBr6zHnY7EnNSa9l",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/reel/1134834719312899/",
       "titulo": "",
       "vistas": null,
       "fecha": null

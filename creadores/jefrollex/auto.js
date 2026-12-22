@@ -1,35 +1,36 @@
 Dreamers.autoContenido("jefrollex", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
+    "https://www.youtube.com/watch?v=1tB4d1rR-P4",
+    "https://www.instagram.com/reel/DhKM_D9RCFq/",
+    "https://www.instagram.com/p/DhBO4JCkWnj/",
     "https://www.youtube.com/watch?v=1QuMiHK5e54",
+    "https://www.instagram.com/reel/Dg_vOAixlPa/"
+  ],
+  "reserva": [
     "https://www.youtube.com/watch?v=M6_ZITOLUCk",
     "https://www.instagram.com/reel/Dg9Cbrfx8ca/",
     "https://www.youtube.com/watch?v=3lX2K4y1J90",
-    "https://www.instagram.com/reel/Dg8y55QRo1b/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/reel/Dg8y55QRo1b/",
     "https://www.youtube.com/watch?v=5EMjg93QKcg",
     "https://www.instagram.com/reel/Dg5HWORxDXM/",
     "https://www.instagram.com/reel/DgqnIqNt90f/",
-    "https://www.instagram.com/reel/DgbsaykOzCQ/",
-    "https://www.instagram.com/reel/DgWDEWoxbRZ/",
-    "https://www.instagram.com/reel/DgOt8N2uo7f/",
-    "https://www.instagram.com/reel/DgArxmICq8r/",
-    "https://www.instagram.com/p/Df_P7GMuCH3/"
+    "https://www.instagram.com/reel/DgbsaykOzCQ/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=1QuMiHK5e54": 1296,
-    "https://www.youtube.com/watch?v=M6_ZITOLUCk": 1344,
-    "https://www.youtube.com/watch?v=3lX2K4y1J90": 1363,
-    "https://www.youtube.com/watch?v=5EMjg93QKcg": 5311,
-    "https://www.youtube.com/watch?v=xJeCniQq4qg": 264,
-    "https://www.youtube.com/watch?v=leNYJHWCZkk": 569,
-    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1211,
-    "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7307,
-    "https://www.youtube.com/watch?v=7qOM-mm7mXU": 1727,
-    "https://www.youtube.com/watch?v=326wxLtBKEw": 1310,
-    "https://www.youtube.com/watch?v=v_xPXEPDGU8": 1134,
-    "https://www.youtube.com/watch?v=wR7qnmOU2sE": 191,
+    "https://www.youtube.com/watch?v=1tB4d1rR-P4": 1316,
+    "https://www.youtube.com/watch?v=1QuMiHK5e54": 1299,
+    "https://www.youtube.com/watch?v=M6_ZITOLUCk": 1346,
+    "https://www.youtube.com/watch?v=3lX2K4y1J90": 1365,
+    "https://www.youtube.com/watch?v=5EMjg93QKcg": 5316,
+    "https://www.youtube.com/watch?v=xJeCniQq4qg": 265,
+    "https://www.youtube.com/watch?v=leNYJHWCZkk": 571,
+    "https://www.youtube.com/watch?v=X6vEDFYMgmc": 1231,
+    "https://www.youtube.com/watch?v=WlSL3yswZJQ": 7308,
+    "https://www.youtube.com/watch?v=7qOM-mm7mXU": 1729,
+    "https://www.youtube.com/watch?v=326wxLtBKEw": 1311,
+    "https://www.youtube.com/watch?v=v_xPXEPDGU8": 1135,
+    "https://www.youtube.com/watch?v=wR7qnmOU2sE": 192,
     "https://www.youtube.com/watch?v=3als18xlIpo": 1103,
     "https://www.youtube.com/watch?v=_PmL0hlLvKw": 1382,
     "https://www.youtube.com/watch?v=f2FYacmoeAM": 1322,
@@ -39,6 +40,7 @@ Dreamers.autoContenido("jefrollex", {
     "https://www.youtube.com/watch?v=tfg-lbk5bVM": 431
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=1tB4d1rR-P4": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 5 #convención #yuukai20",
     "https://www.youtube.com/watch?v=1QuMiHK5e54": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 4 #convención #yuukai20",
     "https://www.youtube.com/watch?v=M6_ZITOLUCk": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 3#convención #yuukai202",
     "https://www.youtube.com/watch?v=3lX2K4y1J90": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 2 #convención #yuukai20",
@@ -62,16 +64,44 @@ Dreamers.autoContenido("jefrollex", {
   "candidatas": [
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=1tB4d1rR-P4",
+      "titulo": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 5 #convención #yuukai20",
+      "vistas": 1316,
+      "fecha": 1797748691
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhKM_D9RCFq/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797746194
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhBO4JCkWnj/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797445196
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1QuMiHK5e54",
       "titulo": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 4 #convención #yuukai20",
-      "vistas": 1296,
+      "vistas": 1299,
       "fecha": 1797396397
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dg_vOAixlPa/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797395044
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=M6_ZITOLUCk",
       "titulo": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 3#convención #yuukai202",
-      "vistas": 1344,
+      "vistas": 1346,
       "fecha": 1797305489
     },
     {
@@ -85,7 +115,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=3lX2K4y1J90",
       "titulo": "DI UN SUPER PODER Y LA SIGUIENTE PERSONA TE LO ARRUINARÁ 😂 | Parte 2 #convención #yuukai20",
-      "vistas": 1363,
+      "vistas": 1365,
       "fecha": 1797298349
     },
     {
@@ -99,7 +129,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=5EMjg93QKcg",
       "titulo": "Di un SUPER PODER y la SIGUIENTE PERSONA te lo ARRUINARÁ 😂#humor #viral #convención #yuuka",
-      "vistas": 5311,
+      "vistas": 5316,
       "fecha": 1797173801
     },
     {
@@ -169,7 +199,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=xJeCniQq4qg",
       "titulo": "Meet & Food! Conoce a tus actores de doblaje favoritos este 11 de diciembre en Crowne Plaz",
-      "vistas": 264,
+      "vistas": 265,
       "fecha": 1795224996
     },
     {
@@ -183,7 +213,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=leNYJHWCZkk",
       "titulo": "🔥 ¡VIVÍ UNA EXPERIENCIA EXCLUSIVA CON GERARDO REYERO EN EL MEET & FOOD | CONVENCIÓN YUUKAI",
-      "vistas": 569,
+      "vistas": 571,
       "fecha": 1794796421
     },
     {
@@ -197,7 +227,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=X6vEDFYMgmc",
       "titulo": "¿Cómo ELIMINAR el RUIDO de FONDO de tu micrófono en OBS y TIKTOK LIVE STUDIO? #obs #tiktok",
-      "vistas": 1211,
+      "vistas": 1231,
       "fecha": 1794712640
     },
     {
@@ -218,7 +248,7 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=WlSL3yswZJQ",
       "titulo": "Naruto es mi infancia y mi todo 🍥 siempre será mi anime favorito 🍥🧡#naruto #narutoshadowri",
-      "vistas": 7307,
+      "vistas": 7308,
       "fecha": 1793482951
     },
     {
@@ -232,28 +262,28 @@ Dreamers.autoContenido("jefrollex", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=7qOM-mm7mXU",
       "titulo": "Cuando le donan $5K a un Streamer Grande: 😐 | Cuando le donan $0.02 a Jefro: 🕺😈 #grefg #au",
-      "vistas": 1727,
+      "vistas": 1729,
       "fecha": 1792869124
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=326wxLtBKEw",
       "titulo": "¿SABÍAS que puedes jugar GTA 5 y Black Ops 1 Zombies en tu NAVEGADOR? 🤯💻 #gta5 #gamingnews",
-      "vistas": 1310,
+      "vistas": 1311,
       "fecha": 1792120402
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=v_xPXEPDGU8",
       "titulo": "EL MEJOR VENDEDOR 😂🤣",
-      "vistas": 1134,
+      "vistas": 1135,
       "fecha": 1790000521
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=wR7qnmOU2sE",
       "titulo": "Bueno, Bonito y Barato, ¡sí existe! En Hidalgo's Boutique encontrarás ropa de calidad",
-      "vistas": 191,
+      "vistas": 192,
       "fecha": 1788924424
     },
     {
@@ -308,34 +338,6 @@ Dreamers.autoContenido("jefrollex", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Fhg6ll4gZPc",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/freed.lopez.2028/posts/pfbid02GKL1nbTiRS1Rmk8WCkD87kM7weugnSp4wXG9W3R2oWs5c8SCLnhWyn2PAns6s3K5l",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=rdpehALVVEA",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/taty.herrera.7/posts/pfbid035C7ai1b4BbJZn5rJrtXEMebiFZJuXVJGpYLPrPSz7kHYtYFUqyZtxzGytYpaGrVul",
       "titulo": "",
       "vistas": null,
       "fecha": null

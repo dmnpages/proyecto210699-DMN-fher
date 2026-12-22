@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Darrell GG",
   "ciudad": "Managua",
   "correo": "gutierrezdarrell528@gmail.com",
-  "seguidores": "674",
+  "seguidores": "679",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -21,7 +21,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@darrellig",
-      "seguidores": "462"
+      "seguidores": "467"
     }
   ],
   "formatos": [

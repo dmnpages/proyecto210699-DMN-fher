@@ -1,38 +1,37 @@
 Dreamers.autoContenido("jaden-garcia", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
+    "https://www.instagram.com/p/DhLenIwESFk/",
+    "https://www.instagram.com/p/DhHI4BvEY9Y/",
     "https://www.instagram.com/p/DgXyQM_kfCX/",
     "https://www.instagram.com/reel/DgVRrOkxwjS/",
-    "https://www.instagram.com/p/DgMLlekx-rY/",
-    "https://www.instagram.com/reel/DgGMf5WKw5_/",
-    "https://www.instagram.com/reel/DgBhVykxVLX/"
+    "https://www.instagram.com/p/DgMLlekx-rY/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgGMf5WKw5_/",
+    "https://www.instagram.com/reel/DgBhVykxVLX/",
     "https://www.instagram.com/reel/Df45T9gRhfm/",
     "https://www.instagram.com/p/DfvvcMOEYdx/",
     "https://www.instagram.com/reel/DfnOpKBq-Yf/",
     "https://www.instagram.com/reel/DfioK7CRDgn/",
     "https://www.instagram.com/reel/Der5lNYvIMC/",
-    "https://www.instagram.com/reel/Dee2kuvxy_5/",
-    "https://www.instagram.com/reel/DeZq6gFRBL1/",
-    "https://www.instagram.com/reel/DeSDB6Kxe9G/"
+    "https://www.instagram.com/reel/Dee2kuvxy_5/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=IryHia3wK9w": 1236,
+    "https://www.youtube.com/watch?v=IryHia3wK9w": 1237,
     "https://www.youtube.com/watch?v=VMlqsQxQNQU": 1212,
-    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1335,
+    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1340,
     "https://www.youtube.com/watch?v=H4uQDfjepuM": 450,
-    "https://www.youtube.com/watch?v=hO8fiDP-kxk": 427,
-    "https://www.youtube.com/watch?v=PjKdf1wHyE0": 728,
-    "https://www.youtube.com/watch?v=INjKLWVNL1Y": 3818,
+    "https://www.youtube.com/watch?v=hO8fiDP-kxk": 428,
+    "https://www.youtube.com/watch?v=PjKdf1wHyE0": 729,
+    "https://www.youtube.com/watch?v=INjKLWVNL1Y": 3825,
     "https://www.youtube.com/watch?v=ThwzyLjqxfQ": 669,
     "https://www.youtube.com/watch?v=olF99A5kKVU": 1515,
     "https://www.youtube.com/watch?v=HCYTieoTsuE": 199,
     "https://www.youtube.com/watch?v=MjhvHoC9BaY": 497,
     "https://www.youtube.com/watch?v=iDsHd2X5huk": 2511,
     "https://www.youtube.com/watch?v=zVjvK6Nx6IM": 135,
-    "https://www.youtube.com/watch?v=W-MuUy81_-A": 3722,
-    "https://www.youtube.com/watch?v=Prbyn174CBs": 1342
+    "https://www.youtube.com/watch?v=W-MuUy81_-A": 3724
   },
   "titulos": {
     "https://www.youtube.com/watch?v=IryHia3wK9w": "Esta canción sale el 16 de octubre!!",
@@ -48,10 +47,23 @@ Dreamers.autoContenido("jaden-garcia", {
     "https://www.youtube.com/watch?v=MjhvHoC9BaY": "RDJMB, JadenGarcia, DEIIN - Throne",
     "https://www.youtube.com/watch?v=iDsHd2X5huk": "JadenGarcia, RDJMB, Delta Mvsic - Lost (Lyric Sub Español)",
     "https://www.youtube.com/watch?v=zVjvK6Nx6IM": "Future Trap Melody #Flstudio #Beat #Flume #IMANU",
-    "https://www.youtube.com/watch?v=W-MuUy81_-A": "JadenGarcia, RDJMB - On Your Face",
-    "https://www.youtube.com/watch?v=Prbyn174CBs": "Rodezel, JCBG, Saibu - BLOW (JadenGarcia Remix)"
+    "https://www.youtube.com/watch?v=W-MuUy81_-A": "JadenGarcia, RDJMB - On Your Face"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhLenIwESFk/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797788990
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhHI4BvEY9Y/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797643376
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DgXyQM_kfCX/",
@@ -203,7 +215,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=IryHia3wK9w",
       "titulo": "Esta canción sale el 16 de octubre!!",
-      "vistas": 1236,
+      "vistas": 1237,
       "fecha": 1790346454
     },
     {
@@ -224,7 +236,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=GfEocWeRYU0",
       "titulo": "¿Qué hice mal? – JadenGarcia (Official Video)",
-      "vistas": 1335,
+      "vistas": 1340,
       "fecha": 1770769946
     },
     {
@@ -252,21 +264,21 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=hO8fiDP-kxk",
       "titulo": "THANK YOU SKRILLEX SET | BTS",
-      "vistas": 427,
+      "vistas": 428,
       "fecha": 1745086344
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=PjKdf1wHyE0",
       "titulo": "SUMMER HIT #avaion #fredagain #house #electronicmusic #newmusic #music #edm #remix #dj #de",
-      "vistas": 728,
+      "vistas": 729,
       "fecha": 1742353123
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=INjKLWVNL1Y",
       "titulo": "ALEXA",
-      "vistas": 3818,
+      "vistas": 3825,
       "fecha": 1741716915
     },
     {
@@ -315,22 +327,8 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=W-MuUy81_-A",
       "titulo": "JadenGarcia, RDJMB - On Your Face",
-      "vistas": 3722,
+      "vistas": 3724,
       "fecha": 1684173080
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Prbyn174CBs",
-      "titulo": "Rodezel, JCBG, Saibu - BLOW (JadenGarcia Remix)",
-      "vistas": 1342,
-      "fecha": 1682290312
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@jadengarciaaaa/video/6643981825063813126",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1546922564
     }
   ]
 });

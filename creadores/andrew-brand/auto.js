@@ -1,21 +1,21 @@
 Dreamers.autoContenido("andrew-brand", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
+    "https://www.instagram.com/reel/DhOje4qOh1n/",
+    "https://www.instagram.com/p/DhOHEQYxR0b/",
     "https://www.instagram.com/reel/Dg35gLFRGRk/",
     "https://www.youtube.com/watch?v=i82NxV-Wts4",
-    "https://www.instagram.com/reel/DgOZCZ3uPAg/",
-    "https://www.instagram.com/reel/DgKsFlgxggq/",
-    "https://www.tiktok.com/@marka_nerd2.0/video/7711803045339729170"
+    "https://www.instagram.com/reel/DgOZCZ3uPAg/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgKsFlgxggq/",
+    "https://www.tiktok.com/@marka_nerd2.0/video/7711803045339729170",
     "https://www.instagram.com/reel/DgIfQF7xeea/",
     "https://www.tiktok.com/@marka_nerd2.0/video/7711430348038606088",
     "https://www.instagram.com/reel/DgD3qOlx_E-/",
     "https://www.tiktok.com/@marka_nerd2.0/video/7711001081010064647",
     "https://www.tiktok.com/@marka_nerd2.0/video/7709988512296160520",
-    "https://www.tiktok.com/@marka_nerd2.0/video/7709627379458510098",
-    "https://www.instagram.com/reel/Df5K1WHSa22/",
-    "https://www.tiktok.com/@marka_nerd2.0/video/7709576185411357959"
+    "https://www.tiktok.com/@marka_nerd2.0/video/7709627379458510098"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=i82NxV-Wts4": 1723,
@@ -26,6 +26,20 @@ Dreamers.autoContenido("andrew-brand", {
     "https://www.youtube.com/watch?v=C03wnfnLqyk": "#monsterhigh #mattel"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhOje4qOh1n/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797892207
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhOHEQYxR0b/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797877309
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dg35gLFRGRk/",
@@ -291,20 +305,6 @@ Dreamers.autoContenido("andrew-brand", {
       "titulo": "",
       "vistas": null,
       "fecha": 1788295792
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DcrQHJ4vLyZ/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1788117712
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DchJdx6PW9a/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1787778683
     }
   ]
 });

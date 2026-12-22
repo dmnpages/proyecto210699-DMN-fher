@@ -1,28 +1,40 @@
 Dreamers.autoContenido("michelle-murillo", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
+    "https://www.instagram.com/reel/DhOq5pjPKOV/",
+    "https://www.instagram.com/reel/DhJvc3jv2m9/",
     "https://www.instagram.com/p/DhD1Xrzo92l/",
     "https://www.instagram.com/p/DhDd5N6my2D/",
-    "https://www.instagram.com/p/DhCYTHum48G/",
-    "https://www.instagram.com/p/DhCYFpHm5SF/",
-    "https://www.instagram.com/p/DhCXeGSm-o0/"
+    "https://www.instagram.com/p/DhCYTHum48G/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DhCYFpHm5SF/",
+    "https://www.instagram.com/p/DhCXeGSm-o0/",
     "https://www.instagram.com/p/DhCW4l_G-U2/",
     "https://www.instagram.com/p/DhCWIP2kcnB/",
     "https://www.instagram.com/reel/DhCQjNuRY_P/",
     "https://www.instagram.com/reel/Dg_86DFvfsB/",
     "https://www.instagram.com/reel/Dg3g4u7vWLm/",
-    "https://www.instagram.com/reel/Dg3HgU4vz12/",
-    "https://www.instagram.com/reel/Dg1JsnRxcPa/",
-    "https://www.instagram.com/reel/Dg1Cvwou45Y/"
+    "https://www.instagram.com/reel/Dg3HgU4vz12/"
   ],
   "vistas": {
-    "https://www.tiktok.com/@micheladamiaw/video/7711795213500452104": 335,
-    "https://www.tiktok.com/@micheladamiaw/video/7709708832133352722": 633,
-    "https://www.tiktok.com/@micheladamiaw/video/7708970233637113096": 872
+    "https://www.tiktok.com/@micheladamiaw/video/7711795213500452104": 335
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhOq5pjPKOV/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797896096
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhJvc3jv2m9/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797730710
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DhD1Xrzo92l/",
@@ -288,20 +300,6 @@ Dreamers.autoContenido("michelle-murillo", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795135088
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@micheladamiaw/video/7709708832133352722",
-      "titulo": "",
-      "vistas": 633,
-      "fecha": 1795056469
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@micheladamiaw/video/7708970233637113096",
-      "titulo": "",
-      "vistas": 872,
-      "fecha": 1794884501
     }
   ]
 });

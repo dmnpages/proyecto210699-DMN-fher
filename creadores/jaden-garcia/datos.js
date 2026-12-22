@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Jaden Garcia",
   "ciudad": "Managua",
-  "seguidores": "52.4K",
+  "seguidores": "52.3K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -24,13 +24,13 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@jadengarciaaaa/",
-      "seguidores": "42.8K",
+      "seguidores": "42.7K",
       "clave": true
     },
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/profile.php?id=100085739053307&ref=PROFILE_EDIT_xav_ig_profile_page_web#/",
-      "seguidores": "82"
+      "seguidores": "81"
     },
     {
       "plataforma": "Youtube",
@@ -49,7 +49,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "599.7K",
+    "valor": "600.4K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

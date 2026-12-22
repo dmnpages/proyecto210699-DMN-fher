@@ -1,23 +1,30 @@
 Dreamers.autoContenido("ladypalace", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
+    "https://www.instagram.com/reel/DhLdYQPBmb7/",
     "https://www.instagram.com/reel/Dg3otDshAlW/",
     "https://www.instagram.com/reel/DgdIb9NhK7i/",
     "https://www.instagram.com/reel/DgbJG1jMDOp/",
-    "https://www.tiktok.com/@ladypalacecosplay/video/7711945451146104084",
-    "https://www.instagram.com/reel/DgJixdNBOdZ/"
+    "https://www.tiktok.com/@ladypalacecosplay/video/7711945451146104084"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgJixdNBOdZ/",
     "https://www.instagram.com/reel/DgInxvlhbdF/",
     "https://www.tiktok.com/@ladypalacecosplay/video/7711809506983922965",
     "https://www.instagram.com/reel/DgD6D6mBSJi/",
     "https://www.tiktok.com/@ladypalacecosplay/video/7711130051764374805",
     "https://www.instagram.com/reel/Df3OXozhKRz/",
     "https://www.tiktok.com/@ladypalacecosplay/video/7709301459531189525",
-    "https://www.instagram.com/p/Df04N1rlY_3/",
-    "https://www.instagram.com/p/Df01ce1FSbh/"
+    "https://www.instagram.com/p/Df04N1rlY_3/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhLdYQPBmb7/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797788344
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dg3otDshAlW/",
@@ -290,13 +297,6 @@ Dreamers.autoContenido("ladypalace", {
       "titulo": "",
       "vistas": null,
       "fecha": 1764387525
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DRn7Jr0DK-n/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1764383739
     }
   ]
 });

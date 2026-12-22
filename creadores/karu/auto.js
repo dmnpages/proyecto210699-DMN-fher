@@ -1,5 +1,5 @@
 Dreamers.autoContenido("karu", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
     "https://www.tiktok.com/@rvkaru/video/7706700370709449997",
     "https://www.tiktok.com/@rvkaru/video/7706280040689863950",
@@ -24,9 +24,9 @@ Dreamers.autoContenido("karu", {
     "https://www.youtube.com/watch?v=RTaNtGjzTik": 520,
     "https://www.youtube.com/watch?v=hx0LAbrfdHA": 304,
     "https://www.youtube.com/watch?v=BCE13ObOFyM": 183,
-    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 337,
+    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 342,
     "https://www.youtube.com/watch?v=0auwJvemmZQ": 794,
-    "https://www.youtube.com/watch?v=DA_xUxRt9Ls": 1284,
+    "https://www.youtube.com/watch?v=DA_xUxRt9Ls": 1285,
     "https://www.youtube.com/watch?v=tZhu66CLu8E": 1106,
     "https://www.youtube.com/watch?v=CZ5nMA7XJrI": 1505,
     "https://www.youtube.com/watch?v=ri5qpaWmbZM": 1257,
@@ -245,7 +245,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Ntv_KVJCN3E",
       "titulo": "Tutorial de como descargar el port de Twilight Princess!",
-      "vistas": 337,
+      "vistas": 342,
       "fecha": 1778421721
     },
     {
@@ -259,7 +259,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=DA_xUxRt9Ls",
       "titulo": "Hombres cuando nadie los supervisa #humor #memes #men #fire #",
-      "vistas": 1284,
+      "vistas": 1285,
       "fecha": 1777852015
     },
     {

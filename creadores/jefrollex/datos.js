@@ -38,7 +38,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/jefrollexx",
-      "seguidores": "289"
+      "seguidores": "290"
     }
   ],
   "formatos": [
@@ -51,7 +51,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "74.5K",
+    "valor": "74.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

@@ -1,23 +1,30 @@
 Dreamers.autoContenido("oleslie", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
+    "https://www.instagram.com/p/DhJMLjMEe82pZNinfpe_Ffck3thBQU2z7Y8Hn00/",
     "https://www.instagram.com/p/DgfwvwQmnE4HLEEZFmbL8xNee4rUGGLB3ZBvRI0/",
     "https://www.instagram.com/p/DgfwYuKkdK6CH95Jl-RTmCQspVOT4cy1vSE-ZM0/",
     "https://www.instagram.com/p/Dgfu0l0ERJ0a43Goo34EPMcOVHkITcBKqAGszI0/",
-    "https://www.tiktok.com/@olesliegames/video/7707295653097016584",
-    "https://www.instagram.com/p/DfLVgpLkeIUgDZuIIoSAcDhlqeDuWSYHQFs0Gw0/"
+    "https://www.tiktok.com/@olesliegames/video/7707295653097016584"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DfLVgpLkeIUgDZuIIoSAcDhlqeDuWSYHQFs0Gw0/",
     "https://www.tiktok.com/@olesliegames/video/7698375989969210642",
     "https://www.tiktok.com/@olesliegames/video/7690793846510259463",
     "https://www.tiktok.com/@olesliegames/video/7688115613327232264",
     "https://www.instagram.com/p/Ddj_uD3mgTyn53_mTiidbUQspes1XdZf1H2wB00/",
     "https://www.tiktok.com/@olesliegames/video/7685077251011955976",
     "https://www.instagram.com/p/DdE03qXkW9uOVDhRb61kMyzIh-MU69MQ2KSSgQ0/",
-    "https://www.tiktok.com/@olesliegames/video/7666496065272679698",
-    "https://www.tiktok.com/@olesliegames/video/7664792887799942407"
+    "https://www.tiktok.com/@olesliegames/video/7666496065272679698"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhJMLjMEe82pZNinfpe_Ffck3thBQU2z7Y8Hn00/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797712218
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DgfwvwQmnE4HLEEZFmbL8xNee4rUGGLB3ZBvRI0/",
@@ -290,13 +297,6 @@ Dreamers.autoContenido("oleslie", {
       "titulo": "",
       "vistas": null,
       "fecha": 1748737711
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DKQyyfesOcIlbuJUniz_fvNEzZPsCOdA9hXbDE0/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1748575217
     }
   ]
 });

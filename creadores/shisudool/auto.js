@@ -1,5 +1,5 @@
 Dreamers.autoContenido("shisudool", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
     "https://x.com/sh1sudo0l_/status/2132321324986937656",
     "https://www.instagram.com/reel/Dg6YATTN9Re/",

@@ -1,25 +1,31 @@
 Dreamers.autoContenido("pollino", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
+    "https://www.youtube.com/watch?v=5vR5v_b6AfY",
+    "https://www.youtube.com/watch?v=X49tbq0Rgqs",
+    "https://www.youtube.com/watch?v=YpUCDpW8hTI",
+    "https://www.youtube.com/watch?v=Wty3oBsfYOg",
+    "https://www.youtube.com/watch?v=BQQrXVEYpVg"
+  ],
+  "reserva": [
+    "https://www.youtube.com/watch?v=SGt5uiGtqXs",
     "https://www.youtube.com/watch?v=ftOQ8E64tPA",
     "https://www.youtube.com/watch?v=HPvDW8YHyzc",
     "https://www.youtube.com/watch?v=OOhVQC0K8Fs",
     "https://www.youtube.com/watch?v=eQbNnthjts4",
-    "https://www.youtube.com/watch?v=pk6xSyb3p90"
-  ],
-  "reserva": [
+    "https://www.youtube.com/watch?v=pk6xSyb3p90",
     "https://www.youtube.com/watch?v=L0Q9Mm1Qm2w",
-    "https://www.youtube.com/watch?v=BCvk-nukK-s",
-    "https://www.youtube.com/watch?v=evDuNYR6Iis",
-    "https://www.youtube.com/watch?v=ar140n8EjxM",
-    "https://www.youtube.com/watch?v=K89QJDZ-_Kg",
-    "https://www.youtube.com/watch?v=iKsbIRFUrMg",
-    "https://www.youtube.com/watch?v=64htcOAYD18",
-    "https://www.youtube.com/watch?v=-VOkatMNWAM"
+    "https://www.youtube.com/watch?v=BCvk-nukK-s"
   ],
   "vistas": {
+    "https://www.youtube.com/watch?v=5vR5v_b6AfY": 6336,
+    "https://www.youtube.com/watch?v=X49tbq0Rgqs": 5522,
+    "https://www.youtube.com/watch?v=YpUCDpW8hTI": 576,
+    "https://www.youtube.com/watch?v=Wty3oBsfYOg": 407,
+    "https://www.youtube.com/watch?v=BQQrXVEYpVg": 557,
+    "https://www.youtube.com/watch?v=SGt5uiGtqXs": 2425,
     "https://www.youtube.com/watch?v=ftOQ8E64tPA": 5325,
-    "https://www.youtube.com/watch?v=HPvDW8YHyzc": 25860,
+    "https://www.youtube.com/watch?v=HPvDW8YHyzc": 29681,
     "https://www.youtube.com/watch?v=OOhVQC0K8Fs": 357,
     "https://www.youtube.com/watch?v=eQbNnthjts4": 1189,
     "https://www.youtube.com/watch?v=pk6xSyb3p90": 368,
@@ -49,8 +55,14 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=1bCvJJoqft8": 217
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=5vR5v_b6AfY": "Cuidado al comprar una cuenta digital en PS5 / por estas 3 razones puede perder su juego M",
+    "https://www.youtube.com/watch?v=X49tbq0Rgqs": "Se están quemando los PS5 ? Cuidado con estos ajustes! Monólogo #15",
+    "https://www.youtube.com/watch?v=YpUCDpW8hTI": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X / Parte 3",
+    "https://www.youtube.com/watch?v=Wty3oBsfYOg": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X / Parte 2",
+    "https://www.youtube.com/watch?v=BQQrXVEYpVg": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X / Parte 1",
+    "https://www.youtube.com/watch?v=SGt5uiGtqXs": "Ganga o Estafa?  5 juegos de PS3  en físico a cambio de 5 juegos digitales /Monólogo #21",
     "https://www.youtube.com/watch?v=ftOQ8E64tPA": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X",
-    "https://www.youtube.com/watch?v=HPvDW8YHyzc": "Ganga o Estafa ? - compré este PS4 con GoldHen",
+    "https://www.youtube.com/watch?v=HPvDW8YHyzc": "Ganga o Estafa ? - compré este PS4 con GoldHenMonólogo #18",
     "https://www.youtube.com/watch?v=OOhVQC0K8Fs": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
     "https://www.youtube.com/watch?v=eQbNnthjts4": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
     "https://www.youtube.com/watch?v=pk6xSyb3p90": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
@@ -82,6 +94,48 @@ Dreamers.autoContenido("pollino", {
   "candidatas": [
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=5vR5v_b6AfY",
+      "titulo": "Cuidado al comprar una cuenta digital en PS5 / por estas 3 razones puede perder su juego M",
+      "vistas": 6336,
+      "fecha": 1797865227
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=X49tbq0Rgqs",
+      "titulo": "Se están quemando los PS5 ? Cuidado con estos ajustes! Monólogo #15",
+      "vistas": 5522,
+      "fecha": 1797778827
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=YpUCDpW8hTI",
+      "titulo": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X / Parte 3",
+      "vistas": 576,
+      "fecha": 1797776411
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Wty3oBsfYOg",
+      "titulo": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X / Parte 2",
+      "vistas": 407,
+      "fecha": 1797776242
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=BQQrXVEYpVg",
+      "titulo": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X / Parte 1",
+      "vistas": 557,
+      "fecha": 1797776149
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=SGt5uiGtqXs",
+      "titulo": "Ganga o Estafa?  5 juegos de PS3  en físico a cambio de 5 juegos digitales /Monólogo #21",
+      "vistas": 2425,
+      "fecha": 1797692407
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ftOQ8E64tPA",
       "titulo": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X",
       "vistas": 5325,
@@ -90,8 +144,8 @@ Dreamers.autoContenido("pollino", {
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=HPvDW8YHyzc",
-      "titulo": "Ganga o Estafa ? - compré este PS4 con GoldHen",
-      "vistas": 25860,
+      "titulo": "Ganga o Estafa ? - compré este PS4 con GoldHenMonólogo #18",
+      "vistas": 29681,
       "fecha": 1797217567
     },
     {
@@ -317,48 +371,6 @@ Dreamers.autoContenido("pollino", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794892268
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7707329755539836181",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794502547
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7706195578132122900",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794238476
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7705081169213181205",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793979008
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7704709087950507284",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793892376
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7703991414580858133",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793725279
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7702860165606903092",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793461890
     }
   ]
 });

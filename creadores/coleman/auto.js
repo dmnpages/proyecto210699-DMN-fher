@@ -1,5 +1,5 @@
 Dreamers.autoContenido("coleman", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
     "https://www.instagram.com/reel/DgrMNDPMKyN/",
     "https://www.instagram.com/p/DgqON8NiVxt/",
@@ -18,7 +18,7 @@ Dreamers.autoContenido("coleman", {
     "https://www.tiktok.com/@colemann_11/video/7548267632500198661"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=_ATm1GrzJ7M": 1210
+    "https://www.youtube.com/watch?v=_ATm1GrzJ7M": 1220
   },
   "titulos": {
     "https://www.youtube.com/watch?v=kYIUGL4qs64": "Transmisión en vivo de colemann11",
@@ -65,7 +65,7 @@ Dreamers.autoContenido("coleman", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_ATm1GrzJ7M",
       "titulo": "Se alejan cositas 🗣🔥🙏🏻 #asus #laptopgaming #fyp #setup #juegos",
-      "vistas": 1210,
+      "vistas": 1220,
       "fecha": 1795588609
     },
     {

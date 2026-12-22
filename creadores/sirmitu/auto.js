@@ -1,5 +1,5 @@
 Dreamers.autoContenido("sirmitu", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
     "https://www.instagram.com/p/DdcoZDEh6DP/",
     "https://www.instagram.com/p/DcxFpOGhxAP/",

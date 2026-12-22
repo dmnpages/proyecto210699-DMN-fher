@@ -1,43 +1,69 @@
 Dreamers.autoContenido("kimera", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
+    "https://www.youtube.com/watch?v=A34cDjfR6YE",
+    "https://www.instagram.com/reel/DhGTa8OvbkR/",
     "https://www.youtube.com/watch?v=3Ry2zgTs0MU",
+    "https://www.instagram.com/reel/DhD1D9avy4o/",
+    "https://www.instagram.com/reel/DhBQFxvvYph/"
+  ],
+  "reserva": [
     "https://www.instagram.com/reel/DgrMNDPMKyN/",
     "https://www.instagram.com/p/DgqON8NiVxt/",
     "https://www.instagram.com/reel/DghEuEMP7s1/",
-    "https://www.instagram.com/p/DgdWOsyEYdi/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/p/DgdWOsyEYdi/",
     "https://www.instagram.com/p/DgakI2InX9g/",
     "https://www.instagram.com/reel/DgQdq2YvDnZ/",
     "https://www.youtube.com/watch?v=ivLugKZK8Dk",
-    "https://www.instagram.com/reel/DgLpJFFvZ_j/",
-    "https://www.tiktok.com/@kimerasm/video/7711879654684069127",
-    "https://www.tiktok.com/@kimerasm/video/7711513714188504338",
-    "https://www.tiktok.com/@kimerasm/video/7711477824737103111",
-    "https://www.youtube.com/watch?v=-JGiNhICdXI"
+    "https://www.instagram.com/reel/DgLpJFFvZ_j/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=3Ry2zgTs0MU": 1262,
-    "https://www.youtube.com/watch?v=ivLugKZK8Dk": 16,
-    "https://www.youtube.com/watch?v=-JGiNhICdXI": 46,
-    "https://www.youtube.com/watch?v=lBpkpvIf0kE": 1486,
-    "https://www.youtube.com/watch?v=LPF0wzaw4_A": 1517
+    "https://www.youtube.com/watch?v=A34cDjfR6YE": 4327,
+    "https://www.youtube.com/watch?v=3Ry2zgTs0MU": 3149,
+    "https://www.youtube.com/watch?v=ivLugKZK8Dk": 17,
+    "https://www.youtube.com/watch?v=-JGiNhICdXI": 50
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=A34cDjfR6YE": "Xbox 360 ¿vale la pena? #xbox #xbox360 #gaming",
     "https://www.youtube.com/watch?v=3Ry2zgTs0MU": "LA MEJOR CONSOLA de 2026 #nintendo #nintendoswitch2 #switch2 #gaming",
     "https://www.youtube.com/watch?v=ivLugKZK8Dk": "NO COMPRES ESTÁ TARJETA GRÁFICA #pcgaming #pcgamer #gaming #nvidia #tarjetagráfica",
-    "https://www.youtube.com/watch?v=-JGiNhICdXI": "NO COMPRES la PS4 #playstation #playstation4 #ps4 #gaming",
-    "https://www.youtube.com/watch?v=lBpkpvIf0kE": "Steam deck ¿vale la pena? #steamdeck #steam #pcgaming #gaming",
-    "https://www.youtube.com/watch?v=LPF0wzaw4_A": "¿Cuál es el mejor juego? #gta #zelda #gaming #nintendo #playstation"
+    "https://www.youtube.com/watch?v=-JGiNhICdXI": "NO COMPRES la PS4 #playstation #playstation4 #ps4 #gaming"
   },
   "candidatas": [
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=A34cDjfR6YE",
+      "titulo": "Xbox 360 ¿vale la pena? #xbox #xbox360 #gaming",
+      "vistas": 4327,
+      "fecha": 1797616741
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhGTa8OvbkR/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797615351
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=3Ry2zgTs0MU",
       "titulo": "LA MEJOR CONSOLA de 2026 #nintendo #nintendoswitch2 #switch2 #gaming",
-      "vistas": 1262,
+      "vistas": 3149,
       "fecha": 1797538168
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhD1D9avy4o/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797532325
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhBQFxvvYph/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797445832
     },
     {
       "red": "instagram",
@@ -85,7 +111,7 @@ Dreamers.autoContenido("kimera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ivLugKZK8Dk",
       "titulo": "NO COMPRES ESTÁ TARJETA GRÁFICA #pcgaming #pcgamer #gaming #nvidia #tarjetagráfica",
-      "vistas": 16,
+      "vistas": 17,
       "fecha": 1795806823
     },
     {
@@ -120,7 +146,7 @@ Dreamers.autoContenido("kimera", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=-JGiNhICdXI",
       "titulo": "NO COMPRES la PS4 #playstation #playstation4 #ps4 #gaming",
-      "vistas": 46,
+      "vistas": 50,
       "fecha": 1795463303
     },
     {
@@ -283,34 +309,6 @@ Dreamers.autoContenido("kimera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793738079
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfLJ_ZuPOO5/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793483211
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=lBpkpvIf0kE",
-      "titulo": "Steam deck ¿vale la pena? #steamdeck #steam #pcgaming #gaming",
-      "vistas": 1486,
-      "fecha": 1793464155
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfDW3CyvM_L/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793221523
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=LPF0wzaw4_A",
-      "titulo": "¿Cuál es el mejor juego? #gta #zelda #gaming #nintendo #playstation",
-      "vistas": 1517,
-      "fecha": 1793212952
     }
   ]
 });

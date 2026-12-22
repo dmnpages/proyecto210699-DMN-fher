@@ -1,5 +1,5 @@
 Dreamers.autoContenido("tanooki", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
     "https://www.instagram.com/reel/Dgndkh1PYkc/",
     "https://www.instagram.com/reel/DgTkNedg7yU/",
@@ -19,14 +19,14 @@ Dreamers.autoContenido("tanooki", {
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=z9vqpZsKdNY": 1302,
-    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1243,
-    "https://www.youtube.com/watch?v=n5VQxdiDjX8": 522,
+    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1270,
+    "https://www.youtube.com/watch?v=n5VQxdiDjX8": 523,
     "https://www.youtube.com/watch?v=RPNDBNK4Nl4": 863,
     "https://www.youtube.com/watch?v=JazISX-sYQ0": 1587,
     "https://www.youtube.com/watch?v=7FoJHOFtl0s": 926,
     "https://www.youtube.com/watch?v=h2pn9WSojgc": 1532,
     "https://www.youtube.com/watch?v=Oz1IYMxYEG8": 1043,
-    "https://www.youtube.com/watch?v=_iwAZvPtB6o": 70,
+    "https://www.youtube.com/watch?v=_iwAZvPtB6o": 72,
     "https://www.youtube.com/watch?v=tKbVFrxhLFg": 488,
     "https://www.youtube.com/watch?v=F45HCzL6TNs": 1382,
     "https://www.youtube.com/watch?v=rAbR_is8_YA": 1384,
@@ -217,14 +217,14 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Oh0fRk6mfQk",
       "titulo": "Creen que Just Animations es mejor que Actions & Stuff? Cuentenme en los comentarios👀 #min",
-      "vistas": 1243,
+      "vistas": 1270,
       "fecha": 1791349887
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=n5VQxdiDjX8",
       "titulo": "Un pequeño edit de Union Latina❤️ #minecraft #minecraftedit #minecraftshorts #minecraftsmp",
-      "vistas": 522,
+      "vistas": 523,
       "fecha": 1785012902
     },
     {
@@ -266,7 +266,7 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_iwAZvPtB6o",
       "titulo": "Mi primer día en un Server Privado de Minecraft👀| 🏡 Union Latina EP. 1",
-      "vistas": 70,
+      "vistas": 72,
       "fecha": 1783551977
     },
     {

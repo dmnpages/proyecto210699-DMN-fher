@@ -1,5 +1,5 @@
 Dreamers.autoContenido("chriswolf", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
     "https://www.instagram.com/p/Dg_1ocrDfa2/",
     "https://www.instagram.com/reel/DgyzLleK1Xf/",
@@ -25,7 +25,7 @@ Dreamers.autoContenido("chriswolf", {
     "https://www.youtube.com/watch?v=P4qbCywulZk": 11,
     "https://www.youtube.com/watch?v=vJ9rKYi15m4": 340,
     "https://www.youtube.com/watch?v=h9izGCwhiP4": 28,
-    "https://www.youtube.com/watch?v=oPWhV7XM-tI": 374,
+    "https://www.youtube.com/watch?v=oPWhV7XM-tI": 376,
     "https://www.youtube.com/watch?v=tyhhIOioXzI": 272,
     "https://www.youtube.com/watch?v=fWc-OCDKfYc": 37,
     "https://www.youtube.com/watch?v=qD0_LfGfLHg": 41
@@ -202,7 +202,7 @@ Dreamers.autoContenido("chriswolf", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=oPWhV7XM-tI",
       "titulo": "Unboxing y Review | Teclado mecánico KOORUI MKC01",
-      "vistas": 374,
+      "vistas": 376,
       "fecha": 1747461964
     },
     {

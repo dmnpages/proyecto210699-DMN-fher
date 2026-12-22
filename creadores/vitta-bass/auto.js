@@ -1,5 +1,5 @@
 Dreamers.autoContenido("vitta-bass", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
     "https://www.youtube.com/watch?v=P2Iv2Tl2dfI",
     "https://www.tiktok.com/@vittamusic/video/7712272368671952180",
@@ -18,22 +18,22 @@ Dreamers.autoContenido("vitta-bass", {
     "https://www.tiktok.com/@vittamusic/video/7707486301158755591"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=P2Iv2Tl2dfI": 330,
-    "https://www.youtube.com/watch?v=A_PhfZHM9W0": 633,
-    "https://www.youtube.com/watch?v=_anYn9RoWoE": 516,
-    "https://www.youtube.com/watch?v=nYxXK0jzV98": 539,
-    "https://www.youtube.com/watch?v=-XmSWCewjE8": 1033,
+    "https://www.youtube.com/watch?v=P2Iv2Tl2dfI": 347,
+    "https://www.youtube.com/watch?v=A_PhfZHM9W0": 640,
+    "https://www.youtube.com/watch?v=_anYn9RoWoE": 520,
+    "https://www.youtube.com/watch?v=nYxXK0jzV98": 540,
+    "https://www.youtube.com/watch?v=-XmSWCewjE8": 1037,
     "https://www.youtube.com/watch?v=jwufJBJVf9k": 697,
-    "https://www.youtube.com/watch?v=5NJLk0k2CN4": 845,
-    "https://www.youtube.com/watch?v=SxqhXf53org": 591,
+    "https://www.youtube.com/watch?v=5NJLk0k2CN4": 848,
+    "https://www.youtube.com/watch?v=SxqhXf53org": 595,
     "https://www.youtube.com/watch?v=0cl7LEDuMU8": 351,
-    "https://www.youtube.com/watch?v=KMWjADUrh6c": 845,
-    "https://www.youtube.com/watch?v=_3OHjdG0bsU": 1563,
-    "https://www.youtube.com/watch?v=W8XVQTDnp5A": 971,
-    "https://www.youtube.com/watch?v=J_T1F_yUPUU": 237,
-    "https://www.youtube.com/watch?v=KxenH6pkdGc": 1636,
+    "https://www.youtube.com/watch?v=KMWjADUrh6c": 852,
+    "https://www.youtube.com/watch?v=_3OHjdG0bsU": 1566,
+    "https://www.youtube.com/watch?v=W8XVQTDnp5A": 972,
+    "https://www.youtube.com/watch?v=J_T1F_yUPUU": 239,
+    "https://www.youtube.com/watch?v=KxenH6pkdGc": 1637,
     "https://www.youtube.com/watch?v=nihlfhMA2QI": 1366,
-    "https://www.youtube.com/watch?v=I26XSpb2HI8": 222
+    "https://www.youtube.com/watch?v=I26XSpb2HI8": 224
   },
   "titulos": {
     "https://www.youtube.com/watch?v=P2Iv2Tl2dfI": "VITTA BASS -  BASS MATTA",
@@ -58,7 +58,7 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=P2Iv2Tl2dfI",
       "titulo": "VITTA BASS -  BASS MATTA",
-      "vistas": 330,
+      "vistas": 347,
       "fecha": 1796513017
     },
     {
@@ -177,7 +177,7 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=A_PhfZHM9W0",
       "titulo": "SNAY & VITTA : Good Life",
-      "vistas": 633,
+      "vistas": 640,
       "fecha": 1783094740
     },
     {
@@ -205,21 +205,21 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_anYn9RoWoE",
       "titulo": "VITTA BASS - Old  School",
-      "vistas": 516,
+      "vistas": 520,
       "fecha": 1757907354
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=nYxXK0jzV98",
       "titulo": "VITTA - Grime Nic",
-      "vistas": 539,
+      "vistas": 540,
       "fecha": 1753301927
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=-XmSWCewjE8",
       "titulo": "VITTA - Lollipop",
-      "vistas": 1033,
+      "vistas": 1037,
       "fecha": 1746045466
     },
     {
@@ -233,14 +233,14 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=5NJLk0k2CN4",
       "titulo": "EL SAMURAI DE 4 OJOS  ALBUM",
-      "vistas": 845,
+      "vistas": 848,
       "fecha": 1740540062
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=SxqhXf53org",
       "titulo": "Flow Kalari feat  Nachas & Lirrod #musica #musica #newmusic #trap #rap #hiphop #anime",
-      "vistas": 591,
+      "vistas": 595,
       "fecha": 1739932484
     },
     {
@@ -254,35 +254,35 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=KMWjADUrh6c",
       "titulo": "Dos tragos de ron ( lyric video )",
-      "vistas": 845,
+      "vistas": 852,
       "fecha": 1739316404
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_3OHjdG0bsU",
       "titulo": "Vitta & Shinekid - y si mañana no estoy? ( Oficial video )",
-      "vistas": 1563,
+      "vistas": 1566,
       "fecha": 1735583405
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=W8XVQTDnp5A",
       "titulo": "VITTA & GG  -  Doble GG",
-      "vistas": 971,
+      "vistas": 972,
       "fecha": 1730872806
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=J_T1F_yUPUU",
       "titulo": "VITTA - MOOD 3 ( video lírico)",
-      "vistas": 237,
+      "vistas": 239,
       "fecha": 1730419205
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=KxenH6pkdGc",
       "titulo": "VITTA - Ando 900 ( oficial video )",
-      "vistas": 1636,
+      "vistas": 1637,
       "fecha": 1724544006
     },
     {
@@ -296,19 +296,12 @@ Dreamers.autoContenido("vitta-bass", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=I26XSpb2HI8",
       "titulo": "VITTA - LOLLIPOP",
-      "vistas": 222,
+      "vistas": 224,
       "fecha": 1706853607
     },
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@vittamusic/video/254036624928628736",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=kcXzelN6EnY",
       "titulo": "",
       "vistas": null,
       "fecha": null
@@ -322,14 +315,21 @@ Dreamers.autoContenido("vitta-bass", {
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=8gpWke2z4Ks",
+      "url": "https://www.youtube.com/watch?v=kcXzelN6EnY",
       "titulo": "",
       "vistas": null,
       "fecha": null
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=AJU99EARIso",
+      "url": "https://www.youtube.com/watch?v=6Zq9l4Owdos",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=8gpWke2z4Ks",
       "titulo": "",
       "vistas": null,
       "fecha": null

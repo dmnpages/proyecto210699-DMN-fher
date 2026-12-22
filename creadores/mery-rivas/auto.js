@@ -1,21 +1,21 @@
 Dreamers.autoContenido("mery-rivas", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
     "https://www.instagram.com/p/DfsleLoM7wI/",
     "https://www.instagram.com/p/DfYnDDBvFnv/",
     "https://www.tiktok.com/@meryrivas18/video/7691159848779599122",
     "https://www.tiktok.com/@meryrivas18/video/7685183394539506951",
-    "https://www.instagram.com/reel/DhE5UwgPjfj/"
+    "https://www.instagram.com/reel/DhKC60_oVHJ/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DhImCSSB_9z/",
+    "https://www.instagram.com/p/DhHWSg4hEmR/",
+    "https://www.instagram.com/reel/DhE5UwgPjfj/",
     "https://www.instagram.com/reel/DhErOJKOQOv/",
     "https://www.instagram.com/reel/DhCILgTIM9I/",
     "https://www.instagram.com/p/DhBelnxzNmy/",
     "https://www.instagram.com/p/Dg_o57CCEjw/",
-    "https://www.instagram.com/reel/Dg9JMpnhEOC/",
-    "https://www.instagram.com/reel/Dg6QgqmobqR/",
-    "https://www.instagram.com/reel/Dg4J0pvBHwG/",
-    "https://www.instagram.com/reel/Dg32sJlOMfh/"
+    "https://www.instagram.com/reel/Dg9JMpnhEOC/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfsleLoM7wI/",
@@ -51,6 +51,27 @@ Dreamers.autoContenido("mery-rivas", {
       "titulo": "",
       "vistas": null,
       "fecha": 1789346196
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhKC60_oVHJ/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797740917
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhImCSSB_9z/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797692219
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhHWSg4hEmR/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797650409
     },
     {
       "red": "instagram",
@@ -282,27 +303,6 @@ Dreamers.autoContenido("mery-rivas", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794780872
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfxGiOWPJUb/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794756468
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfuTueUpYIr/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794662721
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DftPgTqB51H/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794626953
     }
   ]
 });

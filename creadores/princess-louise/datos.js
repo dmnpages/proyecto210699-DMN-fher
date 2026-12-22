@@ -8,6 +8,9 @@ Dreamers.talento({
   "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
+  "fotoPerfil": "foto-perfil.webp",
+  "posicionFotoPerfil": "50% 50%",
+  "fotoPerfilZoom": 1,
   "genero": "M",
   "nacimiento": "06-11",
   "categorias": [
@@ -18,12 +21,12 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/waifulouise?jplx=MThya3ZuZnZ6amV6YQ==",
-      "seguidores": "583"
+      "seguidores": "582"
     },
     {
       "plataforma": "TikTok",
       "enlace": "https://www.tiktok.com/@waifu_louise?_r=1&_t=ZS-9CJGlfYA7Mc",
-      "seguidores": "991"
+      "seguidores": "1K"
     }
   ],
   "formatos": [
@@ -33,8 +36,13 @@ Dreamers.talento({
     "Gaming",
     "Anime y cultura pop"
   ],
+  "galeria": [
+    {
+      "foto": "galeria-e5674238e7.webp"
+    }
+  ],
   "dato": {
-    "valor": "3.6K",
+    "valor": "3.7K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

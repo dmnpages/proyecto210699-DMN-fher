@@ -21,7 +21,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/meryrivas_space",
-      "seguidores": "926"
+      "seguidores": "925"
     },
     {
       "plataforma": "Facebook",
@@ -51,7 +51,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "142.6K",
+    "valor": "142.4K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

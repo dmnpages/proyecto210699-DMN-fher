@@ -1,35 +1,41 @@
 Dreamers.autoContenido("lady-donita", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
-    "https://www.instagram.com/p/DhD1ZSmOzei/",
+    "https://www.youtube.com/watch?v=0aF7ijtVdog",
+    "https://www.instagram.com/reel/DhJTJsgBXrs/",
+    "https://www.youtube.com/watch?v=-LIxScB5b6U",
+    "https://www.youtube.com/watch?v=cJl_lHRlbJM",
+    "https://www.instagram.com/p/DhD1ZSmOzei/"
+  ],
+  "reserva": [
     "https://www.instagram.com/reel/Dg_blLqPY6s/",
     "https://www.instagram.com/p/Dg82fCWR5ik/",
     "https://www.instagram.com/p/Dgx1XxyhdUn/",
-    "https://www.instagram.com/reel/Dgt0HojBxkT/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/reel/Dgt0HojBxkT/",
     "https://www.instagram.com/reel/DgttsYcAHUy/",
     "https://www.instagram.com/p/DgrAkTKBSAK/",
     "https://www.instagram.com/reel/DgodfthApm7/",
-    "https://www.instagram.com/p/DgnrTrQESnT/",
-    "https://www.instagram.com/reel/DglssWnB6BE/",
-    "https://www.youtube.com/watch?v=HKzLZDKOZ48",
-    "https://www.youtube.com/watch?v=CNaQReg1msg",
-    "https://www.youtube.com/watch?v=-rfgJGo-Dg4"
+    "https://www.instagram.com/p/DgnrTrQESnT/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=HKzLZDKOZ48": 1435,
-    "https://www.youtube.com/watch?v=CNaQReg1msg": 314,
+    "https://www.youtube.com/watch?v=0aF7ijtVdog": 89,
+    "https://www.youtube.com/watch?v=-LIxScB5b6U": 872,
+    "https://www.youtube.com/watch?v=cJl_lHRlbJM": 28,
+    "https://www.youtube.com/watch?v=HKzLZDKOZ48": 1464,
+    "https://www.youtube.com/watch?v=CNaQReg1msg": 342,
     "https://www.youtube.com/watch?v=-rfgJGo-Dg4": 1123,
-    "https://www.youtube.com/watch?v=vgqpg9kWXLQ": 17,
+    "https://www.youtube.com/watch?v=vgqpg9kWXLQ": 18,
     "https://www.youtube.com/watch?v=xBJpS79yZZw": 1081,
     "https://www.youtube.com/watch?v=jSk5j7znY6k": 3,
     "https://www.youtube.com/watch?v=KzVji1wR3ew": 1626,
     "https://www.youtube.com/watch?v=AephNdU69tI": 538,
     "https://www.youtube.com/watch?v=Vh4h8KE6xB4": 1778,
-    "https://www.youtube.com/watch?v=AcAoVECFwO8": 541
+    "https://www.youtube.com/watch?v=AcAoVECFwO8": 1485
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=0aF7ijtVdog": "Mundo Gamer Showcase está por comenzar| Juegos Indies| !discord @mundogamertv",
+    "https://www.youtube.com/watch?v=-LIxScB5b6U": "Continuando con las flipantes aventuras del niño elfo",
+    "https://www.youtube.com/watch?v=cJl_lHRlbJM": "Continuando con las flipantes aventuras del niño elfo",
     "https://www.youtube.com/watch?v=HKzLZDKOZ48": "¡TODAS las recompensas de WoW Relatos!",
     "https://www.youtube.com/watch?v=CNaQReg1msg": "TODAS las recompensas de WOW:Relatos| Monedas, mejoras, monturas y más",
     "https://www.youtube.com/watch?v=-rfgJGo-Dg4": "Continuando con las flipantes aventuras del niño elfo",
@@ -42,6 +48,34 @@ Dreamers.autoContenido("lady-donita", {
     "https://www.youtube.com/watch?v=AcAoVECFwO8": "¿Cómo empezar a jugar WOW: RELATOS? | Guía para principiantes"
   },
   "candidatas": [
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=0aF7ijtVdog",
+      "titulo": "Mundo Gamer Showcase está por comenzar| Juegos Indies| !discord @mundogamertv",
+      "vistas": 89,
+      "fecha": 1797748887
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhJTJsgBXrs/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797715873
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=-LIxScB5b6U",
+      "titulo": "Continuando con las flipantes aventuras del niño elfo",
+      "vistas": 872,
+      "fecha": 1797711699
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=cJl_lHRlbJM",
+      "titulo": "Continuando con las flipantes aventuras del niño elfo",
+      "vistas": 28,
+      "fecha": 1797658415
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DhD1ZSmOzei/",
@@ -116,14 +150,14 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=HKzLZDKOZ48",
       "titulo": "¡TODAS las recompensas de WoW Relatos!",
-      "vistas": 1435,
+      "vistas": 1464,
       "fecha": 1796520384
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=CNaQReg1msg",
       "titulo": "TODAS las recompensas de WOW:Relatos| Monedas, mejoras, monturas y más",
-      "vistas": 314,
+      "vistas": 342,
       "fecha": 1796516290
     },
     {
@@ -137,7 +171,7 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=vgqpg9kWXLQ",
       "titulo": "Continuando con las flipantes aventuras del niño elfo",
-      "vistas": 17,
+      "vistas": 18,
       "fecha": 1796447749
     },
     {
@@ -207,7 +241,7 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=AcAoVECFwO8",
       "titulo": "¿Cómo empezar a jugar WOW: RELATOS? | Guía para principiantes",
-      "vistas": 541,
+      "vistas": 1485,
       "fecha": 1796240438
     },
     {
@@ -293,34 +327,6 @@ Dreamers.autoContenido("lady-donita", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795724748
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@ladydonita/video/7711971037675621640",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795583180
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DgJvMLURWwo/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795583090
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfyW72cB02N/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794798621
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DVD-rv6gD0L/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1771767566
     }
   ]
 });

@@ -1,44 +1,44 @@
 Dreamers.autoContenido("dragonxlr", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
     "https://www.twitch.tv/dragonxlrgames",
+    "https://www.youtube.com/watch?v=Y60qHNJCWMg",
     "https://www.instagram.com/reel/Dg_l1_Ftyc8/",
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8",
-    "https://www.instagram.com/p/Dgf69OXNICb/",
-    "https://www.instagram.com/p/Dgd4jTmsyBR/"
+    "https://www.instagram.com/p/Dgf69OXNICb/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/Dgd4jTmsyBR/",
     "https://www.instagram.com/p/DgdbhvqtVHS/",
     "https://www.instagram.com/p/DgajHAEtf_L/",
     "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
     "https://www.instagram.com/reel/DgXLQc0tGEp/",
     "https://www.instagram.com/reel/DgPWpo2Nfj2/",
     "https://www.instagram.com/p/DgOhxojGMd0/",
-    "https://www.instagram.com/reel/DgLeX2ktGU3/",
-    "https://www.youtube.com/watch?v=z9jiOFx5qfA"
+    "https://www.instagram.com/reel/DgLeX2ktGU3/"
   ],
   "fijados": [
     "https://www.twitch.tv/dragonxlrgames"
   ],
   "vistas": {
+    "https://www.youtube.com/watch?v=Y60qHNJCWMg": 8,
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8": 145,
-    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 39,
-    "https://www.youtube.com/watch?v=z9jiOFx5qfA": 1167,
+    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 38,
+    "https://www.youtube.com/watch?v=z9jiOFx5qfA": 1168,
     "https://www.youtube.com/watch?v=sAM4NgS3JZo": 918,
-    "https://www.youtube.com/watch?v=qOveUdASfQA": 6,
+    "https://www.youtube.com/watch?v=qOveUdASfQA": 7,
     "https://www.youtube.com/watch?v=RCIVrKhw_ms": 44,
-    "https://www.youtube.com/watch?v=rfpmqJKSero": 36,
-    "https://www.youtube.com/watch?v=mW3Vwoxma6M": 7
+    "https://www.youtube.com/watch?v=rfpmqJKSero": 36
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=Y60qHNJCWMg": "Jugando resident evil village #residentvillage   #suscribete like",
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8": "Five night at Freddy's parte 1 #fivenightsatfreddys  #suscribete #like",
     "https://www.youtube.com/watch?v=1HhK0nV_MZ8": "¡Mike Leal nos cuenta qué piensa de Nicaragua y cuál ha sido su personaje más difícil! #Mi",
     "https://www.youtube.com/watch?v=z9jiOFx5qfA": "Juego favorito y personaje favorito bega fest 2026 #geek #gaming #nicaragua",
     "https://www.youtube.com/watch?v=sAM4NgS3JZo": "Nacatamaland Nostalgia #minecraft #nicandzoe #nostalgia #Dragonxlr #sérieminecraft",
     "https://www.youtube.com/watch?v=qOveUdASfQA": "relax",
     "https://www.youtube.com/watch?v=RCIVrKhw_ms": "Probando outlast parte 9 #outlast #suscribete #like",
-    "https://www.youtube.com/watch?v=rfpmqJKSero": "Jugando fort #fortnite  #suscribete like",
-    "https://www.youtube.com/watch?v=mW3Vwoxma6M": "Fortnite #outlast #suscribete #like"
+    "https://www.youtube.com/watch?v=rfpmqJKSero": "Jugando fort #fortnite  #suscribete like"
   },
   "candidatas": [
     {
@@ -47,6 +47,13 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "",
       "vistas": null,
       "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Y60qHNJCWMg",
+      "titulo": "Jugando resident evil village #residentvillage   #suscribete like",
+      "vistas": 8,
+      "fecha": 1797708089
     },
     {
       "red": "instagram",
@@ -94,7 +101,7 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
       "titulo": "¡Mike Leal nos cuenta qué piensa de Nicaragua y cuál ha sido su personaje más difícil! #Mi",
-      "vistas": 39,
+      "vistas": 38,
       "fecha": 1796035172
     },
     {
@@ -129,7 +136,7 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=z9jiOFx5qfA",
       "titulo": "Juego favorito y personaje favorito bega fest 2026 #geek #gaming #nicaragua",
-      "vistas": 1167,
+      "vistas": 1168,
       "fecha": 1795641001
     },
     {
@@ -297,7 +304,7 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=qOveUdASfQA",
       "titulo": "relax",
-      "vistas": 6,
+      "vistas": 7,
       "fecha": 1792245184
     },
     {
@@ -313,13 +320,6 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "Jugando fort #fortnite  #suscribete like",
       "vistas": 36,
       "fecha": 1791395168
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=mW3Vwoxma6M",
-      "titulo": "Fortnite #outlast #suscribete #like",
-      "vistas": 7,
-      "fecha": 1791388698
     }
   ]
 });

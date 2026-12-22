@@ -1,5 +1,5 @@
 Dreamers.autoContenido("cordobita", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
     "https://www.instagram.com/p/Dg3xauKxFjL/",
     "https://www.instagram.com/reel/Dg3wMiDx-x1/",

@@ -1,40 +1,41 @@
 Dreamers.autoContenido("elmonshe", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
+    "https://www.instagram.com/reel/DhMWNmLOCuE/",
+    "https://www.youtube.com/watch?v=cN9CAfwQNa0",
+    "https://www.instagram.com/reel/DhJ1ckNRZ7o/",
     "https://www.youtube.com/watch?v=BwaNZZjClK4",
+    "https://www.instagram.com/reel/DhEt3QBuXZ-/"
+  ],
+  "reserva": [
     "https://www.youtube.com/watch?v=CjBvAU3_PiE",
     "https://www.instagram.com/p/Dg89rVxx1Ss/",
     "https://www.instagram.com/p/Dg6VTlUxbq1/",
-    "https://www.instagram.com/reel/Dg32zqdxDpr/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/reel/Dg32zqdxDpr/",
     "https://www.youtube.com/watch?v=XEu6IIe0Mdc",
     "https://www.instagram.com/reel/Dg1P5swuHff/",
     "https://www.instagram.com/reel/DgyWKSWRthi/",
-    "https://www.instagram.com/reel/Dgxok7pRCKt/",
-    "https://www.instagram.com/reel/DgwYyEOxgn1/",
-    "https://www.instagram.com/reel/DgwBVTjx5di/",
-    "https://www.youtube.com/watch?v=xohZ6q944Rk",
-    "https://www.instagram.com/reel/DgtP7rMOIwX/"
+    "https://www.instagram.com/reel/Dgxok7pRCKt/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=BwaNZZjClK4": 1103,
-    "https://www.youtube.com/watch?v=CjBvAU3_PiE": 1226,
+    "https://www.youtube.com/watch?v=cN9CAfwQNa0": 211,
+    "https://www.youtube.com/watch?v=BwaNZZjClK4": 1779,
+    "https://www.youtube.com/watch?v=CjBvAU3_PiE": 1229,
     "https://www.youtube.com/watch?v=XEu6IIe0Mdc": 1289,
-    "https://www.youtube.com/watch?v=xohZ6q944Rk": 3016,
+    "https://www.youtube.com/watch?v=xohZ6q944Rk": 3018,
     "https://www.youtube.com/watch?v=Qer44wlp90E": 1653,
     "https://www.youtube.com/watch?v=0Qz6-NSd9Gs": 8390,
     "https://www.youtube.com/watch?v=G8LsvLJjmFw": 1296,
     "https://www.youtube.com/watch?v=RMpalIx4WNg": 1275,
-    "https://www.youtube.com/watch?v=FLBd3KOKU8g": 986,
-    "https://www.youtube.com/watch?v=P_NtkW_KnSY": 1424,
-    "https://www.youtube.com/watch?v=oZz3HSTnfFs": 1352,
-    "https://www.youtube.com/watch?v=p3ujxiYGp-Q": 1943,
-    "https://www.youtube.com/watch?v=0JAYUQJs1VA": 1366,
-    "https://www.youtube.com/watch?v=bb5vnpCDSS4": 1204,
-    "https://www.youtube.com/watch?v=Q7rJwvN7ToU": 279
+    "https://www.youtube.com/watch?v=FLBd3KOKU8g": 988,
+    "https://www.youtube.com/watch?v=P_NtkW_KnSY": 1427,
+    "https://www.youtube.com/watch?v=oZz3HSTnfFs": 1354,
+    "https://www.youtube.com/watch?v=p3ujxiYGp-Q": 1966,
+    "https://www.youtube.com/watch?v=0JAYUQJs1VA": 1372,
+    "https://www.youtube.com/watch?v=bb5vnpCDSS4": 1204
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=cN9CAfwQNa0": "POV ESCUCHAS EL TEMA PRINCIPAL DE STRANGER THAN HEAVEN🔥🤑 #strangerthanheaven #sega #ado #s",
     "https://www.youtube.com/watch?v=BwaNZZjClK4": "ALERTA DE SPOILERS DE AVENGERS DOOMSDAY🔥😱#humor #comedia #spoilers #avengers #doomsday #vi",
     "https://www.youtube.com/watch?v=CjBvAU3_PiE": "TE ESTAN OLVIDANDO AMIGO MIO 😢 #padoru #navidad #memes #anime #humor #comedia #otakus",
     "https://www.youtube.com/watch?v=XEu6IIe0Mdc": "PORQUE EL PRESIDENTE DE ESTADOS UNIDOS ES MALO EN LAS OBRAS?🤣 #humor #comedia #jojos #anim",
@@ -48,22 +49,49 @@ Dreamers.autoContenido("elmonshe", {
     "https://www.youtube.com/watch?v=oZz3HSTnfFs": "LE METIERON MAGIA A MI NINTENDO 3DS😱 #nintendo #nintendo3ds #3ds #humor #gracioso",
     "https://www.youtube.com/watch?v=p3ujxiYGp-Q": "HAN VISTO CANTAR A GOJO CANTAR LA GATA BAJO LA LLUVIA GENTE?😭🔥🔥 #gojo #anime #jujutsukaise",
     "https://www.youtube.com/watch?v=0JAYUQJs1VA": "MI EXPERIENCIA EN LA TSUNAMI FEST 2026 #doblaje #anime #convencion #expo",
-    "https://www.youtube.com/watch?v=bb5vnpCDSS4": "GTA6 NOMINADO A GOTY ANTES DE QUE HAYA SALIDO??? 😱 #humor #gta6 #zelda #goty #2026 #gracio",
-    "https://www.youtube.com/watch?v=Q7rJwvN7ToU": "no olvidar tremendo clip JAJAJA #clips #envivo #hollowknight #hollowknightsilksong #humo#v"
+    "https://www.youtube.com/watch?v=bb5vnpCDSS4": "GTA6 NOMINADO A GOTY ANTES DE QUE HAYA SALIDO??? 😱 #humor #gta6 #zelda #goty #2026 #gracio"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhMWNmLOCuE/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797818141
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=cN9CAfwQNa0",
+      "titulo": "POV ESCUCHAS EL TEMA PRINCIPAL DE STRANGER THAN HEAVEN🔥🤑 #strangerthanheaven #sega #ado #s",
+      "vistas": 211,
+      "fecha": 1797797734
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhJ1ckNRZ7o/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797733853
+    },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=BwaNZZjClK4",
       "titulo": "ALERTA DE SPOILERS DE AVENGERS DOOMSDAY🔥😱#humor #comedia #spoilers #avengers #doomsday #vi",
-      "vistas": 1103,
+      "vistas": 1779,
       "fecha": 1797562410
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhEt3QBuXZ-/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797562105
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=CjBvAU3_PiE",
       "titulo": "TE ESTAN OLVIDANDO AMIGO MIO 😢 #padoru #navidad #memes #anime #humor #comedia #otakus",
-      "vistas": 1226,
+      "vistas": 1229,
       "fecha": 1797302454
     },
     {
@@ -133,7 +161,7 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=xohZ6q944Rk",
       "titulo": "POV NO APRENDES DE TUS ERRORES (EDICION HOLLOW KNIGHT SILKSONG) #pov #silksong #humor #hol",
-      "vistas": 3016,
+      "vistas": 3018,
       "fecha": 1796776232
     },
     {
@@ -224,14 +252,14 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=FLBd3KOKU8g",
       "titulo": "MEJORES MOMENTOS JUGANDO ZELDA OCARINA OF TIME REMAKE EN VIVO #envivo #mejoresmomentos #ze",
-      "vistas": 986,
+      "vistas": 988,
       "fecha": 1796331350
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=P_NtkW_KnSY",
       "titulo": "NO, SAL DE MI CABEZA YA ME HABIA LIBRADO TE TI AAAAAH 😭#anime #viral #humor #otaku #memes",
-      "vistas": 1424,
+      "vistas": 1427,
       "fecha": 1796287271
     },
     {
@@ -245,7 +273,7 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=oZz3HSTnfFs",
       "titulo": "LE METIERON MAGIA A MI NINTENDO 3DS😱 #nintendo #nintendo3ds #3ds #humor #gracioso",
-      "vistas": 1352,
+      "vistas": 1354,
       "fecha": 1795385368
     },
     {
@@ -259,7 +287,7 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=p3ujxiYGp-Q",
       "titulo": "HAN VISTO CANTAR A GOJO CANTAR LA GATA BAJO LA LLUVIA GENTE?😭🔥🔥 #gojo #anime #jujutsukaise",
-      "vistas": 1943,
+      "vistas": 1966,
       "fecha": 1795125147
     },
     {
@@ -273,7 +301,7 @@ Dreamers.autoContenido("elmonshe", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=0JAYUQJs1VA",
       "titulo": "MI EXPERIENCIA EN LA TSUNAMI FEST 2026 #doblaje #anime #convencion #expo",
-      "vistas": 1366,
+      "vistas": 1372,
       "fecha": 1795048742
     },
     {
@@ -303,34 +331,6 @@ Dreamers.autoContenido("elmonshe", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794805553
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DfxfiL8FsTJ/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794769575
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DftBt_EOCQo/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794619725
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Q7rJwvN7ToU",
-      "titulo": "no olvidar tremendo clip JAJAJA #clips #envivo #hollowknight #hollowknightsilksong #humo#v",
-      "vistas": 279,
-      "fecha": 1794611275
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DckeBBfuvJT/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1787890120
     }
   ]
 });

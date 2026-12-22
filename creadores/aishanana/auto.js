@@ -1,5 +1,5 @@
 Dreamers.autoContenido("aishanana", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
     "https://www.instagram.com/p/DhCg-QRoHyWPG4fbAy7BmYtBO1vkSWSQwcIZ1Y0/",
     "https://www.tiktok.com/@aishananaaa/video/7710729836808998165",

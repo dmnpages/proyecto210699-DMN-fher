@@ -1,23 +1,37 @@
 Dreamers.autoContenido("sniva", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "elegidos": [
+    "https://www.instagram.com/p/DhHascwOtAR/",
+    "https://www.instagram.com/reel/DhF5fTsIuMh/",
     "https://www.instagram.com/reel/DhEZVejhjbk/",
     "https://www.instagram.com/p/Dg-ncvQov1g/",
-    "https://www.instagram.com/p/Dg8Z-0fEsPi/",
-    "https://www.instagram.com/reel/Dg8Ea52SVyf/",
-    "https://www.instagram.com/reel/Dgp5ZlvIKFc/"
+    "https://www.instagram.com/p/Dg8Z-0fEsPi/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dg8Ea52SVyf/",
+    "https://www.instagram.com/reel/Dgp5ZlvIKFc/",
     "https://www.instagram.com/reel/DgVg847oKV-/",
     "https://www.instagram.com/reel/DgN-o-QIFAT/",
     "https://www.instagram.com/p/DgISwyJo322/",
     "https://www.tiktok.com/@sniva2509/video/7711431005600648469",
     "https://www.tiktok.com/@sniva2509/video/7710285493736312085",
-    "https://www.tiktok.com/@sniva2509/video/7709945354648603925",
-    "https://www.instagram.com/reel/Df7rLRzo4AF/",
-    "https://www.instagram.com/p/Df3r5lBunZd/"
+    "https://www.tiktok.com/@sniva2509/video/7709945354648603925"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhHascwOtAR/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797652719
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhF5fTsIuMh/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797601755
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhEZVejhjbk/",
@@ -283,20 +297,6 @@ Dreamers.autoContenido("sniva", {
       "titulo": "",
       "vistas": null,
       "fecha": 1790630162
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DdzPGOFonTw/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790533099
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Ddjx_4eIaNN/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790014526
     }
   ]
 });
