@@ -1,21 +1,21 @@
 Dreamers.autoContenido("startter-gamers", {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.twitch.tv/starttergamers",
     "https://www.facebook.com/reel/2324700334988065/",
-    "https://www.instagram.com/reel/DhAzx4FxcNq/",
-    "https://www.instagram.com/p/Dg_WsGMFGlq/",
-    "https://www.instagram.com/reel/Dg-sp4thcRU/"
+    "https://www.instagram.com/p/DhQkXB0x5n5/",
+    "https://www.instagram.com/reel/DhQZZIeRwt2/",
+    "https://www.instagram.com/p/DhQV-UUHL6M/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DhHO1ItpB0D/",
+    "https://www.instagram.com/reel/DhAzx4FxcNq/",
+    "https://www.instagram.com/p/Dg_WsGMFGlq/",
+    "https://www.instagram.com/reel/Dg-sp4thcRU/",
     "https://www.instagram.com/reel/Dg8APGKRu7j/",
     "https://www.instagram.com/reel/Dg3-n_VvfiX/",
     "https://www.youtube.com/watch?v=jOBdtMDs26s",
-    "https://www.instagram.com/reel/Dg0-JUmO6qA/",
-    "https://www.instagram.com/reel/DgzovYZAR1m/",
-    "https://www.instagram.com/reel/DgzoD5ohCVs/",
-    "https://www.instagram.com/reel/DgyOcaKzwCU/",
-    "https://www.youtube.com/watch?v=r_VDXWiwKKY"
+    "https://www.instagram.com/reel/Dg0-JUmO6qA/"
   ],
   "fijados": [
     "https://www.twitch.tv/starttergamers",
@@ -52,6 +52,34 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": 5,
       "fecha": null
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhQkXB0x5n5/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797959776
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhQZZIeRwt2/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797954026
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhQV-UUHL6M/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797952233
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhHO1ItpB0D/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797646498
     },
     {
       "red": "instagram",
@@ -290,34 +318,6 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795125375
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7709232325824875797",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794945524
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df2pPPHB8lS/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794942435
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/Df1GTNTpY5A/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794890563
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df1B49_tyED/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794888251
     }
   ]
 });

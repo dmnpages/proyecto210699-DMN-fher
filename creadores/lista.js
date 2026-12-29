@@ -63,7 +63,14 @@ Dreamers.listaTalentos = [
   "elmonshe",
   "jade-roas",
   "tio-jesfry",
+<<<<<<< HEAD
   "ashlys21",
   "fherrera14",
   "ladelapar"
+=======
+  "shizuku",
+  "jade-roas",
+  "ladelapar",
+  "fherrera14"
+>>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
 ];

@@ -25,7 +25,11 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/miacano202005",
+<<<<<<< HEAD
       "seguidores": "554"
+=======
+      "seguidores": "561"
+>>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
     },
     {
       "plataforma": "Facebook",
@@ -42,7 +46,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "23K",
+    "valor": "23.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

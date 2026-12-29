@@ -27,12 +27,16 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@marmotageek",
+<<<<<<< HEAD
       "seguidores": "380"
+=======
+      "seguidores": "387"
+>>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
     },
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/marmotageek/",
-      "seguidores": "797"
+      "seguidores": "802"
     },
     {
       "plataforma": "Facebook",

@@ -10,9 +10,14 @@ Dreamers.talento({
     "posicion": "57.0% 48.7%",
     "zoom": 1.32
   },
+<<<<<<< HEAD
   "posicionFoto": "50% 54.375%",
   "fotoZoom": 1.28,
   "genero": "H",
+=======
+  "posicionFoto": "50.66667556762695% 48.66667175292969%",
+  "fotoZoom": 1.3200000000000003,
+>>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
   "nacimiento": "06-21",
   "categorias": [
     "Streamer",
@@ -62,5 +67,7 @@ Dreamers.talento({
     "valor": "8.2K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": []
+  "frames": [],
+  "genero": "H",
+  "lugar": 68
 });

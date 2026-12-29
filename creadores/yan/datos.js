@@ -25,7 +25,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/yanfluu",
-      "seguidores": "102"
+      "seguidores": "103"
     }
   ],
   "formatos": [
@@ -38,7 +38,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "2.3M",
+    "valor": "2.4M",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

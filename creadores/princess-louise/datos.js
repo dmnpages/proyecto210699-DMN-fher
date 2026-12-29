@@ -8,6 +8,9 @@ Dreamers.talento({
   "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
+  "fotoPerfil": "foto-perfil.webp",
+  "posicionFotoPerfil": "50% 50%",
+  "fotoPerfilZoom": 1,
   "genero": "M",
   "nacimiento": "06-11",
   "categorias": [
@@ -18,23 +21,38 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/waifulouise?jplx=MThya3ZuZnZ6amV6YQ==",
+<<<<<<< HEAD
       "seguidores": "584"
+=======
+      "seguidores": "582"
+>>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
     },
     {
       "plataforma": "TikTok",
       "enlace": "https://www.tiktok.com/@waifu_louise?_r=1&_t=ZS-9CJGlfYA7Mc",
+<<<<<<< HEAD
       "seguidores": "997"
+=======
+      "seguidores": "1K"
+>>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
     }
   ],
   "formatos": [
-    "Videos cortos"
+    "Videos cortos",
+    "Música"
   ],
   "ideal": [
     "Gaming",
-    "Anime y cultura pop"
+    "Anime y cultura pop",
+    "Musicales"
+  ],
+  "galeria": [
+    {
+      "foto": "galeria-e5674238e7.webp"
+    }
   ],
   "dato": {
-    "valor": "3.6K",
+    "valor": "3.7K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

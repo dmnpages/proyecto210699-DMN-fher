@@ -21,7 +21,11 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@rvkaru",
+<<<<<<< HEAD
       "seguidores": "640"
+=======
+      "seguidores": "635"
+>>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
     },
     {
       "plataforma": "Tiktok",
