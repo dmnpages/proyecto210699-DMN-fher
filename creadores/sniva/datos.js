@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Sniva",
   "ciudad": "Granada",
-  "seguidores": "15.9K",
+  "seguidores": "16.1K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -29,7 +29,7 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/sniva1825",
-      "seguidores": "14K",
+      "seguidores": "14.2K",
       "clave": true
     },
     {

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("tio-jesfry", {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/reel/DgdXG-VJbfh/",
     "https://www.youtube.com/watch?v=LSbjYYcYBlQ",
@@ -233,13 +233,6 @@ Dreamers.autoContenido("tio-jesfry", {
       "fecha": 1775455145
     },
     {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@jesfry42/video/7365488490777904170",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1714911426
-    },
-    {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=VaQ7W9OEfUk",
       "titulo": "",
@@ -319,6 +312,13 @@ Dreamers.autoContenido("tio-jesfry", {
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=qxpJtTsRnso",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=say6TqP-Rz8",
       "titulo": "",
       "vistas": null,
       "fecha": null

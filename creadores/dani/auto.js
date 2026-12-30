@@ -1,37 +1,23 @@
 Dreamers.autoContenido("dani", {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-22",
   "elegidos": [
-    "https://www.instagram.com/p/Dhbsl5GG9EV/",
-    "https://www.instagram.com/p/DhRac5QG0xs/",
     "https://www.instagram.com/reel/DhPJHk2C-6D/",
     "https://www.instagram.com/p/DhGcZXzG-lV/",
-    "https://www.instagram.com/p/Dg_XNxXCFmW/"
+    "https://www.instagram.com/p/Dg_XNxXCFmW/",
+    "https://www.instagram.com/reel/Dg0zkH3iGNI/",
+    "https://www.instagram.com/p/Dgz7Jx-G4E6/"
   ],
   "reserva": [
-    "https://www.instagram.com/reel/Dg0zkH3iGNI/",
-    "https://www.instagram.com/p/Dgz7Jx-G4E6/",
     "https://www.instagram.com/p/DfyLfPQG8Ev/",
     "https://www.instagram.com/p/DfQKFysm30C/",
     "https://www.instagram.com/p/DfP5VALG45Y/",
     "https://www.instagram.com/p/Dea4V9YkW2u/",
     "https://www.instagram.com/p/Dc77zWBDv7n/",
-    "https://www.instagram.com/reel/Dc2HinYiQfC/"
+    "https://www.instagram.com/reel/Dc2HinYiQfC/",
+    "https://www.instagram.com/p/DcsbwHxjmc0/",
+    "https://www.instagram.com/p/DYs1zZnG0QV/"
   ],
   "candidatas": [
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/Dhbsl5GG9EV/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1798333191
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DhRac5QG0xs/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1797988136
-    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhPJHk2C-6D/",
@@ -150,13 +136,6 @@ Dreamers.autoContenido("dani", {
       "titulo": "",
       "vistas": null,
       "fecha": 1771719229
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@dani_nininini/video/7035014804507853830",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1637967025
     }
   ]
 });

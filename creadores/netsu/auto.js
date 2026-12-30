@@ -1,44 +1,31 @@
 Dreamers.autoContenido("netsu", {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-22",
   "elegidos": [
-    "https://www.instagram.com/p/DhW_UJBA8XZ/",
-    "https://www.instagram.com/p/DhWd8FgAjI1/",
-    "https://www.instagram.com/reel/DhRZGRJhLJK/",
     "https://www.instagram.com/reel/DhE4sGVBuGC/",
-    "https://www.instagram.com/p/DhD1ZSmOzei/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/p/DhD1ZSmOzei/",
     "https://www.instagram.com/reel/DhCVmC0BF2n/",
     "https://www.instagram.com/reel/Dgy6_QUtAQD/",
-    "https://www.instagram.com/p/Dgx03WxhQyH/",
+    "https://www.instagram.com/p/Dgx03WxhQyH/"
+  ],
+  "reserva": [
     "https://www.instagram.com/reel/Dgv8FMOOR5D/",
     "https://www.instagram.com/reel/DgttsYcAHUy/",
     "https://www.instagram.com/reel/DgiZMX3Bujy/",
     "https://www.instagram.com/p/Dgd6nIXDehl/",
-    "https://www.instagram.com/reel/Dgde-auBqKL/"
+    "https://www.instagram.com/reel/Dgde-auBqKL/",
+    "https://www.instagram.com/reel/DgbgbtON3c-/",
+    "https://www.instagram.com/p/DgZHkW0ggPz/",
+    "https://www.instagram.com/reel/DgWmxKQhsO2/"
   ],
+  "vistas": {
+    "https://www.youtube.com/watch?v=hGxf1zdAPm4": 567,
+    "https://www.youtube.com/watch?v=e2GmwKjxfZY": 559
+  },
+  "titulos": {
+    "https://www.youtube.com/watch?v=hGxf1zdAPm4": "Lanzamientos mas importantes de Nintendo Switch en 2025. #nintedoswitch #2025 #juegos",
+    "https://www.youtube.com/watch?v=e2GmwKjxfZY": "Ya es oficial, Nintendo Switch 2 ha sido revelada. #nintedoswitch  #nintendoswitch2"
+  },
   "candidatas": [
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DhW_UJBA8XZ/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1798175235
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DhWd8FgAjI1/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1798157736
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DhRZGRJhLJK/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1797987426
-    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhE4sGVBuGC/",
@@ -297,6 +284,27 @@ Dreamers.autoContenido("netsu", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794539864
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DHVGIStupVe/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1742277124
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=hGxf1zdAPm4",
+      "titulo": "Lanzamientos mas importantes de Nintendo Switch en 2025. #nintedoswitch #2025 #juegos",
+      "vistas": 567,
+      "fecha": 1737057805
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=e2GmwKjxfZY",
+      "titulo": "Ya es oficial, Nintendo Switch 2 ha sido revelada. #nintedoswitch  #nintendoswitch2",
+      "vistas": 559,
+      "fecha": 1737051671
     }
   ]
 });

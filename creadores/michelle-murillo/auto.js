@@ -1,79 +1,26 @@
 Dreamers.autoContenido("michelle-murillo", {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-22",
   "elegidos": [
-    "https://www.instagram.com/reel/Dhi0cdkvViD/",
-    "https://www.instagram.com/reel/Dhe05TBvkcx/",
-    "https://www.instagram.com/reel/DhetJBvvvkM/",
-    "https://www.instagram.com/reel/Dhb3ulDPK1R/",
-    "https://www.instagram.com/reel/DhZOmhAP3Et/"
-  ],
-  "reserva": [
-    "https://www.instagram.com/reel/DhUkqahxSJ8/",
-    "https://www.instagram.com/reel/DhTb29UvVKk/",
-    "https://www.instagram.com/reel/DhS8_Ebu3jT/",
     "https://www.instagram.com/reel/DhOq5pjPKOV/",
     "https://www.instagram.com/reel/DhJvc3jv2m9/",
     "https://www.instagram.com/p/DhD1Xrzo92l/",
     "https://www.instagram.com/p/DhDd5N6my2D/",
     "https://www.instagram.com/p/DhCYTHum48G/"
   ],
+  "reserva": [
+    "https://www.instagram.com/p/DhCYFpHm5SF/",
+    "https://www.instagram.com/p/DhCXeGSm-o0/",
+    "https://www.instagram.com/p/DhCW4l_G-U2/",
+    "https://www.instagram.com/p/DhCWIP2kcnB/",
+    "https://www.instagram.com/reel/DhCQjNuRY_P/",
+    "https://www.instagram.com/reel/Dg_86DFvfsB/",
+    "https://www.instagram.com/reel/Dg3g4u7vWLm/",
+    "https://www.instagram.com/reel/Dg3HgU4vz12/"
+  ],
+  "vistas": {
+    "https://www.tiktok.com/@micheladamiaw/video/7711795213500452104": 335
+  },
   "candidatas": [
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dhi0cdkvViD/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1798572189
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dhe05TBvkcx/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1798438207
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DhetJBvvvkM/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1798434142
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dhb3ulDPK1R/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1798339029
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DhZOmhAP3Et/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1798250358
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DhUkqahxSJ8/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1798094152
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DhTb29UvVKk/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1798055982
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DhS8_Ebu3jT/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1798039796
-    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhOq5pjPKOV/",
@@ -297,6 +244,62 @@ Dreamers.autoContenido("michelle-murillo", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795979353
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgVi4enPYq5/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795979290
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgN2o0Uzq81/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795721212
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgN0kuhvZfz/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795720130
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@micheladamiaw/video/7711795213500452104",
+      "titulo": "",
+      "vistas": 335,
+      "fecha": 1795542243
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgGZsstPD-W/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795471158
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgDvSJTvPiQ/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795381812
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgBJwrYvr99/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795295030
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Df8YscWP9Ki/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795135088
     }
   ]
 });

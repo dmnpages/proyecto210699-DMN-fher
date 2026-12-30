@@ -1,5 +1,5 @@
 Dreamers.autoContenido("cordobita", {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.instagram.com/p/Dg3xauKxFjL/",
     "https://www.instagram.com/reel/Dg3wMiDx-x1/",
@@ -171,13 +171,6 @@ Dreamers.autoContenido("cordobita", {
       "titulo": "",
       "vistas": null,
       "fecha": 1771987885
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@cordobita21/video/6988661507337061381",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1627174557
     },
     {
       "red": "twitch",

@@ -33,7 +33,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@fherrera_14",
-      "seguidores": "385"
+      "seguidores": "389"
     },
     {
       "plataforma": "Twitch",
@@ -62,6 +62,5 @@ Dreamers.talento({
     "texto": "Likes totales en TikTok"
   },
   "frames": [],
-  "genero": "H",
-  "lugar": 68
+  "genero": "H"
 });

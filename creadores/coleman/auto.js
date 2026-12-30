@@ -1,5 +1,5 @@
 Dreamers.autoContenido("coleman", {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-22",
   "elegidos": [
     "https://www.youtube.com/watch?v=kd8qQ_0GsfE",
     "https://www.instagram.com/reel/DgrMNDPMKyN/",
