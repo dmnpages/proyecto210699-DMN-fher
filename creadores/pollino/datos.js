@@ -2,11 +2,7 @@ Dreamers.talento({
   "nombre": "Pollino",
   "ciudad": "Ocotal",
   "correo": "ciprianochavarria@gmail.com",
-<<<<<<< HEAD
-  "seguidores": "207.2K",
-=======
-  "seguidores": "206.6K",
->>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
+  "seguidores": "207.7K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -32,7 +28,7 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/PollinoYouTube",
-      "seguidores": "27.7K"
+      "seguidores": "28.1K"
     },
     {
       "plataforma": "Instagram",
@@ -52,11 +48,7 @@ Dreamers.talento({
     "Tecnología"
   ],
   "dato": {
-<<<<<<< HEAD
-    "valor": "923.8K",
-=======
     "valor": "927.8K",
->>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
     "texto": "Likes totales en TikTok"
   },
   "frames": []

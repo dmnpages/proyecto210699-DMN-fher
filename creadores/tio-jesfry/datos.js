@@ -17,7 +17,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/tio_jesfry?hvrq=MThiMnFlbDRpZnV5cw%3D%3D&utm_source=qr",
-      "seguidores": "114"
+      "seguidores": "115"
     },
     {
       "plataforma": "TikTok",

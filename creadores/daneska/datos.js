@@ -14,11 +14,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/daneska_solorzano/",
-<<<<<<< HEAD
-      "seguidores": "746"
-=======
-      "seguidores": "745"
->>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
+      "seguidores": "744"
     },
     {
       "plataforma": "Tiktok",

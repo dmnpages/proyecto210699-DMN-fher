@@ -5,7 +5,6 @@ Dreamers.talento({
   "seguidores": "3.7K",
   "descripcion": "Creador de contenido enfocado en la cultura geek, se caracterizado por un humor irreverente, absurdo y ligeramente ácido. ",
   "foto": "foto-redes.jpg",
-  "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "H",
@@ -53,7 +52,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "17.5K",
+    "valor": "17.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

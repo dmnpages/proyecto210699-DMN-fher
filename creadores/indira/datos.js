@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Indira Pellas",
   "ciudad": "Managua",
-  "seguidores": "23.6K",
+  "seguidores": "23.7K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "58.0000114440918% 51.866676330566406%",
@@ -22,7 +22,7 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@indirapellas/",
-      "seguidores": "17.7K",
+      "seguidores": "17.8K",
       "clave": true
     },
     {
@@ -47,11 +47,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-<<<<<<< HEAD
-    "valor": "280.3K",
-=======
-    "valor": "281.8K",
->>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
+    "valor": "287.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

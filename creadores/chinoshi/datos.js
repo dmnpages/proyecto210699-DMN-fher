@@ -21,11 +21,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/chinoshi_art",
-<<<<<<< HEAD
-      "seguidores": "615"
-=======
-      "seguidores": "616"
->>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
+      "seguidores": "612"
     }
   ],
   "formatos": [

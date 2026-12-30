@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Chinelaplay",
   "ciudad": "",
-  "seguidores": "4.2K",
+  "seguidores": "4.3K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -14,7 +14,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/chinelaplay/",
-      "seguidores": "1.3K"
+      "seguidores": "1.4K"
     },
     {
       "plataforma": "Youtube",
@@ -45,11 +45,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-<<<<<<< HEAD
-    "valor": "40.4K",
-=======
-    "valor": "40.7K",
->>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
+    "valor": "41.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

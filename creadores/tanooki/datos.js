@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Tanooki",
   "ciudad": "",
-  "seguidores": "1.8K",
+  "seguidores": "1.9K",
   "descripcion": "Creadora de contenido e ilustradora digital, le encanta conectar con las personas, crear y divertirse en colaboraciones.",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -16,12 +16,12 @@ Dreamers.talento({
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@tanooki_ni",
       "clave": true,
-      "seguidores": "1.1K"
+      "seguidores": "1.2K"
     },
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/tanooki_ni",
-      "seguidores": "40"
+      "seguidores": "39"
     },
     {
       "plataforma": "Facebook",
@@ -45,7 +45,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "6.6K",
+    "valor": "6.7K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

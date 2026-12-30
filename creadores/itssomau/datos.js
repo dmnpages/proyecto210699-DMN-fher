@@ -19,11 +19,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/syngmau_/",
-<<<<<<< HEAD
-      "seguidores": "355"
-=======
-      "seguidores": "365"
->>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
+      "seguidores": "372"
     },
     {
       "plataforma": "Tiktok",
@@ -41,11 +37,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-<<<<<<< HEAD
-    "valor": "786.9K",
-=======
     "valor": "787.3K",
->>>>>>> 6517618cf54d227acd4a06c624c88e1ec5cf9323
     "texto": "Likes totales en TikTok"
   },
   "frames": []
