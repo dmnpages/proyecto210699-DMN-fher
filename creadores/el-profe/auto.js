@@ -1,5 +1,5 @@
 Dreamers.autoContenido("el-profe", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
     "https://www.tiktok.com/@figuraelprofe/video/7713394348137647378",
     "https://www.tiktok.com/@figuraelprofe/video/7711922661756112136",
@@ -157,6 +157,13 @@ Dreamers.autoContenido("el-profe", {
       "titulo": "",
       "vistas": null,
       "fecha": 1771884377
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@figuraelprofe/video/7094333820249539589",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1651778309
     }
   ]
 });

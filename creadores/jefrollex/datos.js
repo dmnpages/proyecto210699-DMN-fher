@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Jefrollex",
   "ciudad": "Managua",
   "correo": "jefryborge97@gmail.com",
-  "seguidores": "22.9K",
+  "seguidores": "23.3K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -18,7 +18,7 @@ Dreamers.talento({
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/Jefrollex",
-      "seguidores": "12K"
+      "seguidores": "12.4K"
     },
     {
       "plataforma": "Instagram",

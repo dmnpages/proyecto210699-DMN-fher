@@ -1,38 +1,58 @@
 Dreamers.autoContenido("marmota-geek", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
-    "https://www.youtube.com/watch?v=7qQnCyytzhI",
-    "https://www.instagram.com/reel/DhQVbjQqix_/",
-    "https://www.youtube.com/watch?v=1XjNaEGizmg",
-    "https://www.instagram.com/reel/DhLN2uhqKVT/",
-    "https://www.youtube.com/watch?v=tL2kaWv4r60"
+    "https://www.youtube.com/watch?v=gjvnntTt_UI",
+    "https://www.instagram.com/reel/Dhi6lorqDcH/",
+    "https://www.youtube.com/watch?v=f0iUKTvO3xc",
+    "https://www.instagram.com/reel/DhiWK6VqRrE/",
+    "https://www.youtube.com/watch?v=fq9i2GZTnkU"
   ],
   "reserva": [
-    "https://www.instagram.com/reel/DhJs3XkKmXg/",
-    "https://www.youtube.com/watch?v=mAeBn_jaB_w",
-    "https://www.instagram.com/reel/DhIrXj4KGwp/",
-    "https://www.youtube.com/watch?v=dxzxKlJ-yL4",
-    "https://www.instagram.com/reel/DhGADRmR9WT/",
-    "https://www.youtube.com/watch?v=sEYtzMcNacY",
-    "https://www.instagram.com/reel/DhDdHJyBvPX/",
-    "https://www.youtube.com/watch?v=g6iumE636G8"
+    "https://www.instagram.com/reel/DhgXvoaq_gf/",
+    "https://www.youtube.com/watch?v=9oCr_dfnC1M",
+    "https://www.instagram.com/reel/Dhfv0qqKYwe/",
+    "https://www.youtube.com/watch?v=oCZW5SD7qF4",
+    "https://www.instagram.com/reel/Dhdv9nSqeeO/",
+    "https://www.youtube.com/watch?v=wIa_iygAFFA",
+    "https://www.instagram.com/reel/DhdJzpHKpJM/",
+    "https://www.youtube.com/watch?v=4whU6NSVXkQ"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=7qQnCyytzhI": 1140,
-    "https://www.youtube.com/watch?v=1XjNaEGizmg": 877,
-    "https://www.youtube.com/watch?v=tL2kaWv4r60": 1328,
+    "https://www.youtube.com/watch?v=gjvnntTt_UI": 2099,
+    "https://www.youtube.com/watch?v=f0iUKTvO3xc": 1213,
+    "https://www.youtube.com/watch?v=fq9i2GZTnkU": 1434,
+    "https://www.youtube.com/watch?v=9oCr_dfnC1M": 1326,
+    "https://www.youtube.com/watch?v=oCZW5SD7qF4": 1567,
+    "https://www.youtube.com/watch?v=wIa_iygAFFA": 760,
+    "https://www.youtube.com/watch?v=4whU6NSVXkQ": 2089,
+    "https://www.youtube.com/watch?v=JSgSAPs_feg": 8476,
+    "https://www.youtube.com/watch?v=Ox2OU6brENw": 1431,
+    "https://www.youtube.com/watch?v=V_BZqKgyBJc": 1767,
+    "https://www.youtube.com/watch?v=6mLl3WZsknQ": 1361,
+    "https://www.youtube.com/watch?v=tV9QSP6_aRA": 1717,
+    "https://www.youtube.com/watch?v=7qQnCyytzhI": 1477,
+    "https://www.youtube.com/watch?v=1XjNaEGizmg": 885,
+    "https://www.youtube.com/watch?v=tL2kaWv4r60": 1333,
     "https://www.youtube.com/watch?v=mAeBn_jaB_w": 1289,
     "https://www.youtube.com/watch?v=dxzxKlJ-yL4": 1316,
     "https://www.youtube.com/watch?v=sEYtzMcNacY": 592,
     "https://www.youtube.com/watch?v=g6iumE636G8": 446,
     "https://www.youtube.com/watch?v=YS3uO32Alzk": 24,
-    "https://www.youtube.com/watch?v=0IFk3Cfgd-I": 250,
-    "https://www.youtube.com/watch?v=YWUyFE3dCNE": 47,
-    "https://www.youtube.com/watch?v=T3zE3UZ7nvk": 1204,
-    "https://www.youtube.com/watch?v=pg2DqVmnRbE": 1799,
-    "https://www.youtube.com/watch?v=zqC6HuSzaww": 180
+    "https://www.youtube.com/watch?v=0IFk3Cfgd-I": 250
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=gjvnntTt_UI": "¿Y si Ultrón vuelve con los Marvel Zombies en Avengers: Secret Wars?",
+    "https://www.youtube.com/watch?v=f0iUKTvO3xc": "Los poderes de Dragon Ball Z que intentábamos hacer en secundariaa",
+    "https://www.youtube.com/watch?v=fq9i2GZTnkU": "¿Y si Spider-Gwen salva al Peter de Andrew Garfield en Secret Wars?",
+    "https://www.youtube.com/watch?v=9oCr_dfnC1M": "Le preguntamos a un mangaka japonés por qué empezó a dibujar | Takuya Kurita y el manga de",
+    "https://www.youtube.com/watch?v=oCZW5SD7qF4": "¿Doctor Doom sacrificó a su familia? La teoría de Mephisto",
+    "https://www.youtube.com/watch?v=wIa_iygAFFA": "Del hobby a la profesión ¿Qué hace que una convención geek dé el salto?",
+    "https://www.youtube.com/watch?v=4whU6NSVXkQ": "¿Otra vez Raditz? Así era ver Dragon Ball Z en la televisión de los 90",
+    "https://www.youtube.com/watch?v=JSgSAPs_feg": "¿Por qué Doctor Doom mató a miles de Tony Stark? | Avengers Doomsday",
+    "https://www.youtube.com/watch?v=Ox2OU6brENw": "El error que puede arruinar tu manga, según un mangaka japonés",
+    "https://www.youtube.com/watch?v=V_BZqKgyBJc": "Avengers Doomsday: 5 regiones de Battleworld explicadas | Secret Wars",
+    "https://www.youtube.com/watch?v=6mLl3WZsknQ": "¿Cómo se contrata a un actor de Hollywood para Comic Con Nicaragua?",
+    "https://www.youtube.com/watch?v=tV9QSP6_aRA": "¿Qué es lo mejor de ser mangaka? Takuya Kurita y su mensaje para Nicaragua",
     "https://www.youtube.com/watch?v=7qQnCyytzhI": "¿Qué sorprendió a este mangaka japonés de Nicaragua? 🇳🇮",
     "https://www.youtube.com/watch?v=1XjNaEGizmg": "El error que cambió la vida de Oskarelo | De profesor a las Comic Con",
     "https://www.youtube.com/watch?v=tL2kaWv4r60": "Cómo Oskarelo descubrió Dungeons & Dragons y Magic: The Gathering",
@@ -41,18 +61,161 @@ Dreamers.autoContenido("marmota-geek", {
     "https://www.youtube.com/watch?v=sEYtzMcNacY": "Inteligencia artificial, clonación de voces y futuro del doblaje latino.",
     "https://www.youtube.com/watch?v=g6iumE636G8": "¿Cómo eligen a los invitados de Comic Con Nicaragua 2027? | Oskarelo",
     "https://www.youtube.com/watch?v=YS3uO32Alzk": "KENKO – RE-inicio 🇳🇮 ¿Una carta de despedida? | Lanzamiento del nuevo sencillo",
-    "https://www.youtube.com/watch?v=0IFk3Cfgd-I": "¡Un costarricense en GOAT! Pablo Leal y el doblaje centroamericano 🇨🇷",
-    "https://www.youtube.com/watch?v=YWUyFE3dCNE": "Comic Con Nicaragua 2027: Chandler Riggs, invitados y precios",
-    "https://www.youtube.com/watch?v=T3zE3UZ7nvk": "Ramayana: ¿la epopeya india que por fin compite con Hollywood?",
-    "https://www.youtube.com/watch?v=pg2DqVmnRbE": "👏 ¡FELICIDADES, JENSEN! ¡FELICIDADES! 👏 #jensenhuang #nvidia #evangelion",
-    "https://www.youtube.com/watch?v=zqC6HuSzaww": "Cosplay Music Video - Tsunami Fest 2026"
+    "https://www.youtube.com/watch?v=0IFk3Cfgd-I": "¡Un costarricense en GOAT! Pablo Leal y el doblaje centroamericano 🇨🇷"
   },
   "candidatas": [
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=gjvnntTt_UI",
+      "titulo": "¿Y si Ultrón vuelve con los Marvel Zombies en Avengers: Secret Wars?",
+      "vistas": 2099,
+      "fecha": 1798575813
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhi6lorqDcH/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798575410
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=f0iUKTvO3xc",
+      "titulo": "Los poderes de Dragon Ball Z que intentábamos hacer en secundariaa",
+      "vistas": 1213,
+      "fecha": 1798556572
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhiWK6VqRrE/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798556316
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=fq9i2GZTnkU",
+      "titulo": "¿Y si Spider-Gwen salva al Peter de Andrew Garfield en Secret Wars?",
+      "vistas": 1434,
+      "fecha": 1798490566
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhgXvoaq_gf/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798490033
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=9oCr_dfnC1M",
+      "titulo": "Le preguntamos a un mangaka japonés por qué empezó a dibujar | Takuya Kurita y el manga de",
+      "vistas": 1326,
+      "fecha": 1798469261
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhfv0qqKYwe/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798469102
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=oCZW5SD7qF4",
+      "titulo": "¿Doctor Doom sacrificó a su familia? La teoría de Mephisto",
+      "vistas": 1567,
+      "fecha": 1798402415
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhdv9nSqeeO/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798402067
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=wIa_iygAFFA",
+      "titulo": "Del hobby a la profesión ¿Qué hace que una convención geek dé el salto?",
+      "vistas": 760,
+      "fecha": 1798382644
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhdJzpHKpJM/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798382062
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=4whU6NSVXkQ",
+      "titulo": "¿Otra vez Raditz? Así era ver Dragon Ball Z en la televisión de los 90",
+      "vistas": 2089,
+      "fecha": 1798315553
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhbKjVuKEvT/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798315344
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=JSgSAPs_feg",
+      "titulo": "¿Por qué Doctor Doom mató a miles de Tony Stark? | Avengers Doomsday",
+      "vistas": 8476,
+      "fecha": 1798299460
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhap0FAKDtJ/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798298180
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ox2OU6brENw",
+      "titulo": "El error que puede arruinar tu manga, según un mangaka japonés",
+      "vistas": 1431,
+      "fecha": 1798237355
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhY0l9hK0Wz/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798236722
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=V_BZqKgyBJc",
+      "titulo": "Avengers Doomsday: 5 regiones de Battleworld explicadas | Secret Wars",
+      "vistas": 1767,
+      "fecha": 1798151844
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=6mLl3WZsknQ",
+      "titulo": "¿Cómo se contrata a un actor de Hollywood para Comic Con Nicaragua?",
+      "vistas": 1361,
+      "fecha": 1798124890
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=tV9QSP6_aRA",
+      "titulo": "¿Qué es lo mejor de ser mangaka? Takuya Kurita y su mensaje para Nicaragua",
+      "vistas": 1717,
+      "fecha": 1798038875
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=7qQnCyytzhI",
       "titulo": "¿Qué sorprendió a este mangaka japonés de Nicaragua? 🇳🇮",
-      "vistas": 1140,
+      "vistas": 1477,
       "fecha": 1797952399
     },
     {
@@ -66,7 +229,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1XjNaEGizmg",
       "titulo": "El error que cambió la vida de Oskarelo | De profesor a las Comic Con",
-      "vistas": 877,
+      "vistas": 885,
       "fecha": 1797782358
     },
     {
@@ -80,7 +243,7 @@ Dreamers.autoContenido("marmota-geek", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=tL2kaWv4r60",
       "titulo": "Cómo Oskarelo descubrió Dungeons & Dragons y Magic: The Gathering",
-      "vistas": 1328,
+      "vistas": 1333,
       "fecha": 1797730167
     },
     {
@@ -180,153 +343,6 @@ Dreamers.autoContenido("marmota-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1797263941
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=YWUyFE3dCNE",
-      "titulo": "Comic Con Nicaragua 2027: Chandler Riggs, invitados y precios",
-      "vistas": 47,
-      "fecha": 1796964153
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dgy3_PzKaqO/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1796963434
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DgvdDbJoOeD/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1796848649
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DgvBvBqIFAc/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1796834326
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DgtlD6DIeTw/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1796785738
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DgszLWeFkQ7/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1796759585
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DgsnW4Xlkm_/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1796753388
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DgsOxr8FndM/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1796740500
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DgeSwtVxID0/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1796272828
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=T3zE3UZ7nvk",
-      "titulo": "Ramayana: ¿la epopeya india que por fin compite con Hollywood?",
-      "vistas": 1204,
-      "fecha": 1795811719
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DgQh7KBharC/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795811015
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=pg2DqVmnRbE",
-      "titulo": "👏 ¡FELICIDADES, JENSEN! ¡FELICIDADES! 👏 #jensenhuang #nvidia #evangelion",
-      "vistas": 1799,
-      "fecha": 1795532624
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@marmotageek/video/7711752474008309013",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795532292
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DgINqJhRVl3/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795531955
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DgGfs26BzBg/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795474305
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@marmotageek/video/7708250370631306497",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794716895
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dfv6hjeKn9Y/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794716617
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=zqC6HuSzaww",
-      "titulo": "Cosplay Music Video - Tsunami Fest 2026",
-      "vistas": 180,
-      "fecha": 1794716319
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@marmotageek/video/7691673900631067956",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790857385
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dd85KvCqQ8D/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790857146
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dd4xeXZKWR-/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790718894
     }
   ]
 });

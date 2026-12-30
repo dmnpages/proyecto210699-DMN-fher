@@ -1,23 +1,37 @@
 Dreamers.autoContenido("ladelapar", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
+    "https://www.instagram.com/reel/Dhes7oqIPKB/",
+    "https://www.instagram.com/reel/DhV9_gcIR3b/",
     "https://www.instagram.com/reel/DhM1Phyo6dS/",
     "https://www.instagram.com/reel/DhMayBMIxAZ/",
-    "https://www.instagram.com/reel/Dg_iujXOHKf/",
-    "https://www.instagram.com/reel/Dg61keaRg7v/",
-    "https://www.instagram.com/reel/Dg4DZ8it9sF/"
+    "https://www.instagram.com/reel/Dg_iujXOHKf/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dg61keaRg7v/",
+    "https://www.instagram.com/reel/Dg4DZ8it9sF/",
     "https://www.instagram.com/p/DgqVJ9OmmUM/",
     "https://www.instagram.com/p/DgqUnU3GieX/",
     "https://www.instagram.com/p/Dgo3k3FI2_t/",
     "https://www.instagram.com/reel/DglLZqoocFD/",
     "https://www.instagram.com/reel/Dgg9D8YxBsm/",
-    "https://www.instagram.com/reel/DgWUdGkNRYK/",
-    "https://www.instagram.com/reel/DgNZRW4tJh8/",
-    "https://www.instagram.com/p/DgJUwqHjTg6/"
+    "https://www.instagram.com/reel/DgWUdGkNRYK/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhes7oqIPKB/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798434032
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhV9_gcIR3b/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798140987
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhM1Phyo6dS/",
@@ -131,6 +145,13 @@ Dreamers.autoContenido("ladelapar", {
       "fecha": 1787806675
     },
     {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@ladelpar/video/7668883498560390145",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1785551081
+    },
+    {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DOiKWCTjWio/",
       "titulo": "",
@@ -178,6 +199,20 @@ Dreamers.autoContenido("ladelapar", {
       "titulo": "",
       "vistas": null,
       "fecha": 1745038532
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/4322065857924693/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/2258579098395452/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     },
     {
       "red": "facebook",
@@ -259,34 +294,6 @@ Dreamers.autoContenido("ladelapar", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/jennifer.rizo.355/posts/pfbid02q3HVTU3YoNfMRp8RAnZH2f85LkWKiKJsmBYUUr2QDaWx2s9dEaef4E8D74mQt1Mzl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/yesling.tercero.33/posts/pfbid02fS6Vph2W6o7yfrdHnjuCLYzLdoLbwPBRcNRwCkqhzwGdDsx3rMp5gmrdqYFVK1t3l",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/kelly.belen/posts/pfbid02WXkSVEzxvwtSnDvFKdRLiq2U6CB43VCf6FCQ9b55MbpfLgTwJbHuvcjnb1riqWbhl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/karla.mercedes.186/posts/pfbid02ScNfVHeC4kjN54e69oU6BQrK3LnhYbkyjSLVaq2dJzG8CUqxeZBr6zHnY7EnNSa9l",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/reel/2410113546429417/",
       "titulo": "",
       "vistas": null,
       "fecha": null

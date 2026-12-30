@@ -1,23 +1,44 @@
 Dreamers.autoContenido("elvis-thedrumshow", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
+    "https://www.instagram.com/reel/DhbTeXxMV3A/",
+    "https://www.instagram.com/reel/DhYmnxrMCA8/",
+    "https://www.instagram.com/reel/DhTx0DuMWWm/",
     "https://www.instagram.com/reel/Dg_xPKdSmXB/",
-    "https://www.instagram.com/reel/Dg_blLqPY6s/",
-    "https://www.instagram.com/reel/Dg-zr1QBvvz/",
-    "https://www.instagram.com/reel/Dg9GQ03uJok/",
-    "https://www.instagram.com/p/Dg9DPQ8ARpD/"
+    "https://www.instagram.com/reel/Dg_blLqPY6s/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dg-zr1QBvvz/",
+    "https://www.instagram.com/reel/Dg9GQ03uJok/",
+    "https://www.instagram.com/p/Dg9DPQ8ARpD/",
     "https://www.instagram.com/p/Dgu9DuEBS7Y/",
     "https://www.instagram.com/reel/DgdZBmasE3u/",
     "https://www.instagram.com/reel/Dga30xmMn8e/",
     "https://www.instagram.com/reel/Dga1typxDRo/",
-    "https://www.instagram.com/reel/DgTM0nqMdvc/",
-    "https://www.instagram.com/reel/DgLx2oTsVRs/",
-    "https://www.tiktok.com/@elvisthedrumshow/video/7712184592534424850",
-    "https://www.instagram.com/reel/DgJBXD2M0kh/"
+    "https://www.instagram.com/reel/DgTM0nqMdvc/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhbTeXxMV3A/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798320022
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhYmnxrMCA8/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798229397
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhTx0DuMWWm/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798067493
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dg_xPKdSmXB/",
@@ -276,27 +297,6 @@ Dreamers.autoContenido("elvis-thedrumshow", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794191918
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dff1nWyM9dP/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794177172
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@elvisthedrumshow/video/7705579770427297031",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794095097
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfdSaTiMwcJ/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794091606
     }
   ]
 });

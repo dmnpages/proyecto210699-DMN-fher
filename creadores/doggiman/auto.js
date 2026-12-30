@@ -1,23 +1,44 @@
 Dreamers.autoContenido("doggiman", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
+    "https://www.instagram.com/reel/DhbUgFmhz-H/",
+    "https://www.instagram.com/reel/DhWzjsMgFCc/",
+    "https://www.instagram.com/reel/DhSHb7CgjRW/",
     "https://www.instagram.com/reel/Dg-TDk0gBP6/",
-    "https://www.instagram.com/p/Dg8grAtgX5b/",
-    "https://www.instagram.com/p/Dg6iTDdgytQ/",
-    "https://www.instagram.com/reel/Dg5vNHVSDAn/",
-    "https://www.instagram.com/reel/Dgy_f6nA5dS/"
+    "https://www.instagram.com/p/Dg8grAtgX5b/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/Dg6iTDdgytQ/",
+    "https://www.instagram.com/reel/Dg5vNHVSDAn/",
+    "https://www.instagram.com/reel/Dgy_f6nA5dS/",
     "https://www.instagram.com/reel/DgoydVXx4sq/",
     "https://www.instagram.com/reel/Dgb4smmBNtY/",
     "https://www.instagram.com/reel/DgWiu71ADmJ/",
     "https://www.instagram.com/reel/DgDXQdHzUnR/",
-    "https://www.tiktok.com/@doggiman7/video/7711051863415721224",
-    "https://www.instagram.com/reel/Df-RHJTvtTa/",
-    "https://www.instagram.com/reel/Df3_JTfPnOA/",
-    "https://www.tiktok.com/@doggiman7/video/7709411966053305601"
+    "https://www.tiktok.com/@doggiman7/video/7711051863415721224"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhbUgFmhz-H/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798320560
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhWzjsMgFCc/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798169071
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhSHb7CgjRW/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798011721
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dg-TDk0gBP6/",
@@ -276,27 +297,6 @@ Dreamers.autoContenido("doggiman", {
       "titulo": "",
       "vistas": null,
       "fecha": 1790656251
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@doggiman7/video/7690809499250167060",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790656125
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DdmM49zNbGL/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790095734
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DdjVXzCFmz0/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1789999518
     }
   ]
 });

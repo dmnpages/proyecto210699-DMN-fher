@@ -1,21 +1,21 @@
 Dreamers.autoContenido("startter-gamers", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
     "https://www.twitch.tv/starttergamers",
     "https://www.facebook.com/reel/2324700334988065/",
-    "https://www.instagram.com/p/DhQkXB0x5n5/",
-    "https://www.instagram.com/reel/DhQZZIeRwt2/",
-    "https://www.instagram.com/p/DhQV-UUHL6M/"
+    "https://www.instagram.com/p/DhfyQHDRTQ-/",
+    "https://www.instagram.com/reel/DhdYSP3ycJ_/",
+    "https://www.instagram.com/reel/Dhb1Z0cN3w4/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DhWe90fBGEo/",
+    "https://www.instagram.com/reel/DhS6fCGR-D3/",
+    "https://www.instagram.com/reel/DhRTeC-OCVe/",
+    "https://www.instagram.com/p/DhQkXB0x5n5/",
+    "https://www.instagram.com/reel/DhQZZIeRwt2/",
+    "https://www.instagram.com/p/DhQV-UUHL6M/",
     "https://www.instagram.com/reel/DhHO1ItpB0D/",
-    "https://www.instagram.com/reel/DhAzx4FxcNq/",
-    "https://www.instagram.com/p/Dg_WsGMFGlq/",
-    "https://www.instagram.com/reel/Dg-sp4thcRU/",
-    "https://www.instagram.com/reel/Dg8APGKRu7j/",
-    "https://www.instagram.com/reel/Dg3-n_VvfiX/",
-    "https://www.youtube.com/watch?v=jOBdtMDs26s",
-    "https://www.instagram.com/reel/Dg0-JUmO6qA/"
+    "https://www.instagram.com/reel/DhAzx4FxcNq/"
   ],
   "fijados": [
     "https://www.twitch.tv/starttergamers",
@@ -28,7 +28,7 @@ Dreamers.autoContenido("startter-gamers", {
     "https://www.youtube.com/watch?v=iL6eqWLA4XU": 378,
     "https://www.youtube.com/watch?v=Q1eFThuJVmk": 659,
     "https://www.youtube.com/watch?v=4ajLbtFwqaU": 477,
-    "https://www.youtube.com/watch?v=Ei8Z5WPJtf0": 402
+    "https://www.youtube.com/watch?v=Ei8Z5WPJtf0": 403
   },
   "titulos": {
     "https://www.youtube.com/watch?v=jOBdtMDs26s": "No hay mayor aventura, que la travesia del héroe. #nintendo #starttergamers",
@@ -52,6 +52,48 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": 5,
       "fecha": null
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhfyQHDRTQ-/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798470376
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhdYSP3ycJ_/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798389653
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhb1Z0cN3w4/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798337810
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhWe90fBGEo/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798158275
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhS6fCGR-D3/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798038485
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhRTeC-OCVe/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797984475
     },
     {
       "red": "instagram",
@@ -190,7 +232,7 @@ Dreamers.autoContenido("startter-gamers", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Ei8Z5WPJtf0",
       "titulo": "Eres Hermoso Coraje. 😍 #nintendo #gamer #starttergamers",
-      "vistas": 402,
+      "vistas": 403,
       "fecha": 1796763744
     },
     {
@@ -276,48 +318,6 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795809601
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DgLomFRNmyE/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795646741
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7712242005434305812",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795646270
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DgDiVzny191/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795375026
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7711069995714891029",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795373390
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df8IN-hhxh8/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795126449
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@starttergamers/video/7710004781615533333",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795125375
     }
   ]
 });

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("princess-louise", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
     "https://www.instagram.com/reel/DgoD1TAJAo9/",
     "https://www.instagram.com/p/DfL4vPzFqF-/",
@@ -8,7 +8,8 @@ Dreamers.autoContenido("princess-louise", {
     "https://www.instagram.com/p/DbzLWRqljCU/"
   ],
   "reserva": [
-    "https://www.instagram.com/p/DXsLq-dlrr_/"
+    "https://www.instagram.com/p/DXsLq-dlrr_/",
+    "https://www.tiktok.com/@waifu_louise/video/7048636234327360518"
   ],
   "candidatas": [
     {
@@ -52,6 +53,13 @@ Dreamers.autoContenido("princess-louise", {
       "titulo": "",
       "vistas": null,
       "fecha": 1777411520
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@waifu_louise/video/7048636234327360518",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1641138511
     }
   ]
 });

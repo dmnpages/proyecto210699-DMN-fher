@@ -1,5 +1,5 @@
 Dreamers.autoContenido("karu", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
     "https://www.tiktok.com/@rvkaru/video/7706700370709449997",
     "https://www.tiktok.com/@rvkaru/video/7706280040689863950",
@@ -24,11 +24,11 @@ Dreamers.autoContenido("karu", {
     "https://www.youtube.com/watch?v=RTaNtGjzTik": 520,
     "https://www.youtube.com/watch?v=hx0LAbrfdHA": 304,
     "https://www.youtube.com/watch?v=BCE13ObOFyM": 183,
-    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 350,
+    "https://www.youtube.com/watch?v=Ntv_KVJCN3E": 379,
     "https://www.youtube.com/watch?v=0auwJvemmZQ": 794,
     "https://www.youtube.com/watch?v=DA_xUxRt9Ls": 1285,
     "https://www.youtube.com/watch?v=tZhu66CLu8E": 1106,
-    "https://www.youtube.com/watch?v=CZ5nMA7XJrI": 1505,
+    "https://www.youtube.com/watch?v=CZ5nMA7XJrI": 1506,
     "https://www.youtube.com/watch?v=ri5qpaWmbZM": 1257,
     "https://www.youtube.com/watch?v=u2moXxJb1qE": 1232,
     "https://www.youtube.com/watch?v=VAzAxJL9rJQ": 23,
@@ -245,7 +245,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Ntv_KVJCN3E",
       "titulo": "Tutorial de como descargar el port de Twilight Princess!",
-      "vistas": 350,
+      "vistas": 379,
       "fecha": 1778421721
     },
     {
@@ -273,7 +273,7 @@ Dreamers.autoContenido("karu", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=CZ5nMA7XJrI",
       "titulo": "Creo que quiere que lo lastimes 😤.   #humor #regularshow #mario #retro #gaming",
-      "vistas": 1505,
+      "vistas": 1506,
       "fecha": 1777481688
     },
     {
@@ -313,21 +313,21 @@ Dreamers.autoContenido("karu", {
     },
     {
       "red": "facebook",
+      "url": "https://www.facebook.com/reel/4322065857924693/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/2258579098395452/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
       "url": "https://www.facebook.com/FreddyAHerrera/posts/pfbid0jnGVQhHVDBHDqkPskPqt6rc8f1ws1Difu5zhscXqMgc7b5R9QAcrUZwg3nxRgFPEl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/freed.lopez.2028/posts/pfbid02GKL1nbTiRS1Rmk8WCkD87kM7weugnSp4wXG9W3R2oWs5c8SCLnhWyn2PAns6s3K5l",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/taty.herrera.7/posts/pfbid035C7ai1b4BbJZn5rJrtXEMebiFZJuXVJGpYLPrPSz7kHYtYFUqyZtxzGytYpaGrVul",
       "titulo": "",
       "vistas": null,
       "fecha": null

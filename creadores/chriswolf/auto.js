@@ -1,5 +1,5 @@
 Dreamers.autoContenido("chriswolf", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
     "https://www.instagram.com/p/Dg_1ocrDfa2/",
     "https://www.instagram.com/reel/DgyzLleK1Xf/",
@@ -25,7 +25,7 @@ Dreamers.autoContenido("chriswolf", {
     "https://www.youtube.com/watch?v=P4qbCywulZk": 11,
     "https://www.youtube.com/watch?v=vJ9rKYi15m4": 340,
     "https://www.youtube.com/watch?v=h9izGCwhiP4": 28,
-    "https://www.youtube.com/watch?v=oPWhV7XM-tI": 376,
+    "https://www.youtube.com/watch?v=oPWhV7XM-tI": 381,
     "https://www.youtube.com/watch?v=tyhhIOioXzI": 272,
     "https://www.youtube.com/watch?v=fWc-OCDKfYc": 37,
     "https://www.youtube.com/watch?v=qD0_LfGfLHg": 41
@@ -202,7 +202,7 @@ Dreamers.autoContenido("chriswolf", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=oPWhV7XM-tI",
       "titulo": "Unboxing y Review | Teclado mecánico KOORUI MKC01",
-      "vistas": 376,
+      "vistas": 381,
       "fecha": 1747461964
     },
     {
@@ -211,6 +211,13 @@ Dreamers.autoContenido("chriswolf", {
       "titulo": "Moonwalker in Leon City #moonwalk #daftpunk #nicaragua #tiktok #edit #fyp",
       "vistas": 272,
       "fecha": 1747448270
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@chriswolf45_1/video/7315835604254704645",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1703350712
     },
     {
       "red": "youtube",

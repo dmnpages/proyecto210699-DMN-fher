@@ -1,5 +1,5 @@
 Dreamers.autoContenido("fer-ciech", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
     "https://www.instagram.com/reel/DhBeNmnCPVz/",
     "https://www.instagram.com/reel/DgdIb9NhK7i/",
@@ -194,6 +194,13 @@ Dreamers.autoContenido("fer-ciech", {
       "fecha": 1663345080
     },
     {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@ferciech/video/6578193244944416774",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1531604967
+    },
+    {
       "red": "facebook",
       "url": "https://www.facebook.com/reel/3840444649472885/",
       "titulo": "",
@@ -287,13 +294,6 @@ Dreamers.autoContenido("fer-ciech", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/kelly.belen/posts/pfbid02WXkSVEzxvwtSnDvFKdRLiq2U6CB43VCf6FCQ9b55MbpfLgTwJbHuvcjnb1riqWbhl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/karla.mercedes.186/posts/pfbid02ScNfVHeC4kjN54e69oU6BQrK3LnhYbkyjSLVaq2dJzG8CUqxeZBr6zHnY7EnNSa9l",
       "titulo": "",
       "vistas": null,
       "fecha": null

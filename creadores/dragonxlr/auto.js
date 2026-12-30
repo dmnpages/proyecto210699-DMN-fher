@@ -1,44 +1,42 @@
 Dreamers.autoContenido("dragonxlr", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
     "https://www.twitch.tv/dragonxlrgames",
+    "https://www.instagram.com/reel/DhX2BhQNlHZ/",
+    "https://www.instagram.com/p/DhXNalJtegB/",
+    "https://www.youtube.com/watch?v=ndze7wklYFs",
+    "https://www.instagram.com/reel/DhWEpXTN53N/"
+  ],
+  "reserva": [
+    "https://www.youtube.com/watch?v=Zqtj80NXRsc",
+    "https://www.instagram.com/reel/DhT0b0_Nolz/",
     "https://www.youtube.com/watch?v=Y60qHNJCWMg",
     "https://www.instagram.com/reel/Dg_l1_Ftyc8/",
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8",
-    "https://www.instagram.com/p/Dgf69OXNICb/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/p/Dgf69OXNICb/",
     "https://www.instagram.com/p/Dgd4jTmsyBR/",
-    "https://www.instagram.com/p/DgdbhvqtVHS/",
-    "https://www.instagram.com/p/DgajHAEtf_L/",
-    "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
-    "https://www.instagram.com/reel/DgXLQc0tGEp/",
-    "https://www.instagram.com/reel/DgPWpo2Nfj2/",
-    "https://www.instagram.com/p/DgOhxojGMd0/",
-    "https://www.instagram.com/reel/DgLeX2ktGU3/"
+    "https://www.instagram.com/p/DgdbhvqtVHS/"
   ],
   "fijados": [
     "https://www.twitch.tv/dragonxlrgames"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=Y60qHNJCWMg": 8,
-    "https://www.youtube.com/watch?v=dwBDV9G7Ey8": 145,
-    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 40,
+    "https://www.youtube.com/watch?v=ndze7wklYFs": 123,
+    "https://www.youtube.com/watch?v=Zqtj80NXRsc": 21,
+    "https://www.youtube.com/watch?v=Y60qHNJCWMg": 9,
+    "https://www.youtube.com/watch?v=dwBDV9G7Ey8": 146,
+    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 48,
     "https://www.youtube.com/watch?v=z9jiOFx5qfA": 1168,
-    "https://www.youtube.com/watch?v=sAM4NgS3JZo": 918,
-    "https://www.youtube.com/watch?v=qOveUdASfQA": 7,
-    "https://www.youtube.com/watch?v=RCIVrKhw_ms": 44,
-    "https://www.youtube.com/watch?v=rfpmqJKSero": 36
+    "https://www.youtube.com/watch?v=sAM4NgS3JZo": 918
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=ndze7wklYFs": "¿Por qué cuando nace un bebé le decimos neonato? | Enfermería",
+    "https://www.youtube.com/watch?v=Zqtj80NXRsc": "¿Qué es el período neonatal? Los primeros 28 días de vida | Enfermería",
     "https://www.youtube.com/watch?v=Y60qHNJCWMg": "Jugando resident evil village #residentvillage   #suscribete like",
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8": "Five night at Freddy's parte 1 #fivenightsatfreddys  #suscribete #like",
     "https://www.youtube.com/watch?v=1HhK0nV_MZ8": "¡Mike Leal nos cuenta qué piensa de Nicaragua y cuál ha sido su personaje más difícil! #Mi",
     "https://www.youtube.com/watch?v=z9jiOFx5qfA": "Juego favorito y personaje favorito bega fest 2026 #geek #gaming #nicaragua",
-    "https://www.youtube.com/watch?v=sAM4NgS3JZo": "Nacatamaland Nostalgia #minecraft #nicandzoe #nostalgia #Dragonxlr #sérieminecraft",
-    "https://www.youtube.com/watch?v=qOveUdASfQA": "relax",
-    "https://www.youtube.com/watch?v=RCIVrKhw_ms": "Probando outlast parte 9 #outlast #suscribete #like",
-    "https://www.youtube.com/watch?v=rfpmqJKSero": "Jugando fort #fortnite  #suscribete like"
+    "https://www.youtube.com/watch?v=sAM4NgS3JZo": "Nacatamaland Nostalgia #minecraft #nicandzoe #nostalgia #Dragonxlr #sérieminecraft"
   },
   "candidatas": [
     {
@@ -49,10 +47,52 @@ Dreamers.autoContenido("dragonxlr", {
       "fecha": null
     },
     {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhX2BhQNlHZ/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798203918
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhXNalJtegB/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798182627
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=ndze7wklYFs",
+      "titulo": "¿Por qué cuando nace un bebé le decimos neonato? | Enfermería",
+      "vistas": 123,
+      "fecha": 1798145696
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhWEpXTN53N/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798144476
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Zqtj80NXRsc",
+      "titulo": "¿Qué es el período neonatal? Los primeros 28 días de vida | Enfermería",
+      "vistas": 21,
+      "fecha": 1798135219
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhT0b0_Nolz/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798068867
+    },
+    {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Y60qHNJCWMg",
       "titulo": "Jugando resident evil village #residentvillage   #suscribete like",
-      "vistas": 8,
+      "vistas": 9,
       "fecha": 1797708089
     },
     {
@@ -66,7 +106,7 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=dwBDV9G7Ey8",
       "titulo": "Five night at Freddy's parte 1 #fivenightsatfreddys  #suscribete #like",
-      "vistas": 145,
+      "vistas": 146,
       "fecha": 1797273241
     },
     {
@@ -101,7 +141,7 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
       "titulo": "¡Mike Leal nos cuenta qué piensa de Nicaragua y cuál ha sido su personaje más difícil! #Mi",
-      "vistas": 40,
+      "vistas": 48,
       "fecha": 1796035172
     },
     {
@@ -278,48 +318,6 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793681760
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfJhgTZNjSH/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793428431
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@dragonxlr/video/7702711804429896967",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793427347
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DerVz0YFFSs/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792415666
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=qOveUdASfQA",
-      "titulo": "relax",
-      "vistas": 7,
-      "fecha": 1792245184
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=RCIVrKhw_ms",
-      "titulo": "Probando outlast parte 9 #outlast #suscribete #like",
-      "vistas": 44,
-      "fecha": 1791659168
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=rfpmqJKSero",
-      "titulo": "Jugando fort #fortnite  #suscribete like",
-      "vistas": 36,
-      "fecha": 1791395168
     }
   ]
 });

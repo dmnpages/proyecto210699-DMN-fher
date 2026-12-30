@@ -1,5 +1,5 @@
 Dreamers.autoContenido("fherrera14", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
     "https://www.instagram.com/p/DhBO4JCkWnj/",
     "https://www.youtube.com/watch?v=sdCMiS-8AQ8",
@@ -21,12 +21,12 @@ Dreamers.autoContenido("fherrera14", {
     "https://www.youtube.com/watch?v=sdCMiS-8AQ8": 12,
     "https://www.youtube.com/watch?v=hzMsytXttOw": 1329,
     "https://www.youtube.com/watch?v=WRzPjRaB5Ms": 1908,
-    "https://www.youtube.com/watch?v=SCDY4UMgKm0": 33,
+    "https://www.youtube.com/watch?v=SCDY4UMgKm0": 34,
     "https://www.youtube.com/watch?v=7TvUMYuP7uU": 52,
     "https://www.youtube.com/watch?v=WWJKMAbIEpA": 54,
     "https://www.youtube.com/watch?v=-dFAgxlp-0Y": 1435,
-    "https://www.youtube.com/watch?v=ROUeooRPrVk": 17086,
-    "https://www.youtube.com/watch?v=s9d8RKIIuAA": 2831
+    "https://www.youtube.com/watch?v=ROUeooRPrVk": 17126,
+    "https://www.youtube.com/watch?v=s9d8RKIIuAA": 2833
   },
   "titulos": {
     "https://www.youtube.com/watch?v=sdCMiS-8AQ8": "Fan Made | My Heart – Different Heaven & EH!DE | Official Video",
@@ -93,7 +93,7 @@ Dreamers.autoContenido("fherrera14", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=SCDY4UMgKm0",
       "titulo": "Evento de cocina en Minecraft con creadores de Latinoamérica",
-      "vistas": 33,
+      "vistas": 34,
       "fecha": 1778052391
     },
     {
@@ -121,14 +121,14 @@ Dreamers.autoContenido("fherrera14", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ROUeooRPrVk",
       "titulo": "Ben 10 Opening completo | FanMade",
-      "vistas": 17086,
+      "vistas": 17126,
       "fecha": 1746200841
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=s9d8RKIIuAA",
       "titulo": "SENDOKAI CHAMPIONS Opening Completo | FanMade",
-      "vistas": 2831,
+      "vistas": 2833,
       "fecha": 1745223253
     },
     {

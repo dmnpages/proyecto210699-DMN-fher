@@ -1,23 +1,44 @@
 Dreamers.autoContenido("gmetall", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
+    "https://www.instagram.com/p/Dhd6aTJztNlFhYSXxBE19T_DQIe5NiW-yEaox40/",
+    "https://www.instagram.com/p/Dhd6MpATZ8kC9wTRyyclM8vy79K6fHf5Nto2sw0/",
+    "https://www.instagram.com/p/Dhd6A23zznKry30JBaEQQ9FBDivL1Cx9mRzdFY0/",
     "https://www.tiktok.com/@gmetall/video/7710491527344131348",
-    "https://www.tiktok.com/@gmetall/video/7709668300736761108",
-    "https://www.tiktok.com/@gmetall/video/7708972122894470421",
-    "https://www.tiktok.com/@gmetall/video/7707095950988201236",
-    "https://www.tiktok.com/@gmetall/video/7705975102747299092"
+    "https://www.tiktok.com/@gmetall/video/7709668300736761108"
   ],
   "reserva": [
+    "https://www.tiktok.com/@gmetall/video/7708972122894470421",
+    "https://www.tiktok.com/@gmetall/video/7707095950988201236",
+    "https://www.tiktok.com/@gmetall/video/7705975102747299092",
     "https://www.tiktok.com/@gmetall/video/7700745008189639956",
     "https://www.instagram.com/p/Dd0Nv_LDeiDCUWqjKb9xTOpizKxmoceur7LTD80/",
     "https://www.tiktok.com/@gmetall/video/7689317658088492308",
     "https://www.tiktok.com/@gmetall/video/7688155980927978773",
-    "https://www.tiktok.com/@gmetall/video/7687809544914734356",
-    "https://www.tiktok.com/@gmetall/video/7687682410921757973",
-    "https://www.tiktok.com/@gmetall/video/7687351041301450004",
-    "https://www.tiktok.com/@gmetall/video/7686377124328017173"
+    "https://www.tiktok.com/@gmetall/video/7687809544914734356"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dhd6aTJztNlFhYSXxBE19T_DQIe5NiW-yEaox40/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798407545
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dhd6MpATZ8kC9wTRyyclM8vy79K6fHf5Nto2sw0/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798407433
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dhd6A23zznKry30JBaEQQ9FBDivL1Cx9mRzdFY0/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798407336
+    },
     {
       "red": "tiktok",
       "url": "https://www.tiktok.com/@gmetall/video/7710491527344131348",

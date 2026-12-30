@@ -1,21 +1,21 @@
 Dreamers.autoContenido("yan", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
     "https://www.tiktok.com/@yanfluu/video/7707762349758827784",
+    "https://www.instagram.com/reel/DhgVkd9swPX/",
+    "https://www.instagram.com/reel/Dhd1r6tsS9F/",
+    "https://www.instagram.com/reel/DhT4vmwsufy/",
+    "https://www.instagram.com/reel/DhTkKfrMfuW/"
+  ],
+  "reserva": [
+    "https://www.instagram.com/reel/DhRYYZPsIvZ/",
     "https://www.instagram.com/reel/DhOa_TIM05j/",
     "https://www.instagram.com/reel/DhOLGhRsLAN/",
     "https://www.instagram.com/reel/DhLeTbNsXbg/",
-    "https://www.instagram.com/reel/DhJO4jEsYVe/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/reel/DhJO4jEsYVe/",
     "https://www.instagram.com/reel/DhHNgI7Mus7/",
     "https://www.instagram.com/reel/Dg_UjEHNHNU/",
-    "https://www.instagram.com/reel/Dg-8CAZsv4e/",
-    "https://www.instagram.com/reel/Dg-6tqJsqRu/",
-    "https://www.instagram.com/reel/Dg6TlY0NQRq/",
-    "https://www.instagram.com/reel/Dg5vIyNM8_A/",
-    "https://www.instagram.com/reel/Dg4MmmeNBLV/",
-    "https://www.instagram.com/reel/Dg3t-QUtTcR/"
+    "https://www.instagram.com/reel/Dg-8CAZsv4e/"
   ],
   "fijados": [
     "https://www.tiktok.com/@yanfluu/video/7707762349758827784"
@@ -29,11 +29,7 @@ Dreamers.autoContenido("yan", {
     "https://www.tiktok.com/@yanfluu/video/7711579174737104146": 13500,
     "https://www.tiktok.com/@yanfluu/video/7710772990341827847": 1199,
     "https://www.tiktok.com/@yanfluu/video/7710436948002737416": 6895,
-    "https://www.tiktok.com/@yanfluu/video/7710095846087462152": 9252,
-    "https://www.tiktok.com/@yanfluu/video/7708946109799910664": 2284,
-    "https://www.tiktok.com/@yanfluu/video/7708470423406513415": 32200,
-    "https://www.tiktok.com/@yanfluu/video/7707836000139103506": 62500,
-    "https://www.tiktok.com/@yanfluu/video/7707450488211426567": 6405
+    "https://www.tiktok.com/@yanfluu/video/7710095846087462152": 9252
   },
   "candidatas": [
     {
@@ -42,6 +38,41 @@ Dreamers.autoContenido("yan", {
       "titulo": "",
       "vistas": 9123,
       "fecha": 1794603269
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhgVkd9swPX/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798488893
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhd1r6tsS9F/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798405068
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhT4vmwsufy/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798071126
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhTkKfrMfuW/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798060337
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhRYYZPsIvZ/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797987050
     },
     {
       "red": "instagram",
@@ -280,41 +311,6 @@ Dreamers.autoContenido("yan", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794879307
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@yanfluu/video/7708946109799910664",
-      "titulo": "",
-      "vistas": 2284,
-      "fecha": 1794878884
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@yanfluu/video/7708470423406513415",
-      "titulo": "",
-      "vistas": 32200,
-      "fecha": 1794768130
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@yanfluu/video/7707836000139103506",
-      "titulo": "",
-      "vistas": 62500,
-      "fecha": 1794620417
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfsjAhcM6c0/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794603624
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@yanfluu/video/7707450488211426567",
-      "titulo": "",
-      "vistas": 6405,
-      "fecha": 1794530658
     }
   ]
 });

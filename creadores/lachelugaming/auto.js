@@ -1,5 +1,5 @@
 Dreamers.autoContenido("lachelugaming", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
     "https://www.youtube.com/watch?v=7LnDcgf6CM4",
     "https://www.instagram.com/reel/Dg4XFtxsB5S/",
@@ -18,12 +18,12 @@ Dreamers.autoContenido("lachelugaming", {
     "https://www.youtube.com/watch?v=NIAZFeqcvQs"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=7LnDcgf6CM4": 11170,
-    "https://www.youtube.com/watch?v=zh8Y7njm2Tg": 86,
-    "https://www.youtube.com/watch?v=OTo328W0TOw": 22163,
+    "https://www.youtube.com/watch?v=7LnDcgf6CM4": 11454,
+    "https://www.youtube.com/watch?v=zh8Y7njm2Tg": 116,
+    "https://www.youtube.com/watch?v=OTo328W0TOw": 22408,
     "https://www.youtube.com/watch?v=oHE_XkyXtEQ": 1310,
-    "https://www.youtube.com/watch?v=rJc9XXxCUYA": 3475,
-    "https://www.youtube.com/watch?v=NIAZFeqcvQs": 1899,
+    "https://www.youtube.com/watch?v=rJc9XXxCUYA": 3476,
+    "https://www.youtube.com/watch?v=NIAZFeqcvQs": 1903,
     "https://www.youtube.com/watch?v=5Y3X3xkaW58": 2329,
     "https://www.youtube.com/watch?v=er4k2aHaV-k": 1470,
     "https://www.youtube.com/watch?v=rKk_1J_VE1g": 1271,
@@ -60,7 +60,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=7LnDcgf6CM4",
       "titulo": "Rubius en Argentina 2026",
-      "vistas": 11170,
+      "vistas": 11454,
       "fecha": 1797147708
     },
     {
@@ -74,7 +74,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=zh8Y7njm2Tg",
       "titulo": "Vinito Barato de Luzu",
-      "vistas": 86,
+      "vistas": 116,
       "fecha": 1797144684
     },
     {
@@ -88,7 +88,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=OTo328W0TOw",
       "titulo": "Rubius en Argentina❤️",
-      "vistas": 22163,
+      "vistas": 22408,
       "fecha": 1797049951
     },
     {
@@ -130,7 +130,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=rJc9XXxCUYA",
       "titulo": "Sos Rubier y jugas Ocarina of Time",
-      "vistas": 3475,
+      "vistas": 3476,
       "fecha": 1794269777
     },
     {
@@ -144,7 +144,7 @@ Dreamers.autoContenido("lachelugaming", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=NIAZFeqcvQs",
       "titulo": "No soporté la voz de Navi 😂",
-      "vistas": 1899,
+      "vistas": 1903,
       "fecha": 1794009928
     },
     {

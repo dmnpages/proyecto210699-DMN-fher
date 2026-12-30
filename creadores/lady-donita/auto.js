@@ -1,36 +1,38 @@
 Dreamers.autoContenido("lady-donita", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-30",
   "elegidos": [
-    "https://www.youtube.com/watch?v=0aF7ijtVdog",
+    "https://www.instagram.com/reel/DhZNH0bhtvx/",
+    "https://www.instagram.com/p/DhW_UJBA8XZ/",
+    "https://www.instagram.com/p/DhWd8FgAjI1/",
+    "https://www.instagram.com/reel/DhV8U4dBskn/",
+    "https://www.youtube.com/watch?v=0aF7ijtVdog"
+  ],
+  "reserva": [
     "https://www.instagram.com/reel/DhJTJsgBXrs/",
     "https://www.youtube.com/watch?v=-LIxScB5b6U",
     "https://www.youtube.com/watch?v=cJl_lHRlbJM",
-    "https://www.instagram.com/p/DhD1ZSmOzei/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/p/DhD1ZSmOzei/",
     "https://www.instagram.com/reel/Dg_blLqPY6s/",
     "https://www.instagram.com/p/Dg82fCWR5ik/",
     "https://www.instagram.com/p/Dgx1XxyhdUn/",
-    "https://www.instagram.com/reel/Dgt0HojBxkT/",
-    "https://www.instagram.com/reel/DgttsYcAHUy/",
-    "https://www.instagram.com/p/DgrAkTKBSAK/",
-    "https://www.instagram.com/reel/DgodfthApm7/",
-    "https://www.instagram.com/p/DgnrTrQESnT/"
+    "https://www.instagram.com/reel/Dgt0HojBxkT/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=0aF7ijtVdog": 89,
-    "https://www.youtube.com/watch?v=-LIxScB5b6U": 873,
+    "https://www.youtube.com/watch?v=0aF7ijtVdog": 90,
+    "https://www.youtube.com/watch?v=-LIxScB5b6U": 904,
     "https://www.youtube.com/watch?v=cJl_lHRlbJM": 28,
-    "https://www.youtube.com/watch?v=HKzLZDKOZ48": 1470,
-    "https://www.youtube.com/watch?v=CNaQReg1msg": 349,
+    "https://www.youtube.com/watch?v=HKzLZDKOZ48": 1532,
+    "https://www.youtube.com/watch?v=CNaQReg1msg": 392,
     "https://www.youtube.com/watch?v=-rfgJGo-Dg4": 1123,
-    "https://www.youtube.com/watch?v=vgqpg9kWXLQ": 18,
+    "https://www.youtube.com/watch?v=vgqpg9kWXLQ": 19,
     "https://www.youtube.com/watch?v=xBJpS79yZZw": 1081,
     "https://www.youtube.com/watch?v=jSk5j7znY6k": 3,
-    "https://www.youtube.com/watch?v=KzVji1wR3ew": 1626,
-    "https://www.youtube.com/watch?v=AephNdU69tI": 538,
-    "https://www.youtube.com/watch?v=Vh4h8KE6xB4": 1778,
-    "https://www.youtube.com/watch?v=AcAoVECFwO8": 1485
+    "https://www.youtube.com/watch?v=KzVji1wR3ew": 1726,
+    "https://www.youtube.com/watch?v=AephNdU69tI": 730,
+    "https://www.youtube.com/watch?v=Vh4h8KE6xB4": 1921,
+    "https://www.youtube.com/watch?v=AcAoVECFwO8": 1801,
+    "https://www.youtube.com/watch?v=_Gy6XvjP-zU": 1415,
+    "https://www.youtube.com/watch?v=74ZYPp1UfOk": 271
   },
   "titulos": {
     "https://www.youtube.com/watch?v=0aF7ijtVdog": "Mundo Gamer Showcase está por comenzar| Juegos Indies| !discord @mundogamertv",
@@ -45,14 +47,44 @@ Dreamers.autoContenido("lady-donita", {
     "https://www.youtube.com/watch?v=KzVji1wR3ew": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS?",
     "https://www.youtube.com/watch?v=AephNdU69tI": "Resuelve los ACERTIJOS de WoW: RELATOS? | Amparo Umbrío",
     "https://www.youtube.com/watch?v=Vh4h8KE6xB4": "¿Cómo empezar a jugar WOW: RELATOS?",
-    "https://www.youtube.com/watch?v=AcAoVECFwO8": "¿Cómo empezar a jugar WOW: RELATOS? | Guía para principiantes"
+    "https://www.youtube.com/watch?v=AcAoVECFwO8": "¿Cómo empezar a jugar WOW: RELATOS? | Guía para principiantes",
+    "https://www.youtube.com/watch?v=_Gy6XvjP-zU": "✨️YA ESTÁ DISPONIBLE :World of Warcraft: Talebound",
+    "https://www.youtube.com/watch?v=74ZYPp1UfOk": "Just a Horde Girl Player"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhZNH0bhtvx/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798249583
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhW_UJBA8XZ/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798175235
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhWd8FgAjI1/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798157736
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhV8U4dBskn/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798140113
+    },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=0aF7ijtVdog",
       "titulo": "Mundo Gamer Showcase está por comenzar| Juegos Indies| !discord @mundogamertv",
-      "vistas": 89,
+      "vistas": 90,
       "fecha": 1797748887
     },
     {
@@ -66,7 +98,7 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=-LIxScB5b6U",
       "titulo": "Continuando con las flipantes aventuras del niño elfo",
-      "vistas": 873,
+      "vistas": 904,
       "fecha": 1797711699
     },
     {
@@ -150,14 +182,14 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=HKzLZDKOZ48",
       "titulo": "¡TODAS las recompensas de WoW Relatos!",
-      "vistas": 1470,
+      "vistas": 1532,
       "fecha": 1796520384
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=CNaQReg1msg",
       "titulo": "TODAS las recompensas de WOW:Relatos| Monedas, mejoras, monturas y más",
-      "vistas": 349,
+      "vistas": 392,
       "fecha": 1796516290
     },
     {
@@ -171,7 +203,7 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=vgqpg9kWXLQ",
       "titulo": "Continuando con las flipantes aventuras del niño elfo",
-      "vistas": 18,
+      "vistas": 19,
       "fecha": 1796447749
     },
     {
@@ -213,14 +245,14 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=KzVji1wR3ew",
       "titulo": "¿CÓMO RESOLVER LOS ACERTIJOS DE WoW: RELATOS?",
-      "vistas": 1626,
+      "vistas": 1726,
       "fecha": 1796336363
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=AephNdU69tI",
       "titulo": "Resuelve los ACERTIJOS de WoW: RELATOS? | Amparo Umbrío",
-      "vistas": 538,
+      "vistas": 730,
       "fecha": 1796334155
     },
     {
@@ -234,14 +266,14 @@ Dreamers.autoContenido("lady-donita", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Vh4h8KE6xB4",
       "titulo": "¿Cómo empezar a jugar WOW: RELATOS?",
-      "vistas": 1778,
+      "vistas": 1921,
       "fecha": 1796242375
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=AcAoVECFwO8",
       "titulo": "¿Cómo empezar a jugar WOW: RELATOS? | Guía para principiantes",
-      "vistas": 1485,
+      "vistas": 1801,
       "fecha": 1796240438
     },
     {
@@ -250,6 +282,13 @@ Dreamers.autoContenido("lady-donita", {
       "titulo": "",
       "vistas": null,
       "fecha": 1796231827
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=_Gy6XvjP-zU",
+      "titulo": "✨️YA ESTÁ DISPONIBLE :World of Warcraft: Talebound",
+      "vistas": 1415,
+      "fecha": 1796177147
     },
     {
       "red": "instagram",
@@ -287,46 +326,11 @@ Dreamers.autoContenido("lady-donita", {
       "fecha": 1795986725
     },
     {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DgTlRYaByUQ/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795913434
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DgQw2a5mz9l/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795818841
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DgQSloJtyZV/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795802975
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DgOmLQNhUBa/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795746136
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DgOBpXdOKOL/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795726984
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DgN9YcdGzF-/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795724748
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=74ZYPp1UfOk",
+      "titulo": "Just a Horde Girl Player",
+      "vistas": 271,
+      "fecha": 1795915087
     }
   ]
 });
