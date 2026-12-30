@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Dragonxlr",
   "ciudad": "Chinandega",
   "correo": "galeanolaradeyrickisai@gmail.com",
-  "seguidores": "2.8K",
+  "seguidores": "2.7K",
   "descripcion": "Creador de contenido enfocado en el mundo gaming, Minecraft y los directos. También comparte contenido relacionado con medicina y salud, combinando su pasión por crear con su formación en Enfermería. Se caracteriza por su creatividad y entusiasmo por seguir creciendo.",
   "foto": "foto-admin.webp",
   "seo": {
@@ -20,7 +20,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/dragonxlrgames/",
-      "seguidores": "220"
+      "seguidores": "214"
     },
     {
       "plataforma": "Tiktok",
@@ -36,7 +36,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/dragonxlrgames/",
-      "seguidores": "104"
+      "seguidores": "103"
     },
     {
       "plataforma": "Kick",
@@ -60,7 +60,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "41.1K",
+    "valor": "41K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

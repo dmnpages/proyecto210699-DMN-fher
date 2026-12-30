@@ -4,6 +4,7 @@ Dreamers.talento({
   "seguidores": "1.5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
+  "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "H",
@@ -15,7 +16,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/catpool_gaming/",
-      "seguidores": "25"
+      "seguidores": "24"
     },
     {
       "plataforma": "Tiktok",

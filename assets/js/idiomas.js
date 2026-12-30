@@ -89,7 +89,7 @@
     });
   }
   function traducirCreadores() {
-    D.talentos.forEach(function (t) {
+    (D.todosTalentos || D.talentos).forEach(function (t) {
       ['descripcion', 'ciudad'].forEach(function (k) { if (typeof t[k] === 'string') t[k] = D.t(t[k]); });
       ['categorias', 'formatos', 'ideal'].forEach(function (k) { if (Array.isArray(t[k])) t[k] = t[k].map(D.t); });
       if (t.dato && typeof t.dato.texto === 'string') t.dato.texto = D.t(t.dato.texto);

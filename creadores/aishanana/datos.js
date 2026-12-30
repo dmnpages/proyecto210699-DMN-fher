@@ -5,7 +5,6 @@ Dreamers.talento({
   "seguidores": "8.7K",
   "descripcion": "",
   "foto": "foto-admin.webp",
-  "seo": "",
   "posicionFoto": "50% 50%",
   "fotoZoom": 1,
   "genero": "M",
@@ -16,13 +15,13 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/aishananaaa?dmpr=MW03bnU4eHAxb25oMg%3D%3D",
+      "clave": true,
       "seguidores": "3.7K"
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@aishananaaa?_r=1&_t=ZS-9BYCqMXF0sf",
-      "seguidores": "5K",
-      "clave": true
+      "seguidores": "5K"
     }
   ],
   "formatos": [
@@ -32,7 +31,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "76.6K",
+    "valor": "76.4K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

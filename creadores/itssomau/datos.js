@@ -19,7 +19,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/syngmau_/",
-      "seguidores": "372"
+      "seguidores": "365"
     },
     {
       "plataforma": "Tiktok",

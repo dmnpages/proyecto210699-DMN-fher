@@ -5,9 +5,10 @@ Dreamers.talento({
   "seguidores": "4.6K",
   "descripcion": "",
   "foto": "foto-admin.webp",
+  "seo": "",
   "posicionFoto": "59.083320617675795% 67.00000000000001%",
   "fotoZoom": 1.3200000000000003,
-  "genero": "M",
+  "genero": "H",
   "categorias": [
     "Cosplayer"
   ],

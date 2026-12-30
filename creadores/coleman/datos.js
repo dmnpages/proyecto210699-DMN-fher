@@ -29,7 +29,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/thecolemann777/",
-      "seguidores": "325"
+      "seguidores": "323"
     }
   ],
   "formatos": [
@@ -40,7 +40,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "258.3K",
+    "valor": "257.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

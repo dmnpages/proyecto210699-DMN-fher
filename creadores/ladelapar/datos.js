@@ -17,7 +17,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/nathy.jca",
-      "seguidores": "418",
+      "seguidores": "400",
       "clave": true
     },
     {
@@ -41,6 +41,5 @@ Dreamers.talento({
     "valor": "2.8K",
     "texto": "Likes totales en TikTok"
   },
-  "frames": [],
-  "lugar": 67
+  "frames": []
 });
