@@ -1,5 +1,5 @@
 Dreamers.autoContenido("jade-roas", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
     "https://www.tiktok.com/@jaderoad/video/7715186007045606664",
     "https://www.tiktok.com/@jaderoad/video/7714232297125465362",
@@ -255,6 +255,13 @@ Dreamers.autoContenido("jade-roas", {
       "titulo": "",
       "vistas": null,
       "fecha": 1749854971
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@jaderoad/video/6973420679002407942",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1623626025
     }
   ]
 });

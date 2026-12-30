@@ -1,23 +1,30 @@
 Dreamers.autoContenido("aritz-cosplay", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
+    "https://www.instagram.com/p/Dhb6KgiDr4T/",
     "https://www.instagram.com/reel/Dd0HE9DOlca/",
     "https://www.tiktok.com/@aritz.cosplays/video/7690406124096359732",
     "https://www.instagram.com/p/DdUj-zsH1oK/",
-    "https://www.tiktok.com/@aritz.cosplays/video/7683559938236484871",
-    "https://www.instagram.com/reel/DcsZWk3uGbx/"
+    "https://www.tiktok.com/@aritz.cosplays/video/7683559938236484871"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DcsZWk3uGbx/",
     "https://www.tiktok.com/@aritz.cosplays/video/7680070412423712008",
     "https://www.instagram.com/reel/DWKvZn9DHKk/",
     "https://www.tiktok.com/@aritz.cosplays/video/7610233903667760391",
     "https://www.tiktok.com/@aritz.cosplays/video/7610229782051163410",
     "https://www.tiktok.com/@aritz.cosplays/video/7590083952073886987",
     "https://www.instagram.com/reel/DS79V0HjkTf/",
-    "https://www.tiktok.com/@aritz.cosplays/video/7584720725605469496",
-    "https://www.instagram.com/p/DSWuhc6DmhK/"
+    "https://www.tiktok.com/@aritz.cosplays/video/7584720725605469496"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dhb6KgiDr4T/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798340306
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dd0HE9DOlca/",
@@ -136,6 +143,20 @@ Dreamers.autoContenido("aritz-cosplay", {
       "titulo": "",
       "vistas": null,
       "fecha": 1721599020
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/3884399575040497/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/jubelkis.urrutia/posts/pfbid0JrZ2YUtzFKRiMYu6AstsvyaecQMVDvq4pv2FanDkDxZ2Lb7cCk1e7P6tfe6DWdPNl",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     },
     {
       "red": "facebook",

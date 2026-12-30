@@ -1,5 +1,16 @@
 Dreamers.autoContenido("shizuku", {
-  "actualizado": "2026-12-22",
-  "elegidos": [],
-  "reserva": []
+  "actualizado": "2026-12-29",
+  "elegidos": [
+    "https://www.tiktok.com/@shizucu860/video/7090016252177531910"
+  ],
+  "reserva": [],
+  "candidatas": [
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@shizucu860/video/7090016252177531910",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1650773047
+    }
+  ]
 });

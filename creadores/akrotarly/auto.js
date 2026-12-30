@@ -1,5 +1,5 @@
 Dreamers.autoContenido("akrotarly", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
     "https://www.instagram.com/p/DfGYr-hjj80/",
     "https://vt.tiktok.com/ZSsQxp3Xr/",
@@ -8,14 +8,14 @@ Dreamers.autoContenido("akrotarly", {
     "https://vt.tiktok.com/ZSsQQdxc4/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DhZDALuGlXt/",
     "https://www.instagram.com/p/Dg4Z1Gfm3RK/",
     "https://www.instagram.com/p/De53L_TjqsD/",
     "https://www.instagram.com/p/De0G_XTmoum/",
     "https://www.instagram.com/p/Dex0em5jjLt/",
     "https://www.instagram.com/p/DevBPR5mqik/",
     "https://www.instagram.com/p/DeuRkl_muZK/",
-    "https://www.instagram.com/p/DeK1asEGh8C/",
-    "https://www.instagram.com/p/DeDNjzNmufb/"
+    "https://www.instagram.com/p/DeK1asEGh8C/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfGYr-hjj80/",
@@ -59,6 +59,13 @@ Dreamers.autoContenido("akrotarly", {
       "titulo": "",
       "vistas": null,
       "fecha": null
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhZDALuGlXt/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798244277
     },
     {
       "red": "instagram",
@@ -143,6 +150,13 @@ Dreamers.autoContenido("akrotarly", {
       "titulo": "",
       "vistas": null,
       "fecha": 1787106808
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@akrotarly_live/video/7394496809537782790",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1721665451
     }
   ]
 });

@@ -1,21 +1,21 @@
 Dreamers.autoContenido("andrew-brand", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
+    "https://www.instagram.com/reel/DhjUlduOACU/",
     "https://www.instagram.com/reel/DhOje4qOh1n/",
     "https://www.instagram.com/p/DhOHEQYxR0b/",
     "https://www.instagram.com/reel/Dg35gLFRGRk/",
-    "https://www.youtube.com/watch?v=i82NxV-Wts4",
-    "https://www.instagram.com/reel/DgOZCZ3uPAg/"
+    "https://www.youtube.com/watch?v=i82NxV-Wts4"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DgOZCZ3uPAg/",
     "https://www.instagram.com/reel/DgKsFlgxggq/",
     "https://www.tiktok.com/@marka_nerd2.0/video/7711803045339729170",
     "https://www.instagram.com/reel/DgIfQF7xeea/",
     "https://www.tiktok.com/@marka_nerd2.0/video/7711430348038606088",
     "https://www.instagram.com/reel/DgD3qOlx_E-/",
     "https://www.tiktok.com/@marka_nerd2.0/video/7711001081010064647",
-    "https://www.tiktok.com/@marka_nerd2.0/video/7709988512296160520",
-    "https://www.tiktok.com/@marka_nerd2.0/video/7709627379458510098"
+    "https://www.tiktok.com/@marka_nerd2.0/video/7709988512296160520"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=i82NxV-Wts4": 1723,
@@ -26,6 +26,13 @@ Dreamers.autoContenido("andrew-brand", {
     "https://www.youtube.com/watch?v=C03wnfnLqyk": "#monsterhigh #mattel"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhjUlduOACU/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798589040
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhOje4qOh1n/",
@@ -298,13 +305,6 @@ Dreamers.autoContenido("andrew-brand", {
       "titulo": "",
       "vistas": null,
       "fecha": 1788385990
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DcwjxezPqe7/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1788295792
     }
   ]
 });

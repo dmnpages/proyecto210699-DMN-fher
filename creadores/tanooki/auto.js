@@ -1,32 +1,32 @@
 Dreamers.autoContenido("tanooki", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
+    "https://www.instagram.com/p/DhWwutKAD88/",
     "https://www.instagram.com/reel/Dgndkh1PYkc/",
     "https://www.instagram.com/reel/DgTkNedg7yU/",
     "https://www.instagram.com/reel/Df-atMtP327/",
-    "https://www.tiktok.com/@tanooki_ni/video/7710325015048228127",
-    "https://www.tiktok.com/@tanooki_ni/video/7710264144636710174"
+    "https://www.tiktok.com/@tanooki_ni/video/7710325015048228127"
   ],
   "reserva": [
+    "https://www.tiktok.com/@tanooki_ni/video/7710264144636710174",
     "https://www.tiktok.com/@tanooki_ni/video/7709609838568918303",
     "https://www.instagram.com/reel/Df5Qw-hRac3/",
     "https://www.tiktok.com/@tanooki_ni/video/7707740036195683615",
     "https://www.tiktok.com/@tanooki_ni/video/7706229653840678174",
     "https://www.instagram.com/reel/DfeJvZ8vIq_/",
     "https://www.youtube.com/watch?v=z9vqpZsKdNY",
-    "https://www.tiktok.com/@tanooki_ni/video/7705530633711308063",
-    "https://www.tiktok.com/@tanooki_ni/video/7704080696045866270"
+    "https://www.tiktok.com/@tanooki_ni/video/7705530633711308063"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=z9vqpZsKdNY": 1302,
-    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1272,
-    "https://www.youtube.com/watch?v=n5VQxdiDjX8": 523,
+    "https://www.youtube.com/watch?v=Oh0fRk6mfQk": 1322,
+    "https://www.youtube.com/watch?v=n5VQxdiDjX8": 524,
     "https://www.youtube.com/watch?v=RPNDBNK4Nl4": 863,
     "https://www.youtube.com/watch?v=JazISX-sYQ0": 1587,
     "https://www.youtube.com/watch?v=7FoJHOFtl0s": 926,
     "https://www.youtube.com/watch?v=h2pn9WSojgc": 1532,
     "https://www.youtube.com/watch?v=Oz1IYMxYEG8": 1043,
-    "https://www.youtube.com/watch?v=_iwAZvPtB6o": 72,
+    "https://www.youtube.com/watch?v=_iwAZvPtB6o": 75,
     "https://www.youtube.com/watch?v=tKbVFrxhLFg": 488,
     "https://www.youtube.com/watch?v=F45HCzL6TNs": 1382,
     "https://www.youtube.com/watch?v=rAbR_is8_YA": 1384,
@@ -52,6 +52,13 @@ Dreamers.autoContenido("tanooki", {
     "https://www.youtube.com/watch?v=w-omg5JO6Uk": "Cual shader me recomiendan? para Java o Bedrock👀 #minecraft #minecraftshorts #minecraftsha"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhWwutKAD88/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798167588
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dgndkh1PYkc/",
@@ -217,14 +224,14 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=Oh0fRk6mfQk",
       "titulo": "Creen que Just Animations es mejor que Actions & Stuff? Cuentenme en los comentarios👀 #min",
-      "vistas": 1272,
+      "vistas": 1322,
       "fecha": 1791349887
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=n5VQxdiDjX8",
       "titulo": "Un pequeño edit de Union Latina❤️ #minecraft #minecraftedit #minecraftshorts #minecraftsmp",
-      "vistas": 523,
+      "vistas": 524,
       "fecha": 1785012902
     },
     {
@@ -266,7 +273,7 @@ Dreamers.autoContenido("tanooki", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=_iwAZvPtB6o",
       "titulo": "Mi primer día en un Server Privado de Minecraft👀| 🏡 Union Latina EP. 1",
-      "vistas": 72,
+      "vistas": 75,
       "fecha": 1783551977
     },
     {
@@ -324,13 +331,6 @@ Dreamers.autoContenido("tanooki", {
       "titulo": "",
       "vistas": null,
       "fecha": 1775546819
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/reel/967662525824421/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
     }
   ]
 });

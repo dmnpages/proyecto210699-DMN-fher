@@ -21,12 +21,12 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/waifulouise?jplx=MThya3ZuZnZ6amV6YQ==",
-      "seguidores": "582"
+      "seguidores": "584"
     },
     {
       "plataforma": "TikTok",
       "enlace": "https://www.tiktok.com/@waifu_louise?_r=1&_t=ZS-9CJGlfYA7Mc",
-      "seguidores": "1K"
+      "seguidores": "998"
     }
   ],
   "formatos": [
@@ -44,7 +44,7 @@ Dreamers.talento({
     }
   ],
   "dato": {
-    "valor": "3.7K",
+    "valor": "3.8K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

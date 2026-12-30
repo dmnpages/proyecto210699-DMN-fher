@@ -1,26 +1,40 @@
 Dreamers.autoContenido("leslie-nova", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
+    "https://www.instagram.com/reel/Dhego7Ox7sM/",
+    "https://www.instagram.com/reel/DhWf2Rpxy1C/",
     "https://www.instagram.com/p/DhO3UHXEYO3/",
     "https://www.tiktok.com/@xles_espinox/video/7712089720800529670",
-    "https://www.tiktok.com/@xles_espinox/video/7708849929233419541",
-    "https://www.tiktok.com/@xles_espinox/video/7708777074357669141",
-    "https://www.tiktok.com/@xles_espinox/video/7708774817293438228"
+    "https://www.tiktok.com/@xles_espinox/video/7708849929233419541"
   ],
   "reserva": [
+    "https://www.tiktok.com/@xles_espinox/video/7708777074357669141",
+    "https://www.tiktok.com/@xles_espinox/video/7708774817293438228",
     "https://www.tiktok.com/@xles_espinox/video/7708772463940766996",
     "https://www.tiktok.com/@xles_espinox/video/7706387173934910726",
     "https://www.tiktok.com/@xles_espinox/video/7706386044643511572",
     "https://www.tiktok.com/@xles_espinox/video/7706385246190669077",
     "https://www.tiktok.com/@xles_espinox/video/7706384922977504533",
-    "https://www.instagram.com/p/DfMfVlSoZwv/",
-    "https://www.tiktok.com/@xles_espinox/video/7699986650004278549",
-    "https://www.tiktok.com/@xles_espinox/video/7699985282254327060"
+    "https://www.instagram.com/p/DfMfVlSoZwv/"
   ],
   "vistas": {
     "https://www.tiktok.com/@xles_espinox/video/7698392248588832052": 891
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhego7Ox7sM/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798427587
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhWf2Rpxy1C/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798158737
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DhO3UHXEYO3/",
@@ -286,13 +300,6 @@ Dreamers.autoContenido("leslie-nova", {
       "titulo": "",
       "vistas": null,
       "fecha": 1779929742
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@xles_espinox/video/6926693720864424966",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1612746557
     }
   ]
 });

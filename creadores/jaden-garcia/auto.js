@@ -1,5 +1,5 @@
 Dreamers.autoContenido("jaden-garcia", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
     "https://www.instagram.com/p/DhLenIwESFk/",
     "https://www.instagram.com/p/DhHI4BvEY9Y/",
@@ -20,18 +20,18 @@ Dreamers.autoContenido("jaden-garcia", {
   "vistas": {
     "https://www.youtube.com/watch?v=IryHia3wK9w": 1239,
     "https://www.youtube.com/watch?v=VMlqsQxQNQU": 1212,
-    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1340,
-    "https://www.youtube.com/watch?v=H4uQDfjepuM": 450,
+    "https://www.youtube.com/watch?v=GfEocWeRYU0": 1345,
+    "https://www.youtube.com/watch?v=H4uQDfjepuM": 452,
     "https://www.youtube.com/watch?v=hO8fiDP-kxk": 428,
     "https://www.youtube.com/watch?v=PjKdf1wHyE0": 729,
-    "https://www.youtube.com/watch?v=INjKLWVNL1Y": 3825,
-    "https://www.youtube.com/watch?v=ThwzyLjqxfQ": 669,
+    "https://www.youtube.com/watch?v=INjKLWVNL1Y": 3835,
+    "https://www.youtube.com/watch?v=ThwzyLjqxfQ": 675,
     "https://www.youtube.com/watch?v=olF99A5kKVU": 1515,
     "https://www.youtube.com/watch?v=HCYTieoTsuE": 199,
     "https://www.youtube.com/watch?v=MjhvHoC9BaY": 497,
     "https://www.youtube.com/watch?v=iDsHd2X5huk": 2511,
     "https://www.youtube.com/watch?v=zVjvK6Nx6IM": 135,
-    "https://www.youtube.com/watch?v=W-MuUy81_-A": 3724
+    "https://www.youtube.com/watch?v=W-MuUy81_-A": 3729
   },
   "titulos": {
     "https://www.youtube.com/watch?v=IryHia3wK9w": "Esta canción sale el 16 de octubre!!",
@@ -236,7 +236,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=GfEocWeRYU0",
       "titulo": "¿Qué hice mal? – JadenGarcia (Official Video)",
-      "vistas": 1340,
+      "vistas": 1345,
       "fecha": 1770769946
     },
     {
@@ -250,7 +250,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=H4uQDfjepuM",
       "titulo": "Rels B - a new star (2 0 2 6)",
-      "vistas": 450,
+      "vistas": 452,
       "fecha": 1758222017
     },
     {
@@ -278,14 +278,14 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=INjKLWVNL1Y",
       "titulo": "ALEXA",
-      "vistas": 3825,
+      "vistas": 3835,
       "fecha": 1741716915
     },
     {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ThwzyLjqxfQ",
       "titulo": "BAD BUNNY ft. RaiNao - PERFuMITO NUEVO (JadenGarcia EDIT)",
-      "vistas": 669,
+      "vistas": 675,
       "fecha": 1736109026
     },
     {
@@ -327,7 +327,7 @@ Dreamers.autoContenido("jaden-garcia", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=W-MuUy81_-A",
       "titulo": "JadenGarcia, RDJMB - On Your Face",
-      "vistas": 3724,
+      "vistas": 3729,
       "fecha": 1684173080
     }
   ]

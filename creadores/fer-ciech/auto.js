@@ -1,5 +1,5 @@
 Dreamers.autoContenido("fer-ciech", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
     "https://www.instagram.com/reel/DhBeNmnCPVz/",
     "https://www.instagram.com/reel/DgdIb9NhK7i/",
@@ -194,6 +194,27 @@ Dreamers.autoContenido("fer-ciech", {
       "fecha": 1663345080
     },
     {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@ferciech/video/6578193244944416774",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1531604967
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/3884399575040497/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/jubelkis.urrutia/posts/pfbid0JrZ2YUtzFKRiMYu6AstsvyaecQMVDvq4pv2FanDkDxZ2Lb7cCk1e7P6tfe6DWdPNl",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
       "red": "facebook",
       "url": "https://www.facebook.com/reel/3840444649472885/",
       "titulo": "",
@@ -273,27 +294,6 @@ Dreamers.autoContenido("fer-ciech", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/jennifer.rizo.355/posts/pfbid02q3HVTU3YoNfMRp8RAnZH2f85LkWKiKJsmBYUUr2QDaWx2s9dEaef4E8D74mQt1Mzl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/yesling.tercero.33/posts/pfbid02fS6Vph2W6o7yfrdHnjuCLYzLdoLbwPBRcNRwCkqhzwGdDsx3rMp5gmrdqYFVK1t3l",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/kelly.belen/posts/pfbid02WXkSVEzxvwtSnDvFKdRLiq2U6CB43VCf6FCQ9b55MbpfLgTwJbHuvcjnb1riqWbhl",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/karla.mercedes.186/posts/pfbid02ScNfVHeC4kjN54e69oU6BQrK3LnhYbkyjSLVaq2dJzG8CUqxeZBr6zHnY7EnNSa9l",
       "titulo": "",
       "vistas": null,
       "fecha": null

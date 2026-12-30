@@ -1,27 +1,48 @@
 Dreamers.autoContenido("shisudool", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
+    "https://www.instagram.com/reel/DhYg_1bPmq5/",
+    "https://www.instagram.com/p/DhWyS6uRm3w/",
+    "https://www.instagram.com/p/DhQ06UrEeOg/",
     "https://x.com/sh1sudo0l_/status/2132321324986937656",
-    "https://www.instagram.com/reel/Dg6YATTN9Re/",
-    "https://www.instagram.com/p/Dg3-xssjaxA/",
-    "https://www.instagram.com/reel/Dgx-T4uR3KB/",
-    "https://www.instagram.com/p/DglDV1xkRh0/"
+    "https://www.instagram.com/reel/Dg6YATTN9Re/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/Dg3-xssjaxA/",
+    "https://www.instagram.com/reel/Dgx-T4uR3KB/",
+    "https://www.instagram.com/p/DglDV1xkRh0/",
     "https://x.com/sh1sudo0l_/status/2127879427304391126",
     "https://www.instagram.com/p/DgasomGMM_k/",
     "https://x.com/sh1sudo0l_/status/2125756014175928777",
     "https://www.instagram.com/p/DgLnHNsDUUU/",
-    "https://www.instagram.com/reel/DgLYTT7BQmm/",
-    "https://www.tiktok.com/@shisudool/video/7712192196514057492",
-    "https://www.instagram.com/reel/DgIujTkhi-e/",
-    "https://www.tiktok.com/@shisudool/video/7711824654008143124"
+    "https://www.instagram.com/reel/DgLYTT7BQmm/"
   ],
   "vistas": {
     "https://x.com/sh1sudo0l_/status/2108727831706362049": 1,
     "https://x.com/sh1sudo0l_/status/2106173067940463060": 23
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhYg_1bPmq5/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798226449
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhWyS6uRm3w/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798168409
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhQ06UrEeOg/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1797968454
+    },
     {
       "red": "x",
       "url": "https://x.com/sh1sudo0l_/status/2132321324986937656",
@@ -280,27 +301,6 @@ Dreamers.autoContenido("shisudool", {
       "titulo": "",
       "vistas": 23,
       "fecha": 1790985764
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DeAtjWsDYgU/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790985274
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DeAOmfYse0l/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790969046
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@shisudool/video/7692152785319595284",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790968884
     }
   ]
 });

@@ -1,5 +1,5 @@
 Dreamers.autoContenido("la-cabra-geek", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
     "https://vt.tiktok.com/ZSsUwyrh1/",
     "https://vt.tiktok.com/ZSsUwY8MX/",
@@ -8,14 +8,14 @@ Dreamers.autoContenido("la-cabra-geek", {
     "https://vt.tiktok.com/ZSsUwvodW/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DhUEFzZtnnM/",
     "https://www.instagram.com/reel/DhCAOzjNk_n/",
     "https://www.instagram.com/reel/Dg9GgoPtMxR/",
     "https://www.instagram.com/reel/Dg74w3lNHdp/",
     "https://www.instagram.com/reel/Dg73QAstsNy/",
     "https://www.instagram.com/reel/Dg5yZH7zwq-/",
     "https://www.instagram.com/reel/Df4oS1ntVWO/",
-    "https://www.instagram.com/reel/Df3SR3Gtszv/",
-    "https://www.instagram.com/reel/Df2hdt2tStr/"
+    "https://www.instagram.com/reel/Df3SR3Gtszv/"
   ],
   "fijados": [
     "https://vt.tiktok.com/ZSsUwyrh1/",
@@ -59,6 +59,13 @@ Dreamers.autoContenido("la-cabra-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": null
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhUEFzZtnnM/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798077075
     },
     {
       "red": "instagram",
@@ -178,6 +185,27 @@ Dreamers.autoContenido("la-cabra-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1783124191
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@la_cabra_geek/video/7219564650785178629",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1680935884
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/reel/3884399575040497/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "facebook",
+      "url": "https://www.facebook.com/jubelkis.urrutia/posts/pfbid0JrZ2YUtzFKRiMYu6AstsvyaecQMVDvq4pv2FanDkDxZ2Lb7cCk1e7P6tfe6DWdPNl",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     },
     {
       "red": "facebook",

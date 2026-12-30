@@ -1,32 +1,35 @@
 Dreamers.autoContenido("pollino", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
-    "https://www.youtube.com/watch?v=5vR5v_b6AfY",
-    "https://www.youtube.com/watch?v=X49tbq0Rgqs",
-    "https://www.youtube.com/watch?v=YpUCDpW8hTI",
-    "https://www.youtube.com/watch?v=Wty3oBsfYOg",
-    "https://www.youtube.com/watch?v=BQQrXVEYpVg"
+    "https://www.youtube.com/watch?v=YmCVFsCf1H0",
+    "https://www.youtube.com/watch?v=pHXNN4oJ_NA",
+    "https://www.youtube.com/watch?v=UUZMDxVVLds",
+    "https://www.youtube.com/watch?v=ZCTV7IKUB7A",
+    "https://www.youtube.com/watch?v=_xGe2A64JOI"
   ],
   "reserva": [
+    "https://www.youtube.com/watch?v=5vR5v_b6AfY",
+    "https://www.youtube.com/watch?v=YpUCDpW8hTI",
+    "https://www.youtube.com/watch?v=Wty3oBsfYOg",
+    "https://www.youtube.com/watch?v=BQQrXVEYpVg",
     "https://www.youtube.com/watch?v=SGt5uiGtqXs",
     "https://www.youtube.com/watch?v=cf4ZxO-ZQGA",
     "https://www.youtube.com/watch?v=ftOQ8E64tPA",
-    "https://www.youtube.com/watch?v=HPvDW8YHyzc",
-    "https://www.youtube.com/watch?v=OOhVQC0K8Fs",
-    "https://www.youtube.com/watch?v=eQbNnthjts4",
-    "https://www.youtube.com/watch?v=pk6xSyb3p90",
-    "https://www.youtube.com/watch?v=L0Q9Mm1Qm2w"
+    "https://www.youtube.com/watch?v=OOhVQC0K8Fs"
   ],
   "vistas": {
+    "https://www.youtube.com/watch?v=YmCVFsCf1H0": 1866,
+    "https://www.youtube.com/watch?v=pHXNN4oJ_NA": 2046,
+    "https://www.youtube.com/watch?v=UUZMDxVVLds": 244,
+    "https://www.youtube.com/watch?v=ZCTV7IKUB7A": 453,
+    "https://www.youtube.com/watch?v=_xGe2A64JOI": 16315,
     "https://www.youtube.com/watch?v=5vR5v_b6AfY": 10605,
-    "https://www.youtube.com/watch?v=X49tbq0Rgqs": 6186,
     "https://www.youtube.com/watch?v=YpUCDpW8hTI": 679,
     "https://www.youtube.com/watch?v=Wty3oBsfYOg": 534,
     "https://www.youtube.com/watch?v=BQQrXVEYpVg": 673,
     "https://www.youtube.com/watch?v=SGt5uiGtqXs": 2476,
     "https://www.youtube.com/watch?v=cf4ZxO-ZQGA": 1148,
     "https://www.youtube.com/watch?v=ftOQ8E64tPA": 5325,
-    "https://www.youtube.com/watch?v=HPvDW8YHyzc": 29919,
     "https://www.youtube.com/watch?v=OOhVQC0K8Fs": 357,
     "https://www.youtube.com/watch?v=eQbNnthjts4": 1189,
     "https://www.youtube.com/watch?v=pk6xSyb3p90": 368,
@@ -56,15 +59,18 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=1bCvJJoqft8": 217
   },
   "titulos": {
+    "https://www.youtube.com/watch?v=YmCVFsCf1H0": "Por estas razones para perder un juego de Play Station comprado en cuenta digital comparti",
+    "https://www.youtube.com/watch?v=pHXNN4oJ_NA": "Se están quemando los PS5 ? Cuidado con estos ajustes! Monólogo #15 / Parte 7,8,9",
+    "https://www.youtube.com/watch?v=UUZMDxVVLds": "Se están quemando los PS5 ? Cuidado con estos ajustes! Monólogo #15 / Parte 4,5,6",
+    "https://www.youtube.com/watch?v=ZCTV7IKUB7A": "Se están quemando los PS5 ? Cuidado con estos ajustes! Monólogo #15 / Parte 4",
+    "https://www.youtube.com/watch?v=_xGe2A64JOI": "Ganga o Estafa? Compré PS4 en U$50 en mal estado / Se podrá reparar ?",
     "https://www.youtube.com/watch?v=5vR5v_b6AfY": "Cuidado al comprar una cuenta digital en PS5 / por estas 3 razones puede perder su juego M",
-    "https://www.youtube.com/watch?v=X49tbq0Rgqs": "Se están quemando los PS5 ? Cuidado con estos ajustes! Monólogo #15",
     "https://www.youtube.com/watch?v=YpUCDpW8hTI": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X / Parte 3",
     "https://www.youtube.com/watch?v=Wty3oBsfYOg": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X / Parte 2",
     "https://www.youtube.com/watch?v=BQQrXVEYpVg": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X / Parte 1",
     "https://www.youtube.com/watch?v=SGt5uiGtqXs": "Ganga o Estafa?  5 juegos de PS3  en físico a cambio de 5 juegos digitales /Monólogo #21",
     "https://www.youtube.com/watch?v=cf4ZxO-ZQGA": "Ganga o Estafa ? - compré este PS4 con GoldHen / Parte 3",
     "https://www.youtube.com/watch?v=ftOQ8E64tPA": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X",
-    "https://www.youtube.com/watch?v=HPvDW8YHyzc": "Ganga o Estafa ? - compré este PS4 con GoldHenMonólogo #18",
     "https://www.youtube.com/watch?v=OOhVQC0K8Fs": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
     "https://www.youtube.com/watch?v=eQbNnthjts4": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
     "https://www.youtube.com/watch?v=pk6xSyb3p90": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
@@ -96,17 +102,45 @@ Dreamers.autoContenido("pollino", {
   "candidatas": [
     {
       "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=YmCVFsCf1H0",
+      "titulo": "Por estas razones para perder un juego de Play Station comprado en cuenta digital comparti",
+      "vistas": 1866,
+      "fecha": 1798556430
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=pHXNN4oJ_NA",
+      "titulo": "Se están quemando los PS5 ? Cuidado con estos ajustes! Monólogo #15 / Parte 7,8,9",
+      "vistas": 2046,
+      "fecha": 1798477474
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=UUZMDxVVLds",
+      "titulo": "Se están quemando los PS5 ? Cuidado con estos ajustes! Monólogo #15 / Parte 4,5,6",
+      "vistas": 244,
+      "fecha": 1798476830
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=ZCTV7IKUB7A",
+      "titulo": "Se están quemando los PS5 ? Cuidado con estos ajustes! Monólogo #15 / Parte 4",
+      "vistas": 453,
+      "fecha": 1798476186
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=_xGe2A64JOI",
+      "titulo": "Ganga o Estafa? Compré PS4 en U$50 en mal estado / Se podrá reparar ?",
+      "vistas": 16315,
+      "fecha": 1798210801
+    },
+    {
+      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=5vR5v_b6AfY",
       "titulo": "Cuidado al comprar una cuenta digital en PS5 / por estas 3 razones puede perder su juego M",
       "vistas": 10605,
       "fecha": 1797865227
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=X49tbq0Rgqs",
-      "titulo": "Se están quemando los PS5 ? Cuidado con estos ajustes! Monólogo #15",
-      "vistas": 6186,
-      "fecha": 1797778827
     },
     {
       "red": "youtube",
@@ -149,13 +183,6 @@ Dreamers.autoContenido("pollino", {
       "titulo": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X",
       "vistas": 5325,
       "fecha": 1797530635
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=HPvDW8YHyzc",
-      "titulo": "Ganga o Estafa ? - compré este PS4 con GoldHenMonólogo #18",
-      "vistas": 29919,
-      "fecha": 1797217567
     },
     {
       "red": "youtube",
@@ -352,27 +379,6 @@ Dreamers.autoContenido("pollino", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795580463
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7710663699576507669",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795278792
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7710636510541876501",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795272461
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@pollinot/video/7709731472294350086",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1795061741
     }
   ]
 });

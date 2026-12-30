@@ -1,23 +1,37 @@
 Dreamers.autoContenido("thepeggo", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
+    "https://www.instagram.com/reel/DhWndkYNYoe/",
+    "https://www.instagram.com/reel/DhT6B0ePoC1/",
     "https://www.instagram.com/p/DgbCDbsmILO/",
     "https://www.instagram.com/reel/DgVy9kAv6nU/",
-    "https://www.instagram.com/reel/DgUc6YEpgq9/",
-    "https://www.tiktok.com/@thepeggonic/video/7712261897155890438",
-    "https://www.tiktok.com/@thepeggonic/video/7712028359584156935"
+    "https://www.instagram.com/reel/DgUc6YEpgq9/"
   ],
   "reserva": [
+    "https://www.tiktok.com/@thepeggonic/video/7712261897155890438",
+    "https://www.tiktok.com/@thepeggonic/video/7712028359584156935",
     "https://www.tiktok.com/@thepeggonic/video/7711858466112998664",
     "https://www.tiktok.com/@thepeggonic/video/7711493247109008647",
     "https://www.tiktok.com/@thepeggonic/video/7710906820012969224",
     "https://www.tiktok.com/@thepeggonic/video/7710540354306575623",
     "https://www.tiktok.com/@thepeggonic/video/7710538373978524936",
-    "https://www.tiktok.com/@thepeggonic/video/7710441881431248136",
-    "https://www.tiktok.com/@thepeggonic/video/7710411562242149640",
-    "https://www.tiktok.com/@thepeggonic/video/7710407515409861896"
+    "https://www.tiktok.com/@thepeggonic/video/7710441881431248136"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhWndkYNYoe/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798162729
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhT6B0ePoC1/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798071800
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DgbCDbsmILO/",
@@ -283,20 +297,6 @@ Dreamers.autoContenido("thepeggo", {
       "titulo": "",
       "vistas": null,
       "fecha": 1772659882
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DVHPTODAbbd/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1771876941
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DVG6_dvDa6n/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1771866293
     }
   ]
 });

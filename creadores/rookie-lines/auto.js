@@ -1,5 +1,5 @@
 Dreamers.autoContenido("rookie-lines", {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-29",
   "elegidos": [
     "https://www.instagram.com/reel/Dg_N14gxXz2/",
     "https://www.instagram.com/reel/Dg9LzlLRp4W/",

@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Marmota Geek",
   "ciudad": "Managua",
   "correo": "jalex.paramo@gmail.com",
-  "seguidores": "15.4K",
+  "seguidores": "15.5K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -27,12 +27,12 @@ Dreamers.talento({
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@marmotageek",
-      "seguidores": "387"
+      "seguidores": "419"
     },
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/marmotageek/",
-      "seguidores": "802"
+      "seguidores": "833"
     },
     {
       "plataforma": "Facebook",
