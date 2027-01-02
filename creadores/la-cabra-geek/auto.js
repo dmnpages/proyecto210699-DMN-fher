@@ -1,5 +1,5 @@
 Dreamers.autoContenido("la-cabra-geek", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://vt.tiktok.com/ZSsUwyrh1/",
     "https://vt.tiktok.com/ZSsUwY8MX/",

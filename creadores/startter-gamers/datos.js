@@ -20,7 +20,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/starttergamers/",
-      "seguidores": "500"
+      "seguidores": "499"
     },
     {
       "plataforma": "Twitch",
@@ -79,7 +79,7 @@ Dreamers.talento({
     }
   ],
   "dato": {
-    "valor": "52.1K",
+    "valor": "52.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

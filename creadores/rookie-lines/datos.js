@@ -21,7 +21,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/rookie.lines14?jplx=MXk5YXV5ZnFvdmY4",
-      "seguidores": "129"
+      "seguidores": "130"
     }
   ],
   "formatos": [

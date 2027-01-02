@@ -1,23 +1,37 @@
 Dreamers.autoContenido("elvis-thedrumshow", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
+    "https://www.instagram.com/p/Dhq4go-MKgk/",
+    "https://www.instagram.com/reel/DhoG1CDswH_/",
     "https://www.instagram.com/reel/DhbTeXxMV3A/",
     "https://www.instagram.com/reel/DhYmnxrMCA8/",
-    "https://www.instagram.com/reel/DhTx0DuMWWm/",
-    "https://www.instagram.com/reel/Dg_xPKdSmXB/",
-    "https://www.instagram.com/reel/Dg_blLqPY6s/"
+    "https://www.instagram.com/reel/DhTx0DuMWWm/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dg_xPKdSmXB/",
+    "https://www.instagram.com/reel/Dg_blLqPY6s/",
     "https://www.instagram.com/reel/Dg-zr1QBvvz/",
     "https://www.instagram.com/reel/Dg9GQ03uJok/",
     "https://www.instagram.com/p/Dg9DPQ8ARpD/",
     "https://www.instagram.com/p/Dgu9DuEBS7Y/",
     "https://www.instagram.com/reel/DgdZBmasE3u/",
-    "https://www.instagram.com/reel/Dga30xmMn8e/",
-    "https://www.instagram.com/reel/Dga1typxDRo/",
-    "https://www.instagram.com/reel/DgTM0nqMdvc/"
+    "https://www.instagram.com/reel/Dga30xmMn8e/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dhq4go-MKgk/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798842756
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhoG1CDswH_/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798749599
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhbTeXxMV3A/",
@@ -283,20 +297,6 @@ Dreamers.autoContenido("elvis-thedrumshow", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794447097
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfiznFgsTWL/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794276784
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@elvisthedrumshow/video/7705995613183151378",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794191918
     }
   ]
 });

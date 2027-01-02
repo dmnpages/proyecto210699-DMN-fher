@@ -30,7 +30,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/chinelaplay",
-      "seguidores": "692"
+      "seguidores": "691"
     }
   ],
   "formatos": [
@@ -45,7 +45,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "41.1K",
+    "valor": "41.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

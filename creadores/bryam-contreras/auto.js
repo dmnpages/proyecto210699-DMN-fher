@@ -1,5 +1,5 @@
 Dreamers.autoContenido("bryam-contreras", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://kick.com/soybryam06c",
     "https://www.instagram.com/p/DUNIfJ5AGxP/",

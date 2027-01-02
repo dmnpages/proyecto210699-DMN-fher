@@ -1,41 +1,27 @@
 Dreamers.autoContenido("flamera", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
     "https://www.tiktok.com/@_flamera_/video/7682579946350316820",
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401",
-    "https://www.instagram.com/reel/DhjmeXUJEIZ/",
-    "https://www.instagram.com/reel/DhhEIPRpBHk/"
+    "https://www.instagram.com/reel/Dhqxj8GJRTf/",
+    "https://www.instagram.com/reel/Dhl4Y7wJDC_/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DhjmeXUJEIZ/",
+    "https://www.instagram.com/reel/DhhEIPRpBHk/",
     "https://www.instagram.com/reel/Dhefh1xpuau/",
     "https://www.instagram.com/reel/DhbIinNpAsJ/",
     "https://www.instagram.com/p/DhZAT8FFkw3/",
-    "https://www.youtube.com/watch?v=GjoeoQGqjlg",
     "https://www.instagram.com/reel/DhYqX1xpYhL/",
     "https://www.instagram.com/reel/DhViGhyp1mH/",
-    "https://www.instagram.com/reel/DhUCIL2JjxV/",
-    "https://www.youtube.com/watch?v=47ep9yAoS24"
+    "https://www.instagram.com/reel/DhUCIL2JjxV/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DfLbpBwsdfF/",
     "https://www.tiktok.com/@_flamera_/video/7682579946350316820",
     "https://www.tiktok.com/@_flamera_/video/7705253289486470401"
   ],
-  "vistas": {
-    "https://www.youtube.com/watch?v=GjoeoQGqjlg": 1583,
-    "https://www.youtube.com/watch?v=47ep9yAoS24": 3,
-    "https://www.youtube.com/watch?v=g2w7llSX86g": 2902,
-    "https://www.youtube.com/watch?v=U1NlmfEWKHs": 1792,
-    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": 1326
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=GjoeoQGqjlg": "aca te 6 secretos navideños en video Juegos que tal vez no conocías 😊felices fiestas 🫶🏻 #n",
-    "https://www.youtube.com/watch?v=47ep9yAoS24": "Mi honesta reacción al Trailer de la Película de zelda jaja 🤭😆 #zeldamovie",
-    "https://www.youtube.com/watch?v=g2w7llSX86g": "5 animes con finales perfectos 🙂‍↕️ #animes #topanime #codegeass",
-    "https://www.youtube.com/watch?v=U1NlmfEWKHs": "7 recomendaciones de Anime para ver en Netflix Latinoamérica #netflix #animerecommendation",
-    "https://www.youtube.com/watch?v=TI1jBZ_SPNA": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi"
-  },
   "candidatas": [
     {
       "red": "instagram",
@@ -57,6 +43,20 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794019082
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhqxj8GJRTf/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798839113
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhl4Y7wJDC_/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798674920
     },
     {
       "red": "instagram",
@@ -94,13 +94,6 @@ Dreamers.autoContenido("flamera", {
       "fecha": 1798242866
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=GjoeoQGqjlg",
-      "titulo": "aca te 6 secretos navideños en video Juegos que tal vez no conocías 😊felices fiestas 🫶🏻 #n",
-      "vistas": 1583,
-      "fecha": 1798231819
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhYqX1xpYhL/",
       "titulo": "",
@@ -120,13 +113,6 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1798076046
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=47ep9yAoS24",
-      "titulo": "Mi honesta reacción al Trailer de la Película de zelda jaja 🤭😆 #zeldamovie",
-      "vistas": 3,
-      "fecha": 1797999112
     },
     {
       "red": "instagram",
@@ -162,13 +148,6 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1797474456
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=g2w7llSX86g",
-      "titulo": "5 animes con finales perfectos 🙂‍↕️ #animes #topanime #codegeass",
-      "vistas": 2902,
-      "fecha": 1797447319
     },
     {
       "red": "instagram",
@@ -227,13 +206,6 @@ Dreamers.autoContenido("flamera", {
       "fecha": 1796695510
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=U1NlmfEWKHs",
-      "titulo": "7 recomendaciones de Anime para ver en Netflix Latinoamérica #netflix #animerecommendation",
-      "vistas": 1792,
-      "fecha": 1796612966
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgoKFwaJP-7/",
       "titulo": "",
@@ -267,13 +239,6 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1796267115
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=TI1jBZ_SPNA",
-      "titulo": "Un npc me robo el auto en mi cara 🤣 en GTA VI  #gta6 #gtavi",
-      "vistas": 1326,
-      "fecha": 1796264748
     },
     {
       "red": "instagram",
@@ -316,6 +281,27 @@ Dreamers.autoContenido("flamera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795915351
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DfTRyHJpvKj/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1793755732
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Db1BJS2p7FD/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1786297925
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DZEM6TUp14r/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1780364960
     }
   ]
 });

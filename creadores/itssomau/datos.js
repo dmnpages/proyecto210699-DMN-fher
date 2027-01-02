@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Itssomau",
   "ciudad": "Managua",
   "correo": "Sooyoungrcastro@gmail.com",
-  "seguidores": "18.4K",
+  "seguidores": "18.3K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "posicionFoto": "50% 50%",
@@ -19,12 +19,12 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/syngmau_/",
-      "seguidores": "372"
+      "seguidores": "376"
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@springtrap1584",
-      "seguidores": "18K",
+      "seguidores": "17.9K",
       "clave": true
     }
   ],
@@ -37,7 +37,7 @@ Dreamers.talento({
     "Eventos"
   ],
   "dato": {
-    "valor": "788.8K",
+    "valor": "789.1K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

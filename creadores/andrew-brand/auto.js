@@ -1,11 +1,11 @@
 Dreamers.autoContenido("andrew-brand", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
+    "https://www.instagram.com/reel/DhoGWTnvhcs/",
     "https://www.instagram.com/reel/DhjUlduOACU/",
     "https://www.instagram.com/reel/DhOje4qOh1n/",
     "https://www.instagram.com/p/DhOHEQYxR0b/",
-    "https://www.instagram.com/reel/Dg35gLFRGRk/",
-    "https://www.youtube.com/watch?v=i82NxV-Wts4"
+    "https://www.instagram.com/reel/Dg35gLFRGRk/"
   ],
   "reserva": [
     "https://www.instagram.com/reel/DgOZCZ3uPAg/",
@@ -18,14 +18,19 @@ Dreamers.autoContenido("andrew-brand", {
     "https://www.tiktok.com/@marka_nerd2.0/video/7709988512296160520"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=i82NxV-Wts4": 1723,
     "https://www.youtube.com/watch?v=C03wnfnLqyk": 4
   },
   "titulos": {
-    "https://www.youtube.com/watch?v=i82NxV-Wts4": "#fypシ #anime #maomao",
     "https://www.youtube.com/watch?v=C03wnfnLqyk": "#monsterhigh #mattel"
   },
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhoGWTnvhcs/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798749348
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhjUlduOACU/",
@@ -53,13 +58,6 @@ Dreamers.autoContenido("andrew-brand", {
       "titulo": "",
       "vistas": null,
       "fecha": 1797132000
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=i82NxV-Wts4",
-      "titulo": "#fypシ #anime #maomao",
-      "vistas": 1723,
-      "fecha": 1795779818
     },
     {
       "red": "instagram",

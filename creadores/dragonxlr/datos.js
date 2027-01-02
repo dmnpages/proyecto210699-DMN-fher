@@ -20,7 +20,7 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/dragonxlrgames/",
-      "seguidores": "220"
+      "seguidores": "222"
     },
     {
       "plataforma": "Tiktok",
@@ -60,7 +60,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "41.1K",
+    "valor": "41.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

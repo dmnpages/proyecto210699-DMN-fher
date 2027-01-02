@@ -1,23 +1,37 @@
 Dreamers.autoContenido("liss-hana", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
+    "https://www.instagram.com/reel/DhnmjtSBcHq/",
+    "https://www.instagram.com/reel/Dhk2VenNnlN/",
     "https://www.instagram.com/reel/DhduKMJv6bV/",
     "https://www.instagram.com/p/DhV83VrP50H/",
-    "https://www.instagram.com/reel/DhTQ7RaPjgM/",
-    "https://www.instagram.com/p/DhTABifPHZI/",
-    "https://www.instagram.com/reel/DhSoeKdM_m_/"
+    "https://www.instagram.com/reel/DhTQ7RaPjgM/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DhTABifPHZI/",
+    "https://www.instagram.com/reel/DhSoeKdM_m_/",
     "https://www.instagram.com/reel/DhOKCdGPSM1/",
     "https://www.instagram.com/reel/DhNjgwBh799/",
     "https://www.instagram.com/reel/DhMVLH2BCrP/",
     "https://www.instagram.com/reel/DhK-F7BBBXS/",
     "https://www.instagram.com/p/DhKTpVsmyi4/",
-    "https://www.instagram.com/reel/DhJgxC-Pf8L/",
-    "https://www.instagram.com/reel/DhHA3pFuIex/",
-    "https://www.instagram.com/reel/DhGud38PxJS/"
+    "https://www.instagram.com/reel/DhJgxC-Pf8L/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhnmjtSBcHq/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798732680
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhk2VenNnlN/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798640289
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhduKMJv6bV/",
@@ -283,20 +297,6 @@ Dreamers.autoContenido("liss-hana", {
       "titulo": "",
       "vistas": null,
       "fecha": 1794711106
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@lisshana/video/7708223397343284500",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794710615
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/DfpUQUttza4/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794495226
     }
   ]
 });

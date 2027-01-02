@@ -1,5 +1,5 @@
 Dreamers.autoContenido("shizuku", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.tiktok.com/@shizucu860/video/7090016252177531910"
   ],

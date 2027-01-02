@@ -26,7 +26,7 @@ Dreamers.talento({
     {
       "plataforma": "TikTok",
       "enlace": "https://www.tiktok.com/@waifu_louise?_r=1&_t=ZS-9CJGlfYA7Mc",
-      "seguidores": "998"
+      "seguidores": "997"
     }
   ],
   "formatos": [

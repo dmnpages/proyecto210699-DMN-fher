@@ -1,33 +1,27 @@
 Dreamers.autoContenido("marmota-geek", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
-    "https://www.youtube.com/watch?v=gjvnntTt_UI",
+    "https://www.instagram.com/reel/DhqtsaSq5BK/",
+    "https://www.instagram.com/reel/Dho8YfBqxEQ/",
+    "https://www.instagram.com/reel/Dhlm4L7Kcwg/",
     "https://www.instagram.com/reel/Dhi6lorqDcH/",
-    "https://www.youtube.com/watch?v=f0iUKTvO3xc",
-    "https://www.instagram.com/reel/DhiWK6VqRrE/",
-    "https://www.youtube.com/watch?v=fq9i2GZTnkU"
+    "https://www.instagram.com/reel/DhiWK6VqRrE/"
   ],
   "reserva": [
+    "https://www.youtube.com/watch?v=fq9i2GZTnkU",
     "https://www.instagram.com/reel/DhgXvoaq_gf/",
     "https://www.youtube.com/watch?v=9oCr_dfnC1M",
     "https://www.instagram.com/reel/Dhfv0qqKYwe/",
     "https://www.youtube.com/watch?v=oCZW5SD7qF4",
     "https://www.instagram.com/reel/Dhdv9nSqeeO/",
     "https://www.youtube.com/watch?v=wIa_iygAFFA",
-    "https://www.instagram.com/reel/DhdJzpHKpJM/",
-    "https://www.youtube.com/watch?v=4whU6NSVXkQ"
+    "https://www.instagram.com/reel/DhdJzpHKpJM/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=gjvnntTt_UI": 2099,
-    "https://www.youtube.com/watch?v=f0iUKTvO3xc": 1213,
     "https://www.youtube.com/watch?v=fq9i2GZTnkU": 1434,
     "https://www.youtube.com/watch?v=9oCr_dfnC1M": 1326,
     "https://www.youtube.com/watch?v=oCZW5SD7qF4": 1567,
     "https://www.youtube.com/watch?v=wIa_iygAFFA": 760,
-    "https://www.youtube.com/watch?v=4whU6NSVXkQ": 2089,
-    "https://www.youtube.com/watch?v=JSgSAPs_feg": 8476,
-    "https://www.youtube.com/watch?v=Ox2OU6brENw": 1431,
-    "https://www.youtube.com/watch?v=V_BZqKgyBJc": 1767,
     "https://www.youtube.com/watch?v=6mLl3WZsknQ": 1361,
     "https://www.youtube.com/watch?v=tV9QSP6_aRA": 1717,
     "https://www.youtube.com/watch?v=7qQnCyytzhI": 1477,
@@ -41,16 +35,10 @@ Dreamers.autoContenido("marmota-geek", {
     "https://www.youtube.com/watch?v=0IFk3Cfgd-I": 250
   },
   "titulos": {
-    "https://www.youtube.com/watch?v=gjvnntTt_UI": "¿Y si Ultrón vuelve con los Marvel Zombies en Avengers: Secret Wars?",
-    "https://www.youtube.com/watch?v=f0iUKTvO3xc": "Los poderes de Dragon Ball Z que intentábamos hacer en secundariaa",
     "https://www.youtube.com/watch?v=fq9i2GZTnkU": "¿Y si Spider-Gwen salva al Peter de Andrew Garfield en Secret Wars?",
     "https://www.youtube.com/watch?v=9oCr_dfnC1M": "Le preguntamos a un mangaka japonés por qué empezó a dibujar | Takuya Kurita y el manga de",
     "https://www.youtube.com/watch?v=oCZW5SD7qF4": "¿Doctor Doom sacrificó a su familia? La teoría de Mephisto",
     "https://www.youtube.com/watch?v=wIa_iygAFFA": "Del hobby a la profesión ¿Qué hace que una convención geek dé el salto?",
-    "https://www.youtube.com/watch?v=4whU6NSVXkQ": "¿Otra vez Raditz? Así era ver Dragon Ball Z en la televisión de los 90",
-    "https://www.youtube.com/watch?v=JSgSAPs_feg": "¿Por qué Doctor Doom mató a miles de Tony Stark? | Avengers Doomsday",
-    "https://www.youtube.com/watch?v=Ox2OU6brENw": "El error que puede arruinar tu manga, según un mangaka japonés",
-    "https://www.youtube.com/watch?v=V_BZqKgyBJc": "Avengers Doomsday: 5 regiones de Battleworld explicadas | Secret Wars",
     "https://www.youtube.com/watch?v=6mLl3WZsknQ": "¿Cómo se contrata a un actor de Hollywood para Comic Con Nicaragua?",
     "https://www.youtube.com/watch?v=tV9QSP6_aRA": "¿Qué es lo mejor de ser mangaka? Takuya Kurita y su mensaje para Nicaragua",
     "https://www.youtube.com/watch?v=7qQnCyytzhI": "¿Qué sorprendió a este mangaka japonés de Nicaragua? 🇳🇮",
@@ -65,11 +53,25 @@ Dreamers.autoContenido("marmota-geek", {
   },
   "candidatas": [
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=gjvnntTt_UI",
-      "titulo": "¿Y si Ultrón vuelve con los Marvel Zombies en Avengers: Secret Wars?",
-      "vistas": 2099,
-      "fecha": 1798575813
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhqtsaSq5BK/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798837085
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dho8YfBqxEQ/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798777677
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhlm4L7Kcwg/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798665739
     },
     {
       "red": "instagram",
@@ -77,13 +79,6 @@ Dreamers.autoContenido("marmota-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1798575410
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=f0iUKTvO3xc",
-      "titulo": "Los poderes de Dragon Ball Z que intentábamos hacer en secundariaa",
-      "vistas": 1213,
-      "fecha": 1798556572
     },
     {
       "red": "instagram",
@@ -149,25 +144,11 @@ Dreamers.autoContenido("marmota-geek", {
       "fecha": 1798382062
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=4whU6NSVXkQ",
-      "titulo": "¿Otra vez Raditz? Así era ver Dragon Ball Z en la televisión de los 90",
-      "vistas": 2089,
-      "fecha": 1798315553
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhbKjVuKEvT/",
       "titulo": "",
       "vistas": null,
       "fecha": 1798315344
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=JSgSAPs_feg",
-      "titulo": "¿Por qué Doctor Doom mató a miles de Tony Stark? | Avengers Doomsday",
-      "vistas": 8476,
-      "fecha": 1798299460
     },
     {
       "red": "instagram",
@@ -177,25 +158,11 @@ Dreamers.autoContenido("marmota-geek", {
       "fecha": 1798298180
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Ox2OU6brENw",
-      "titulo": "El error que puede arruinar tu manga, según un mangaka japonés",
-      "vistas": 1431,
-      "fecha": 1798237355
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhY0l9hK0Wz/",
       "titulo": "",
       "vistas": null,
       "fecha": 1798236722
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=V_BZqKgyBJc",
-      "titulo": "Avengers Doomsday: 5 regiones de Battleworld explicadas | Secret Wars",
-      "vistas": 1767,
-      "fecha": 1798151844
     },
     {
       "red": "youtube",
@@ -343,6 +310,27 @@ Dreamers.autoContenido("marmota-geek", {
       "titulo": "",
       "vistas": null,
       "fecha": 1797263941
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DgGfs26BzBg/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1795474305
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@marmotageek/video/7015733674528834566",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1633477787
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=zqC6HuSzaww",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

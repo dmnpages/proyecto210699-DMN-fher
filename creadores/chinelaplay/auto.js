@@ -1,23 +1,51 @@
 Dreamers.autoContenido("chinelaplay", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
-    "https://www.instagram.com/reel/DhibChrByZx/",
+    "https://www.instagram.com/reel/DhqoetmB9SB/",
+    "https://www.instagram.com/reel/DhqNh5ktcW3/",
+    "https://www.instagram.com/reel/DhoG26OBbxO/",
+    "https://www.instagram.com/reel/DhjxlNoBr8u/",
+    "https://www.instagram.com/reel/DhibChrByZx/"
+  ],
+  "reserva": [
     "https://www.instagram.com/reel/DhheAqiB2mB/",
     "https://www.instagram.com/reel/DhgBLOpB11n/",
     "https://www.instagram.com/reel/DhZenTABoU6/",
-    "https://www.instagram.com/reel/DhTt4Eyh7VE/"
-  ],
-  "reserva": [
+    "https://www.instagram.com/reel/DhTt4Eyh7VE/",
     "https://www.instagram.com/reel/DhS9S7eBYXA/",
     "https://www.instagram.com/reel/DhReXgOh5gI/",
     "https://www.instagram.com/reel/DhN486YNsoP/",
-    "https://www.instagram.com/reel/DhMlbF3BECa/",
-    "https://www.instagram.com/reel/DhLxEENBlVD/",
-    "https://www.instagram.com/reel/DhHE0fTB6-t/",
-    "https://www.instagram.com/reel/DhEVNfqBzdl/",
-    "https://www.instagram.com/reel/Dg7dgtGxvv8/"
+    "https://www.instagram.com/reel/DhMlbF3BECa/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhqoetmB9SB/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798834351
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhqNh5ktcW3/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798820222
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhoG26OBbxO/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798749615
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhjxlNoBr8u/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798604242
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhibChrByZx/",
@@ -269,34 +297,6 @@ Dreamers.autoContenido("chinelaplay", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793114469
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/De_TzTlBJMZ/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793085702
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/De2oFN8h_Hz/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792794345
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@chinelaplay/video/7699992155963608341",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792794129
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/DezMF1ZkTXL/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792679006
     }
   ]
 });

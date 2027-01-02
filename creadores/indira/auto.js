@@ -1,5 +1,5 @@
 Dreamers.autoContenido("indira", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.youtube.com/watch?v=K9iESToN4v8",
     "https://www.instagram.com/reel/Dhgqgk2RCOw/",

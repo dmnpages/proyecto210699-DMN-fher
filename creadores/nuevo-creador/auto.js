@@ -1,23 +1,37 @@
 Dreamers.autoContenido("nuevo-creador", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
+    "https://www.instagram.com/reel/DhqMtLwA7Ef/",
+    "https://www.instagram.com/reel/DhoarNvCLUE/",
     "https://www.instagram.com/reel/DhiTfs7i2Ni/",
     "https://www.instagram.com/p/DhgrNGpo0GZ/",
-    "https://www.instagram.com/p/DhYS0L8JVb_/",
-    "https://www.instagram.com/reel/DhWyJ7TgCXa/",
-    "https://www.instagram.com/p/DhWoId7AAx8/"
+    "https://www.instagram.com/p/DhYS0L8JVb_/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DhWyJ7TgCXa/",
+    "https://www.instagram.com/p/DhWoId7AAx8/",
     "https://www.instagram.com/reel/DhRFQkFi6Vp/",
     "https://www.instagram.com/reel/DhOh7tPCJCk/",
     "https://www.instagram.com/reel/DhMVv_agprJ/",
     "https://www.instagram.com/reel/DhJNgdtiFgR/",
     "https://www.instagram.com/reel/DhJKb2vCnQA/",
-    "https://www.instagram.com/reel/DhJI6ddCx0P/",
-    "https://www.instagram.com/p/Dg-zpFHBqC_/",
-    "https://www.instagram.com/reel/Dg-DRzMCza6/"
+    "https://www.instagram.com/reel/DhJI6ddCx0P/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhqMtLwA7Ef/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798819790
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhoarNvCLUE/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798760005
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhiTfs7i2Ni/",

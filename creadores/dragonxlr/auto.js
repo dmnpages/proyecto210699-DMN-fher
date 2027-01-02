@@ -1,31 +1,31 @@
 Dreamers.autoContenido("dragonxlr", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.twitch.tv/dragonxlrgames",
+    "https://www.instagram.com/reel/DhnpM7ENk1C/",
     "https://www.instagram.com/reel/DhX2BhQNlHZ/",
     "https://www.instagram.com/p/DhXNalJtegB/",
-    "https://www.youtube.com/watch?v=ndze7wklYFs",
-    "https://www.instagram.com/reel/DhWEpXTN53N/"
+    "https://www.youtube.com/watch?v=ndze7wklYFs"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DhWEpXTN53N/",
     "https://www.youtube.com/watch?v=Zqtj80NXRsc",
     "https://www.instagram.com/reel/DhT0b0_Nolz/",
     "https://www.youtube.com/watch?v=Y60qHNJCWMg",
     "https://www.instagram.com/reel/Dg_l1_Ftyc8/",
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8",
     "https://www.instagram.com/p/Dgf69OXNICb/",
-    "https://www.instagram.com/p/Dgd4jTmsyBR/",
-    "https://www.instagram.com/p/DgdbhvqtVHS/"
+    "https://www.instagram.com/p/Dgd4jTmsyBR/"
   ],
   "fijados": [
     "https://www.twitch.tv/dragonxlrgames"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=ndze7wklYFs": 123,
+    "https://www.youtube.com/watch?v=ndze7wklYFs": 125,
     "https://www.youtube.com/watch?v=Zqtj80NXRsc": 21,
     "https://www.youtube.com/watch?v=Y60qHNJCWMg": 9,
     "https://www.youtube.com/watch?v=dwBDV9G7Ey8": 146,
-    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 48,
+    "https://www.youtube.com/watch?v=1HhK0nV_MZ8": 50,
     "https://www.youtube.com/watch?v=z9jiOFx5qfA": 1168,
     "https://www.youtube.com/watch?v=sAM4NgS3JZo": 918
   },
@@ -48,6 +48,13 @@ Dreamers.autoContenido("dragonxlr", {
     },
     {
       "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhnpM7ENk1C/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798734067
+    },
+    {
+      "red": "instagram",
       "url": "https://www.instagram.com/reel/DhX2BhQNlHZ/",
       "titulo": "",
       "vistas": null,
@@ -64,7 +71,7 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=ndze7wklYFs",
       "titulo": "¿Por qué cuando nace un bebé le decimos neonato? | Enfermería",
-      "vistas": 123,
+      "vistas": 125,
       "fecha": 1798145696
     },
     {
@@ -141,7 +148,7 @@ Dreamers.autoContenido("dragonxlr", {
       "red": "youtube",
       "url": "https://www.youtube.com/watch?v=1HhK0nV_MZ8",
       "titulo": "¡Mike Leal nos cuenta qué piensa de Nicaragua y cuál ha sido su personaje más difícil! #Mi",
-      "vistas": 48,
+      "vistas": 50,
       "fecha": 1796035172
     },
     {
@@ -311,13 +318,6 @@ Dreamers.autoContenido("dragonxlr", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793733470
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@dragonxlr/video/7703804499550424338",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1793681760
     }
   ]
 });

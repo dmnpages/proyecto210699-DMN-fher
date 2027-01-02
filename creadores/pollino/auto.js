@@ -1,5 +1,5 @@
 Dreamers.autoContenido("pollino", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.youtube.com/watch?v=YmCVFsCf1H0",
     "https://www.youtube.com/watch?v=pHXNN4oJ_NA",
@@ -15,7 +15,7 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=HLHuQ3mTS-o",
     "https://www.youtube.com/watch?v=ers-2kib5sc",
     "https://www.youtube.com/watch?v=MEcsTTrpnC4",
-    "https://www.youtube.com/watch?v=_xGe2A64JOI"
+    "https://www.youtube.com/watch?v=2FwbJ0hFePI"
   ],
   "vistas": {
     "https://www.youtube.com/watch?v=YmCVFsCf1H0": 2455,
@@ -30,7 +30,6 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=HLHuQ3mTS-o": 3510,
     "https://www.youtube.com/watch?v=ers-2kib5sc": 1327,
     "https://www.youtube.com/watch?v=MEcsTTrpnC4": 3388,
-    "https://www.youtube.com/watch?v=_xGe2A64JOI": 16579,
     "https://www.youtube.com/watch?v=2FwbJ0hFePI": 2449,
     "https://www.youtube.com/watch?v=jbqY0GMbu9I": 1847,
     "https://www.youtube.com/watch?v=X49tbq0Rgqs": 6186,
@@ -39,7 +38,6 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=BQQrXVEYpVg": 673,
     "https://www.youtube.com/watch?v=SGt5uiGtqXs": 2476,
     "https://www.youtube.com/watch?v=cf4ZxO-ZQGA": 1148,
-    "https://www.youtube.com/watch?v=ftOQ8E64tPA": 5325,
     "https://www.youtube.com/watch?v=OOhVQC0K8Fs": 357,
     "https://www.youtube.com/watch?v=eQbNnthjts4": 1189,
     "https://www.youtube.com/watch?v=pk6xSyb3p90": 368,
@@ -70,7 +68,6 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=HLHuQ3mTS-o": "3 cosas a considerar para no quemar PS5 al jugar GTA VI Monólogo #14",
     "https://www.youtube.com/watch?v=ers-2kib5sc": "Cómo configurar el control de PS5 para que le dure más la batería ?",
     "https://www.youtube.com/watch?v=MEcsTTrpnC4": "Cómo conectar PS5 Fat usado por primera vez ? (Video para novatos)",
-    "https://www.youtube.com/watch?v=_xGe2A64JOI": "Ganga o Estafa? Compré PS4 en U$50 en mal estado / Se podrá reparar ?",
     "https://www.youtube.com/watch?v=2FwbJ0hFePI": "Acciones Sencillas para cuidar la vida útil de un PS5 Monólogo #11",
     "https://www.youtube.com/watch?v=jbqY0GMbu9I": "Ganga o Estafa?  5 juegos de PS3  en físico a cambio de 5 juegos digitales / Parte 3",
     "https://www.youtube.com/watch?v=X49tbq0Rgqs": "Se están quemando los PS5 ? Cuidado con estos ajustes! Monólogo #15",
@@ -79,7 +76,6 @@ Dreamers.autoContenido("pollino", {
     "https://www.youtube.com/watch?v=BQQrXVEYpVg": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X / Parte 1",
     "https://www.youtube.com/watch?v=SGt5uiGtqXs": "Ganga o Estafa?  5 juegos de PS3  en físico a cambio de 5 juegos digitales /Monólogo #21",
     "https://www.youtube.com/watch?v=cf4ZxO-ZQGA": "Ganga o Estafa ? - compré este PS4 con GoldHen / Parte 3",
-    "https://www.youtube.com/watch?v=ftOQ8E64tPA": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X",
     "https://www.youtube.com/watch?v=OOhVQC0K8Fs": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
     "https://www.youtube.com/watch?v=eQbNnthjts4": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
     "https://www.youtube.com/watch?v=pk6xSyb3p90": "Estas 3 Cosas Necesitará el próximo Project Helix para explotar en ventas / videoblog #3 /",
@@ -184,13 +180,6 @@ Dreamers.autoContenido("pollino", {
     },
     {
       "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=_xGe2A64JOI",
-      "titulo": "Ganga o Estafa? Compré PS4 en U$50 en mal estado / Se podrá reparar ?",
-      "vistas": 16579,
-      "fecha": 1798210801
-    },
-    {
-      "red": "youtube",
       "url": "https://www.youtube.com/watch?v=2FwbJ0hFePI",
       "titulo": "Acciones Sencillas para cuidar la vida útil de un PS5 Monólogo #11",
       "vistas": 2449,
@@ -244,13 +233,6 @@ Dreamers.autoContenido("pollino", {
       "titulo": "Ganga o Estafa ? - compré este PS4 con GoldHen / Parte 3",
       "vistas": 1148,
       "fecha": 1797690919
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=ftOQ8E64tPA",
-      "titulo": "Ganga o Estafa?  Me dieron PS4 Fat  con magia a cambio de Xbox One X",
-      "vistas": 5325,
-      "fecha": 1797530635
     },
     {
       "red": "youtube",
@@ -377,6 +359,20 @@ Dreamers.autoContenido("pollino", {
       "titulo": "",
       "vistas": null,
       "fecha": 1792990172
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/De8dbvSvAHx/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1792990089
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dd68JUpvo44/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1790791598
     }
   ]
 });

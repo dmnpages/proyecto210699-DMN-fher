@@ -16,12 +16,12 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/darrellgarcia182",
-      "seguidores": "219"
+      "seguidores": "221"
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@darrellig",
-      "seguidores": "468"
+      "seguidores": "466"
     }
   ],
   "formatos": [
@@ -31,7 +31,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "1.4K",
+    "valor": "1.5K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [

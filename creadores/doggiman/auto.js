@@ -1,23 +1,37 @@
 Dreamers.autoContenido("doggiman", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
+    "https://www.instagram.com/reel/DhpM3gPAZ7L/",
+    "https://www.instagram.com/reel/DhosQQwADPv/",
     "https://www.instagram.com/reel/DhbUgFmhz-H/",
     "https://www.instagram.com/reel/DhWzjsMgFCc/",
-    "https://www.instagram.com/reel/DhSHb7CgjRW/",
-    "https://www.instagram.com/reel/Dg-TDk0gBP6/",
-    "https://www.instagram.com/p/Dg8grAtgX5b/"
+    "https://www.instagram.com/reel/DhSHb7CgjRW/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dg-TDk0gBP6/",
+    "https://www.instagram.com/p/Dg8grAtgX5b/",
     "https://www.instagram.com/p/Dg6iTDdgytQ/",
     "https://www.instagram.com/reel/Dg5vNHVSDAn/",
     "https://www.instagram.com/reel/Dgy_f6nA5dS/",
     "https://www.instagram.com/reel/DgoydVXx4sq/",
     "https://www.instagram.com/reel/Dgb4smmBNtY/",
-    "https://www.instagram.com/reel/DgWiu71ADmJ/",
-    "https://www.instagram.com/reel/DgDXQdHzUnR/",
-    "https://www.tiktok.com/@doggiman7/video/7711051863415721224"
+    "https://www.instagram.com/reel/DgWiu71ADmJ/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhpM3gPAZ7L/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798786320
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhosQQwADPv/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798769221
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhbUgFmhz-H/",
@@ -283,20 +297,6 @@ Dreamers.autoContenido("doggiman", {
       "titulo": "",
       "vistas": null,
       "fecha": 1791520026
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@doggiman7/video/7694518851022867732",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1791519776
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Dd25_d_guGG/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790656251
     }
   ]
 });

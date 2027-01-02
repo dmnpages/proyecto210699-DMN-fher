@@ -1,5 +1,5 @@
 Dreamers.autoContenido("gmetall", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.instagram.com/p/Dhd6aTJztNlFhYSXxBE19T_DQIe5NiW-yEaox40/",
     "https://www.instagram.com/p/Dhd6MpATZ8kC9wTRyyclM8vy79K6fHf5Nto2sw0/",

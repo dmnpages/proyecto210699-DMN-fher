@@ -1,55 +1,29 @@
 Dreamers.autoContenido("kimera", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
-    "https://www.youtube.com/watch?v=A34cDjfR6YE",
     "https://www.instagram.com/reel/DhGTa8OvbkR/",
-    "https://www.youtube.com/watch?v=3Ry2zgTs0MU",
     "https://www.instagram.com/reel/DhD1D9avy4o/",
-    "https://www.instagram.com/reel/DhBQFxvvYph/"
+    "https://www.instagram.com/reel/DhBQFxvvYph/",
+    "https://www.instagram.com/reel/DgrMNDPMKyN/",
+    "https://www.instagram.com/p/DgqON8NiVxt/"
   ],
   "reserva": [
-    "https://www.instagram.com/reel/DgrMNDPMKyN/",
-    "https://www.instagram.com/p/DgqON8NiVxt/",
     "https://www.instagram.com/reel/DghEuEMP7s1/",
     "https://www.instagram.com/p/DgdWOsyEYdi/",
     "https://www.instagram.com/p/DgakI2InX9g/",
     "https://www.instagram.com/reel/DgQdq2YvDnZ/",
-    "https://www.youtube.com/watch?v=ivLugKZK8Dk",
-    "https://www.instagram.com/reel/DgLpJFFvZ_j/"
+    "https://www.instagram.com/reel/DgLpJFFvZ_j/",
+    "https://www.tiktok.com/@kimerasm/video/7711879654684069127",
+    "https://www.tiktok.com/@kimerasm/video/7711513714188504338",
+    "https://www.tiktok.com/@kimerasm/video/7711477824737103111"
   ],
-  "vistas": {
-    "https://www.youtube.com/watch?v=A34cDjfR6YE": 4667,
-    "https://www.youtube.com/watch?v=3Ry2zgTs0MU": 3210,
-    "https://www.youtube.com/watch?v=ivLugKZK8Dk": 17,
-    "https://www.youtube.com/watch?v=-JGiNhICdXI": 50
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=A34cDjfR6YE": "Xbox 360 ¿vale la pena? #xbox #xbox360 #gaming",
-    "https://www.youtube.com/watch?v=3Ry2zgTs0MU": "LA MEJOR CONSOLA de 2026 #nintendo #nintendoswitch2 #switch2 #gaming",
-    "https://www.youtube.com/watch?v=ivLugKZK8Dk": "NO COMPRES ESTÁ TARJETA GRÁFICA #pcgaming #pcgamer #gaming #nvidia #tarjetagráfica",
-    "https://www.youtube.com/watch?v=-JGiNhICdXI": "NO COMPRES la PS4 #playstation #playstation4 #ps4 #gaming"
-  },
   "candidatas": [
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=A34cDjfR6YE",
-      "titulo": "Xbox 360 ¿vale la pena? #xbox #xbox360 #gaming",
-      "vistas": 4667,
-      "fecha": 1797616741
-    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhGTa8OvbkR/",
       "titulo": "",
       "vistas": null,
       "fecha": 1797615351
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=3Ry2zgTs0MU",
-      "titulo": "LA MEJOR CONSOLA de 2026 #nintendo #nintendoswitch2 #switch2 #gaming",
-      "vistas": 3210,
-      "fecha": 1797538168
     },
     {
       "red": "instagram",
@@ -108,13 +82,6 @@ Dreamers.autoContenido("kimera", {
       "fecha": 1795808785
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=ivLugKZK8Dk",
-      "titulo": "NO COMPRES ESTÁ TARJETA GRÁFICA #pcgaming #pcgamer #gaming #nvidia #tarjetagráfica",
-      "vistas": 17,
-      "fecha": 1795806823
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DgLpJFFvZ_j/",
       "titulo": "",
@@ -141,13 +108,6 @@ Dreamers.autoContenido("kimera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795468345
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=-JGiNhICdXI",
-      "titulo": "NO COMPRES la PS4 #playstation #playstation4 #ps4 #gaming",
-      "vistas": 50,
-      "fecha": 1795463303
     },
     {
       "red": "tiktok",
@@ -309,6 +269,34 @@ Dreamers.autoContenido("kimera", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793738079
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@kimerasm/video/7015329833446654982",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1633383760
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=kkT4XVMhaRU",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ezr4eRSE8ok",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=Hw_VvB369WQ",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

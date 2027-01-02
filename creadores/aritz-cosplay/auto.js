@@ -1,5 +1,5 @@
 Dreamers.autoContenido("aritz-cosplay", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.instagram.com/p/Dhb6KgiDr4T/",
     "https://www.instagram.com/reel/Dd0HE9DOlca/",

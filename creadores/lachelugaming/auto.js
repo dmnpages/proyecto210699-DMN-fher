@@ -1,68 +1,29 @@
 Dreamers.autoContenido("lachelugaming", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
-    "https://www.youtube.com/watch?v=7LnDcgf6CM4",
     "https://www.instagram.com/reel/Dg4XFtxsB5S/",
-    "https://www.youtube.com/watch?v=zh8Y7njm2Tg",
     "https://www.instagram.com/reel/Dg4QuFYyUiu/",
-    "https://www.youtube.com/watch?v=OTo328W0TOw"
-  ],
-  "reserva": [
     "https://www.instagram.com/reel/Dg1cKA8sqB4/",
     "https://x.com/LaCheluGaming/status/2131557561736274264",
-    "https://x.com/LaCheluGaming/status/2131478600482484408",
-    "https://www.youtube.com/watch?v=oHE_XkyXtEQ",
+    "https://x.com/LaCheluGaming/status/2131478600482484408"
+  ],
+  "reserva": [
     "https://www.instagram.com/reel/Dfs7IXGhDr-/",
-    "https://www.youtube.com/watch?v=rJc9XXxCUYA",
     "https://www.instagram.com/reel/DfimLC7Tfrs/",
-    "https://www.youtube.com/watch?v=NIAZFeqcvQs"
+    "https://www.instagram.com/reel/Dfa2d2OKnrn/",
+    "https://x.com/LaCheluGaming/status/2117388978856792294",
+    "https://www.instagram.com/reel/DfFY9XAhCGy/",
+    "https://x.com/LaCheluGaming/status/2100949017068699836",
+    "https://www.instagram.com/reel/DdU83SSj6on/",
+    "https://www.instagram.com/reel/DdPzSSfiJy0/"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=7LnDcgf6CM4": 11454,
-    "https://www.youtube.com/watch?v=zh8Y7njm2Tg": 116,
-    "https://www.youtube.com/watch?v=OTo328W0TOw": 22408,
-    "https://www.youtube.com/watch?v=oHE_XkyXtEQ": 1310,
-    "https://www.youtube.com/watch?v=rJc9XXxCUYA": 3476,
-    "https://www.youtube.com/watch?v=NIAZFeqcvQs": 1903,
-    "https://www.youtube.com/watch?v=5Y3X3xkaW58": 2329,
-    "https://www.youtube.com/watch?v=er4k2aHaV-k": 1470,
-    "https://www.youtube.com/watch?v=rKk_1J_VE1g": 1271,
-    "https://www.youtube.com/watch?v=xcLUZnydScI": 1418,
-    "https://www.youtube.com/watch?v=TVwVrBxb5-U": 1208,
     "https://x.com/LaCheluGaming/status/2093444698430194118": 151,
-    "https://www.youtube.com/watch?v=lxmMD3Irka0": 1141,
     "https://x.com/LaCheluGaming/status/2092365391997673614": 131,
     "https://x.com/LaCheluGaming/status/2091911682251424233": 33,
-    "https://x.com/LaCheluGaming/status/2091655345433129260": 2,
-    "https://www.youtube.com/watch?v=eR_TBpr466Y": 2711,
-    "https://www.youtube.com/watch?v=lp6owX-lO9k": 221,
-    "https://www.youtube.com/watch?v=wDMrKHG2hP0": 1255
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=7LnDcgf6CM4": "Rubius en Argentina 2026",
-    "https://www.youtube.com/watch?v=zh8Y7njm2Tg": "Vinito Barato de Luzu",
-    "https://www.youtube.com/watch?v=OTo328W0TOw": "Rubius en Argentina❤️",
-    "https://www.youtube.com/watch?v=oHE_XkyXtEQ": "Feliz Pumpe",
-    "https://www.youtube.com/watch?v=rJc9XXxCUYA": "Sos Rubier y jugas Ocarina of Time",
-    "https://www.youtube.com/watch?v=NIAZFeqcvQs": "No soporté la voz de Navi 😂",
-    "https://www.youtube.com/watch?v=5Y3X3xkaW58": "Manca vs Mario",
-    "https://www.youtube.com/watch?v=er4k2aHaV-k": "Comen en frente de los pobres😡",
-    "https://www.youtube.com/watch?v=rKk_1J_VE1g": "Que no se pierda la costumbre",
-    "https://www.youtube.com/watch?v=xcLUZnydScI": "Hablé muy pronto",
-    "https://www.youtube.com/watch?v=TVwVrBxb5-U": "1500",
-    "https://www.youtube.com/watch?v=lxmMD3Irka0": "Ezio mi religión!",
-    "https://www.youtube.com/watch?v=eR_TBpr466Y": "REPITO!",
-    "https://www.youtube.com/watch?v=lp6owX-lO9k": "Aniversario! CHELU DAY",
-    "https://www.youtube.com/watch?v=wDMrKHG2hP0": "SIX SEVEN!!!"
+    "https://x.com/LaCheluGaming/status/2091655345433129260": 2
   },
   "candidatas": [
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=7LnDcgf6CM4",
-      "titulo": "Rubius en Argentina 2026",
-      "vistas": 11454,
-      "fecha": 1797147708
-    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dg4XFtxsB5S/",
@@ -71,25 +32,11 @@ Dreamers.autoContenido("lachelugaming", {
       "fecha": 1797147512
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=zh8Y7njm2Tg",
-      "titulo": "Vinito Barato de Luzu",
-      "vistas": 116,
-      "fecha": 1797144684
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dg4QuFYyUiu/",
       "titulo": "",
       "vistas": null,
       "fecha": 1797144173
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=OTo328W0TOw",
-      "titulo": "Rubius en Argentina❤️",
-      "vistas": 22408,
-      "fecha": 1797049951
     },
     {
       "red": "instagram",
@@ -113,13 +60,6 @@ Dreamers.autoContenido("lachelugaming", {
       "fecha": 1797019073
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=oHE_XkyXtEQ",
-      "titulo": "Feliz Pumpe",
-      "vistas": 1310,
-      "fecha": 1794616320
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dfs7IXGhDr-/",
       "titulo": "",
@@ -127,25 +67,11 @@ Dreamers.autoContenido("lachelugaming", {
       "fecha": 1794616271
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=rJc9XXxCUYA",
-      "titulo": "Sos Rubier y jugas Ocarina of Time",
-      "vistas": 3476,
-      "fecha": 1794269777
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DfimLC7Tfrs/",
       "titulo": "",
       "vistas": null,
       "fecha": 1794269739
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=NIAZFeqcvQs",
-      "titulo": "No soporté la voz de Navi 😂",
-      "vistas": 1903,
-      "fecha": 1794009928
     },
     {
       "red": "instagram",
@@ -162,13 +88,6 @@ Dreamers.autoContenido("lachelugaming", {
       "fecha": 1793659846
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=5Y3X3xkaW58",
-      "titulo": "Manca vs Mario",
-      "vistas": 2329,
-      "fecha": 1793289867
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DfFY9XAhCGy/",
       "titulo": "",
@@ -183,25 +102,11 @@ Dreamers.autoContenido("lachelugaming", {
       "fecha": 1789740254
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=er4k2aHaV-k",
-      "titulo": "Comen en frente de los pobres😡",
-      "vistas": 1470,
-      "fecha": 1789516961
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DdU83SSj6on/",
       "titulo": "",
       "vistas": null,
       "fecha": 1789516906
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=rKk_1J_VE1g",
-      "titulo": "Que no se pierda la costumbre",
-      "vistas": 1271,
-      "fecha": 1789344148
     },
     {
       "red": "instagram",
@@ -211,25 +116,11 @@ Dreamers.autoContenido("lachelugaming", {
       "fecha": 1789344112
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=xcLUZnydScI",
-      "titulo": "Hablé muy pronto",
-      "vistas": 1418,
-      "fecha": 1788739325
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dc9xs_7Drwr/",
       "titulo": "",
       "vistas": null,
       "fecha": 1788739303
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=TVwVrBxb5-U",
-      "titulo": "1500",
-      "vistas": 1208,
-      "fecha": 1788481882
     },
     {
       "red": "instagram",
@@ -251,13 +142,6 @@ Dreamers.autoContenido("lachelugaming", {
       "titulo": "",
       "vistas": 151,
       "fecha": 1787951085
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=lxmMD3Irka0",
-      "titulo": "Ezio mi religión!",
-      "vistas": 1141,
-      "fecha": 1787760430
     },
     {
       "red": "instagram",
@@ -288,13 +172,6 @@ Dreamers.autoContenido("lachelugaming", {
       "fecha": 1787524470
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=eR_TBpr466Y",
-      "titulo": "REPITO!",
-      "vistas": 2711,
-      "fecha": 1787270606
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DcSAP1ZjlM1/",
       "titulo": "",
@@ -309,20 +186,6 @@ Dreamers.autoContenido("lachelugaming", {
       "fecha": 1787195451
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=lp6owX-lO9k",
-      "titulo": "Aniversario! CHELU DAY",
-      "vistas": 221,
-      "fecha": 1787195448
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=wDMrKHG2hP0",
-      "titulo": "SIX SEVEN!!!",
-      "vistas": 1255,
-      "fecha": 1787155444
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DcOkqJ_DeSV/",
       "titulo": "",
@@ -335,6 +198,111 @@ Dreamers.autoContenido("lachelugaming", {
       "titulo": "",
       "vistas": null,
       "fecha": 1787069012
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=7LnDcgf6CM4",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=zh8Y7njm2Tg",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=OTo328W0TOw",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=oHE_XkyXtEQ",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=rJc9XXxCUYA",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=NIAZFeqcvQs",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=5Y3X3xkaW58",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=er4k2aHaV-k",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=rKk_1J_VE1g",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=xcLUZnydScI",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=TVwVrBxb5-U",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=lxmMD3Irka0",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=eR_TBpr466Y",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=lp6owX-lO9k",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=wDMrKHG2hP0",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

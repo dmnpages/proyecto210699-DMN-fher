@@ -2,7 +2,7 @@ Dreamers.talento({
   "nombre": "Jade Road",
   "ciudad": "Estelí",
   "correo": "zjade1516@gmail.com",
-  "seguidores": "2.1K",
+  "seguidores": "2.2K",
   "descripcion": "Creadora de contenido y VTuber dedicada a las transmisiones en vivo en TikTok, enfocada principalmente en gameplays de Fortnite y Roblox.",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -17,7 +17,7 @@ Dreamers.talento({
     {
       "plataforma": "TikTok",
       "enlace": "https://www.tiktok.com/@jaderoad?_r=1&_t=ZS-9BrBAtNL6c0",
-      "seguidores": "2.1K"
+      "seguidores": "2.2K"
     }
   ],
   "formatos": [
@@ -28,7 +28,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "31.3K",
+    "valor": "31.6K",
     "texto": "Likes totales en TikTok"
   },
   "frames": [],

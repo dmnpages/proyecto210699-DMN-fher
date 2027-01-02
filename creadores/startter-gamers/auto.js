@@ -1,42 +1,28 @@
 Dreamers.autoContenido("startter-gamers", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.twitch.tv/starttergamers",
     "https://www.facebook.com/reel/2324700334988065/",
-    "https://www.instagram.com/p/DhfyQHDRTQ-/",
-    "https://www.instagram.com/reel/DhdYSP3ycJ_/",
-    "https://www.instagram.com/reel/Dhb1Z0cN3w4/"
+    "https://www.instagram.com/p/Dhq2f1PmEMh/",
+    "https://www.instagram.com/p/DhogfudJ2eD/",
+    "https://www.instagram.com/reel/DhlCO0Hg2GM/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DhfyQHDRTQ-/",
+    "https://www.instagram.com/reel/DhdYSP3ycJ_/",
+    "https://www.instagram.com/reel/Dhb1Z0cN3w4/",
     "https://www.instagram.com/reel/DhWe90fBGEo/",
     "https://www.instagram.com/reel/DhS6fCGR-D3/",
     "https://www.instagram.com/reel/DhRTeC-OCVe/",
     "https://www.instagram.com/p/DhQkXB0x5n5/",
-    "https://www.instagram.com/reel/DhQZZIeRwt2/",
-    "https://www.instagram.com/p/DhQV-UUHL6M/",
-    "https://www.instagram.com/reel/DhHO1ItpB0D/",
-    "https://www.instagram.com/reel/DhAzx4FxcNq/"
+    "https://www.instagram.com/reel/DhQZZIeRwt2/"
   ],
   "fijados": [
     "https://www.twitch.tv/starttergamers",
     "https://www.facebook.com/reel/2324700334988065/"
   ],
   "vistas": {
-    "https://www.facebook.com/reel/2324700334988065/": 5,
-    "https://www.youtube.com/watch?v=jOBdtMDs26s": 1244,
-    "https://www.youtube.com/watch?v=r_VDXWiwKKY": 1317,
-    "https://www.youtube.com/watch?v=iL6eqWLA4XU": 378,
-    "https://www.youtube.com/watch?v=Q1eFThuJVmk": 659,
-    "https://www.youtube.com/watch?v=4ajLbtFwqaU": 477,
-    "https://www.youtube.com/watch?v=Ei8Z5WPJtf0": 403
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=jOBdtMDs26s": "No hay mayor aventura, que la travesia del héroe. #nintendo #starttergamers",
-    "https://www.youtube.com/watch?v=r_VDXWiwKKY": "Death Mountain - Ocarina Of Time #starttergamers #nintendo",
-    "https://www.youtube.com/watch?v=iL6eqWLA4XU": "La Cueva Secreta en la region de los Zora. #nintendo #starttergamers",
-    "https://www.youtube.com/watch?v=Q1eFThuJVmk": "Link Vs Dark Link #nintendo #starttergamers #gamer",
-    "https://www.youtube.com/watch?v=4ajLbtFwqaU": "Ocarina Of Time es Hermoso #nintendo #gamer #starttergamers",
-    "https://www.youtube.com/watch?v=Ei8Z5WPJtf0": "Eres Hermoso Coraje. 😍 #nintendo #gamer #starttergamers"
+    "https://www.facebook.com/reel/2324700334988065/": 5
   },
   "candidatas": [
     {
@@ -52,6 +38,27 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": 5,
       "fecha": null
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/Dhq2f1PmEMh/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798841700
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhogfudJ2eD/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798763056
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhlCO0Hg2GM/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798646526
     },
     {
       "red": "instagram",
@@ -159,13 +166,6 @@ Dreamers.autoContenido("startter-gamers", {
       "fecha": 1797134686
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=jOBdtMDs26s",
-      "titulo": "No hay mayor aventura, que la travesia del héroe. #nintendo #starttergamers",
-      "vistas": 1244,
-      "fecha": 1797102719
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dg0-JUmO6qA/",
       "titulo": "",
@@ -194,46 +194,11 @@ Dreamers.autoContenido("startter-gamers", {
       "fecha": 1796941653
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=r_VDXWiwKKY",
-      "titulo": "Death Mountain - Ocarina Of Time #starttergamers #nintendo",
-      "vistas": 1317,
-      "fecha": 1796912204
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dgu71qdR-if/",
       "titulo": "",
       "vistas": null,
       "fecha": 1796831235
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=iL6eqWLA4XU",
-      "titulo": "La Cueva Secreta en la region de los Zora. #nintendo #starttergamers",
-      "vistas": 378,
-      "fecha": 1796763959
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Q1eFThuJVmk",
-      "titulo": "Link Vs Dark Link #nintendo #starttergamers #gamer",
-      "vistas": 659,
-      "fecha": 1796763880
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=4ajLbtFwqaU",
-      "titulo": "Ocarina Of Time es Hermoso #nintendo #gamer #starttergamers",
-      "vistas": 477,
-      "fecha": 1796763813
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=Ei8Z5WPJtf0",
-      "titulo": "Eres Hermoso Coraje. 😍 #nintendo #gamer #starttergamers",
-      "vistas": 403,
-      "fecha": 1796763744
     },
     {
       "red": "instagram",
@@ -318,6 +283,27 @@ Dreamers.autoContenido("startter-gamers", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795809601
+    },
+    {
+      "red": "tiktok",
+      "url": "https://www.tiktok.com/@starttergamers/video/7062763825053139974",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1644427847
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=62V3FXhKrTw",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=5GG4hN5oiTo",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

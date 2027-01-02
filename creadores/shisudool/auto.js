@@ -1,5 +1,5 @@
 Dreamers.autoContenido("shisudool", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.instagram.com/reel/DhYg_1bPmq5/",
     "https://www.instagram.com/p/DhWyS6uRm3w/",

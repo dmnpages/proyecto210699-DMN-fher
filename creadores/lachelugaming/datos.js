@@ -27,7 +27,7 @@ Dreamers.talento({
     {
       "plataforma": "Twitch",
       "enlace": "https://www.twitch.tv/lachelugaming",
-      "seguidores": "386"
+      "seguidores": "387"
     },
     {
       "plataforma": "X",
@@ -48,7 +48,7 @@ Dreamers.talento({
     "Gaming"
   ],
   "dato": {
-    "valor": "56.9K",
+    "valor": "57K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

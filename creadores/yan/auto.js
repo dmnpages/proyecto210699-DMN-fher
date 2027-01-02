@@ -1,21 +1,21 @@
 Dreamers.autoContenido("yan", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.tiktok.com/@yanfluu/video/7707762349758827784",
-    "https://www.instagram.com/reel/DhgVkd9swPX/",
-    "https://www.instagram.com/reel/Dhd1r6tsS9F/",
-    "https://www.instagram.com/reel/DhT4vmwsufy/",
-    "https://www.instagram.com/reel/DhTkKfrMfuW/"
+    "https://www.instagram.com/reel/DhoRcUvMYrV/",
+    "https://www.instagram.com/reel/Dhlacnaskej/",
+    "https://www.instagram.com/reel/Dhky00VsaY-/",
+    "https://www.instagram.com/reel/DhgVkd9swPX/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dhd1r6tsS9F/",
+    "https://www.instagram.com/reel/DhT4vmwsufy/",
+    "https://www.instagram.com/reel/DhTkKfrMfuW/",
     "https://www.instagram.com/reel/DhRYYZPsIvZ/",
     "https://www.instagram.com/reel/DhOa_TIM05j/",
     "https://www.instagram.com/reel/DhOLGhRsLAN/",
     "https://www.instagram.com/reel/DhLeTbNsXbg/",
-    "https://www.instagram.com/reel/DhJO4jEsYVe/",
-    "https://www.instagram.com/reel/DhHNgI7Mus7/",
-    "https://www.instagram.com/reel/Dg_UjEHNHNU/",
-    "https://www.instagram.com/reel/Dg-8CAZsv4e/"
+    "https://www.instagram.com/reel/DhJO4jEsYVe/"
   ],
   "fijados": [
     "https://www.tiktok.com/@yanfluu/video/7707762349758827784"
@@ -27,9 +27,7 @@ Dreamers.autoContenido("yan", {
     "https://www.tiktok.com/@yanfluu/video/7711930966725430546": 54100,
     "https://www.tiktok.com/@yanfluu/video/7711881898296904968": 1630,
     "https://www.tiktok.com/@yanfluu/video/7711579174737104146": 13500,
-    "https://www.tiktok.com/@yanfluu/video/7710772990341827847": 1199,
-    "https://www.tiktok.com/@yanfluu/video/7710436948002737416": 6895,
-    "https://www.tiktok.com/@yanfluu/video/7710095846087462152": 9252
+    "https://www.tiktok.com/@yanfluu/video/7710772990341827847": 1199
   },
   "candidatas": [
     {
@@ -38,6 +36,27 @@ Dreamers.autoContenido("yan", {
       "titulo": "",
       "vistas": 9123,
       "fecha": 1794603269
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhoRcUvMYrV/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798755164
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhlacnaskej/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798659222
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/Dhky00VsaY-/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798638449
     },
     {
       "red": "instagram",
@@ -290,27 +309,6 @@ Dreamers.autoContenido("yan", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795288448
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@yanfluu/video/7710436948002737416",
-      "titulo": "",
-      "vistas": 6895,
-      "fecha": 1795225997
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@yanfluu/video/7710095846087462152",
-      "titulo": "",
-      "vistas": 9252,
-      "fecha": 1795146578
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/reel/Df0w1R-sV3G/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1794879307
     }
   ]
 });

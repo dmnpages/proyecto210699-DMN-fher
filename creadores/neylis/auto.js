@@ -1,5 +1,5 @@
 Dreamers.autoContenido("neylis", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.instagram.com/p/DHKbXaAsaRc/",
     "https://www.instagram.com/p/DegFjN8FdA0/",
@@ -8,14 +8,14 @@ Dreamers.autoContenido("neylis", {
     "https://www.tiktok.com/@_neylis_0/video/7704852496937798919"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DhmiklTFQno/",
     "https://www.instagram.com/p/DhkDRU4lsjR/",
     "https://www.instagram.com/p/DhkB1g4led8/",
     "https://www.instagram.com/p/DhW-fwnmLOF/",
     "https://www.instagram.com/p/DhMuGHllWKw/",
     "https://www.instagram.com/p/Dg_0YuUFQuU/",
     "https://www.instagram.com/p/Dg_zxx2lVNt/",
-    "https://www.instagram.com/reel/Dg8vLhmBHrM/",
-    "https://www.instagram.com/reel/Dg1GNCYhRG4/"
+    "https://www.instagram.com/reel/Dg8vLhmBHrM/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DHKbXaAsaRc/",
@@ -59,6 +59,13 @@ Dreamers.autoContenido("neylis", {
       "titulo": "",
       "vistas": null,
       "fecha": 1793925766
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhmiklTFQno/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798697036
     },
     {
       "red": "instagram",

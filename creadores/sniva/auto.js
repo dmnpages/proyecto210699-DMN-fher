@@ -1,23 +1,37 @@
 Dreamers.autoContenido("sniva", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
+    "https://www.instagram.com/p/DhpGZs3OR9e/",
+    "https://www.instagram.com/reel/DhmUaAvuozN/",
     "https://www.instagram.com/p/DhXCdLxO5D7/",
     "https://www.instagram.com/reel/DhWAhPooq_9/",
-    "https://www.instagram.com/reel/DhTtVcuhU4k/",
-    "https://www.instagram.com/p/DhRqbccO4fW/",
-    "https://www.instagram.com/p/DhHascwOtAR/"
+    "https://www.instagram.com/reel/DhTtVcuhU4k/"
   ],
   "reserva": [
+    "https://www.instagram.com/p/DhRqbccO4fW/",
+    "https://www.instagram.com/p/DhHascwOtAR/",
     "https://www.instagram.com/reel/DhF5fTsIuMh/",
     "https://www.instagram.com/reel/DhEZVejhjbk/",
     "https://www.instagram.com/p/Dg-ncvQov1g/",
     "https://www.instagram.com/p/Dg8Z-0fEsPi/",
     "https://www.instagram.com/reel/Dg8Ea52SVyf/",
-    "https://www.instagram.com/reel/Dgp5ZlvIKFc/",
-    "https://www.instagram.com/reel/DgVg847oKV-/",
-    "https://www.instagram.com/reel/DgN-o-QIFAT/"
+    "https://www.instagram.com/reel/Dgp5ZlvIKFc/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DhpGZs3OR9e/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798782930
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhmUaAvuozN/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798689609
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/p/DhXCdLxO5D7/",
@@ -283,20 +297,6 @@ Dreamers.autoContenido("sniva", {
       "titulo": "",
       "vistas": null,
       "fecha": 1792014766
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@sniva2509/video/7696585265673932038",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1792000901
-    },
-    {
-      "red": "tiktok",
-      "url": "https://www.tiktok.com/@sniva2509/video/7695839098518375732",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1791827170
     }
   ]
 });

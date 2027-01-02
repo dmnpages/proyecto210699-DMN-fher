@@ -1,5 +1,5 @@
 Dreamers.autoContenido("sirmitu", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.instagram.com/p/DdcoZDEh6DP/",
     "https://www.instagram.com/p/DcxFpOGhxAP/",
@@ -8,14 +8,14 @@ Dreamers.autoContenido("sirmitu", {
     "https://www.tiktok.com/@sir.mitu/video/7611373185551961351"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DhrSb58Bvgt/",
     "https://www.instagram.com/p/DgWHvNvDfzF/",
     "https://www.instagram.com/reel/Dd7ltQ5Ma6p/",
     "https://www.instagram.com/reel/DdcoZDEh6DP/",
     "https://www.instagram.com/reel/Dc4iab1hcUO/",
     "https://www.instagram.com/reel/DcxFpOGhxAP/",
     "https://www.instagram.com/p/DbEub3mNiWV/",
-    "https://www.instagram.com/reel/DYBaRzzP-dq/",
-    "https://www.instagram.com/reel/DRi4PFfkWMY/"
+    "https://www.instagram.com/reel/DYBaRzzP-dq/"
   ],
   "fijados": [
     "https://www.instagram.com/p/DdcoZDEh6DP/",
@@ -59,6 +59,13 @@ Dreamers.autoContenido("sirmitu", {
       "titulo": "",
       "vistas": null,
       "fecha": 1772160917
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhrSb58Bvgt/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798856348
     },
     {
       "red": "instagram",

@@ -1,7 +1,7 @@
 Dreamers.talento({
   "nombre": "Sniva",
   "ciudad": "Granada",
-  "seguidores": "16.1K",
+  "seguidores": "16K",
   "descripcion": "",
   "foto": "foto-admin.webp",
   "seo": "",
@@ -19,17 +19,17 @@ Dreamers.talento({
     {
       "plataforma": "Instagram",
       "enlace": "https://www.instagram.com/sniva2509/",
-      "seguidores": "795"
+      "seguidores": "833"
     },
     {
       "plataforma": "Tiktok",
       "enlace": "https://www.tiktok.com/@sniva2509/",
-      "seguidores": "354"
+      "seguidores": "407"
     },
     {
       "plataforma": "Facebook",
       "enlace": "https://www.facebook.com/sniva1825",
-      "seguidores": "14.2K",
+      "seguidores": "14K",
       "clave": true
     },
     {
@@ -57,7 +57,7 @@ Dreamers.talento({
     "Anime y cultura pop"
   ],
   "dato": {
-    "valor": "24.2K",
+    "valor": "41.2K",
     "texto": "Likes totales en TikTok"
   },
   "frames": []

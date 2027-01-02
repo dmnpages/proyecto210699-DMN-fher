@@ -1,23 +1,30 @@
 Dreamers.autoContenido("mia-cano", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
+    "https://www.instagram.com/reel/DhopeCEsL52/",
     "https://www.instagram.com/reel/DhY-2SahuYN/",
     "https://www.instagram.com/reel/DhKB9MTBQ2p/",
     "https://www.instagram.com/reel/DhE6Tz1pj1a/",
-    "https://www.instagram.com/reel/Dg8tCxhtMGW/",
-    "https://www.instagram.com/reel/Dg33oRyBg0M/"
+    "https://www.instagram.com/reel/Dg8tCxhtMGW/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dg33oRyBg0M/",
     "https://www.instagram.com/reel/DgjQh7sRtRr/",
     "https://www.tiktok.com/@miacano0/video/7711929145374100757",
     "https://www.instagram.com/reel/Df98p8bMNqP/",
     "https://www.tiktok.com/@miacano0/video/7710120573262712084",
     "https://www.tiktok.com/@miacano0/video/7709753812923223317",
     "https://www.instagram.com/reel/Df4hGVlvM94/",
-    "https://www.tiktok.com/@miacano0/video/7709260432833334548",
-    "https://www.tiktok.com/@miacano0/video/7709176116912688405"
+    "https://www.tiktok.com/@miacano0/video/7709260432833334548"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhopeCEsL52/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798767761
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/DhY-2SahuYN/",
@@ -290,13 +297,6 @@ Dreamers.autoContenido("mia-cano", {
       "titulo": "",
       "vistas": null,
       "fecha": 1790355141
-    },
-    {
-      "red": "instagram",
-      "url": "https://www.instagram.com/p/Ddpy6BAIFDc/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": 1790216329
     }
   ]
 });

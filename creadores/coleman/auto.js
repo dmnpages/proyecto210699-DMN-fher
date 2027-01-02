@@ -1,5 +1,5 @@
 Dreamers.autoContenido("coleman", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.youtube.com/watch?v=kd8qQ_0GsfE",
     "https://www.instagram.com/reel/DgrMNDPMKyN/",
@@ -9,23 +9,21 @@ Dreamers.autoContenido("coleman", {
   ],
   "reserva": [
     "https://www.instagram.com/reel/DgJ_zynMbKd/",
-    "https://www.youtube.com/watch?v=_ATm1GrzJ7M",
     "https://www.tiktok.com/@colemann_11/video/7700980991078321428",
     "https://www.tiktok.com/@colemann_11/video/7672466763929439508",
     "https://www.tiktok.com/@colemann_11/video/7667910654510124309",
     "https://www.tiktok.com/@colemann_11/video/7661142983789645077",
     "https://www.tiktok.com/@colemann_11/video/7603196223134190866",
-    "https://www.tiktok.com/@colemann_11/video/7551981501454355768"
+    "https://www.tiktok.com/@colemann_11/video/7551981501454355768",
+    "https://www.tiktok.com/@colemann_11/video/7548267632500198661"
   ],
   "vistas": {
-    "https://www.youtube.com/watch?v=kd8qQ_0GsfE": 17,
-    "https://www.youtube.com/watch?v=_ATm1GrzJ7M": 1226
+    "https://www.youtube.com/watch?v=kd8qQ_0GsfE": 17
   },
   "titulos": {
     "https://www.youtube.com/watch?v=kd8qQ_0GsfE": "lo que uno se encuentra mientras limpia, con todo y placa los tengo",
     "https://www.youtube.com/watch?v=kYIUGL4qs64": "Transmisión en vivo de colemann11",
-    "https://www.youtube.com/watch?v=4R-bI1HBTCw": "ola bendiciones",
-    "https://www.youtube.com/watch?v=_ATm1GrzJ7M": "Se alejan cositas 🗣🔥🙏🏻 #asus #laptopgaming #fyp #setup #juegos"
+    "https://www.youtube.com/watch?v=4R-bI1HBTCw": "ola bendiciones"
   },
   "candidatas": [
     {
@@ -69,13 +67,6 @@ Dreamers.autoContenido("coleman", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795591803
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=_ATm1GrzJ7M",
-      "titulo": "Se alejan cositas 🗣🔥🙏🏻 #asus #laptopgaming #fyp #setup #juegos",
-      "vistas": 1226,
-      "fecha": 1795588609
     },
     {
       "red": "tiktok",
@@ -223,6 +214,13 @@ Dreamers.autoContenido("coleman", {
       "titulo": "",
       "vistas": null,
       "fecha": 1618639889
+    },
+    {
+      "red": "youtube",
+      "url": "https://www.youtube.com/watch?v=_ATm1GrzJ7M",
+      "titulo": "",
+      "vistas": null,
+      "fecha": null
     }
   ]
 });

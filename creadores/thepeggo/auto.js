@@ -1,5 +1,5 @@
 Dreamers.autoContenido("thepeggo", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.instagram.com/reel/DhWndkYNYoe/",
     "https://www.instagram.com/reel/DhT6B0ePoC1/",

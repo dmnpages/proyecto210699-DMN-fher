@@ -1,5 +1,5 @@
 Dreamers.autoContenido("ashlys21", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.instagram.com/reel/Dg_xPKdSmXB/",
     "https://www.instagram.com/p/Dg_F3MWmO7y/",

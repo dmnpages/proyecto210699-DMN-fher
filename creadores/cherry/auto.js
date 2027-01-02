@@ -1,18 +1,18 @@
 Dreamers.autoContenido("cherry", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.instagram.com/p/DbxIv2-B1g6/",
     "https://www.instagram.com/p/DZgftELBqkM/",
     "https://www.tiktok.com/@thecherrypiex/video/7531665674788244742",
     "https://www.tiktok.com/@thecherrypiex/video/7695534743269412114",
-    "https://www.instagram.com/reel/DhjH07Uh4Sc/"
+    "https://www.instagram.com/reel/DhlwThbhQa_/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/DhjH07Uh4Sc/",
     "https://www.instagram.com/p/DhgOKNOlgLV/",
     "https://www.instagram.com/reel/DgnxkyQpqbN/",
     "https://www.instagram.com/reel/DgWUbVuBW6H/",
     "https://www.instagram.com/reel/DgVgVg7hIAR/",
-    "https://www.youtube.com/watch?v=7jUQ7obtt0w",
     "https://www.instagram.com/reel/DgOG4tkBjWM/",
     "https://www.instagram.com/reel/Df-su2PBI-U/",
     "https://www.tiktok.com/@thecherrypiex/video/7710379445630061876"
@@ -23,14 +23,6 @@ Dreamers.autoContenido("cherry", {
     "https://www.tiktok.com/@thecherrypiex/video/7531665674788244742",
     "https://www.tiktok.com/@thecherrypiex/video/7695534743269412114"
   ],
-  "vistas": {
-    "https://www.youtube.com/watch?v=7jUQ7obtt0w": 756,
-    "https://www.youtube.com/watch?v=RFpfR2hXaKM": 21
-  },
-  "titulos": {
-    "https://www.youtube.com/watch?v=7jUQ7obtt0w": "La increíble conexión entre GTA Vice City y Scarface 🤯🌴 #GTA6 #ViceCity #shorts",
-    "https://www.youtube.com/watch?v=RFpfR2hXaKM": "Aún así quede segundona en las siguientes partidas✨ #clips #apexlegends"
-  },
   "candidatas": [
     {
       "red": "instagram",
@@ -59,6 +51,13 @@ Dreamers.autoContenido("cherry", {
       "titulo": "",
       "vistas": null,
       "fecha": 1791756307
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhlwThbhQa_/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798670682
     },
     {
       "red": "instagram",
@@ -94,13 +93,6 @@ Dreamers.autoContenido("cherry", {
       "titulo": "",
       "vistas": null,
       "fecha": 1795977955
-    },
-    {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=7jUQ7obtt0w",
-      "titulo": "La increíble conexión entre GTA Vice City y Scarface 🤯🌴 #GTA6 #ViceCity #shorts",
-      "vistas": 756,
-      "fecha": 1795730484
     },
     {
       "red": "instagram",
@@ -271,13 +263,6 @@ Dreamers.autoContenido("cherry", {
       "fecha": 1793051958
     },
     {
-      "red": "youtube",
-      "url": "https://www.youtube.com/watch?v=RFpfR2hXaKM",
-      "titulo": "Aún así quede segundona en las siguientes partidas✨ #clips #apexlegends",
-      "vistas": 21,
-      "fecha": 1792879713
-    },
-    {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/De5Dfpah3Yd/",
       "titulo": "",
@@ -311,6 +296,13 @@ Dreamers.autoContenido("cherry", {
       "titulo": "",
       "vistas": null,
       "fecha": 1792211524
+    },
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/p/DVHKCVLkSDr/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1771874181
     }
   ]
 });

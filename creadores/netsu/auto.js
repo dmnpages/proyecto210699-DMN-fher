@@ -1,5 +1,5 @@
 Dreamers.autoContenido("netsu", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
     "https://www.instagram.com/p/DhW_UJBA8XZ/",
     "https://www.instagram.com/p/DhWd8FgAjI1/",

@@ -1,23 +1,30 @@
 Dreamers.autoContenido("ladelapar", {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "elegidos": [
+    "https://www.instagram.com/reel/DhotLqWIrFC/",
     "https://www.instagram.com/reel/Dhes7oqIPKB/",
     "https://www.instagram.com/reel/DhV9_gcIR3b/",
     "https://www.instagram.com/reel/DhM1Phyo6dS/",
-    "https://www.instagram.com/reel/DhMayBMIxAZ/",
-    "https://www.instagram.com/reel/Dg_iujXOHKf/"
+    "https://www.instagram.com/reel/DhMayBMIxAZ/"
   ],
   "reserva": [
+    "https://www.instagram.com/reel/Dg_iujXOHKf/",
     "https://www.instagram.com/reel/Dg61keaRg7v/",
     "https://www.instagram.com/reel/Dg4DZ8it9sF/",
     "https://www.instagram.com/p/DgqVJ9OmmUM/",
     "https://www.instagram.com/p/DgqUnU3GieX/",
     "https://www.instagram.com/p/Dgo3k3FI2_t/",
     "https://www.instagram.com/reel/DglLZqoocFD/",
-    "https://www.instagram.com/reel/Dgg9D8YxBsm/",
-    "https://www.instagram.com/reel/DgWUdGkNRYK/"
+    "https://www.instagram.com/reel/Dgg9D8YxBsm/"
   ],
   "candidatas": [
+    {
+      "red": "instagram",
+      "url": "https://www.instagram.com/reel/DhotLqWIrFC/",
+      "titulo": "",
+      "vistas": null,
+      "fecha": 1798769708
+    },
     {
       "red": "instagram",
       "url": "https://www.instagram.com/reel/Dhes7oqIPKB/",
@@ -287,13 +294,6 @@ Dreamers.autoContenido("ladelapar", {
     {
       "red": "facebook",
       "url": "https://www.facebook.com/100064262915669/videos/1488154370125782/",
-      "titulo": "",
-      "vistas": null,
-      "fecha": null
-    },
-    {
-      "red": "facebook",
-      "url": "https://www.facebook.com/jennifer.rizo.355/posts/pfbid02q3HVTU3YoNfMRp8RAnZH2f85LkWKiKJsmBYUUr2QDaWx2s9dEaef4E8D74mQt1Mzl",
       "titulo": "",
       "vistas": null,
       "fecha": null
